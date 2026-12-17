@@ -1,0 +1,26 @@
+# ============================================================
+# Aakriti - Core Python Dependencies
+# Platform: Windows 11 x64
+# Python: 3.11
+# ============================================================
+
+# Numerical computation
+numpy==1.26.4
+
+# Computer vision and image processing
+opencv-python==4.11.0.86
+
+# Image handling and EXIF metadata
+Pillow==12.2.0
+
+# Visualization
+matplotlib==3.10.8
+
+# Dataset management and experimental reports
+pandas==2.3.3
+
+# Scientific and spatial computation
+scipy==1.15.3
+
+# Progress monitoring
+tqdm==4.67.1

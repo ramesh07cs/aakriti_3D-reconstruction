@@ -1,0 +1,7 @@
+# ============================================================
+# Aakriti - Reconstruction Dependencies
+# Python 3.11 | Windows x64
+# ============================================================
+
+# COLMAP Python bindings
+pycolmap==4.2.1
