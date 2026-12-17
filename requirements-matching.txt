@@ -1,0 +1,8 @@
+# Aakriti - Learned Feature Matching
+# Python 3.11 | Windows x64
+
+kornia==0.9.2
+kornia_rs==0.2.0
+
+# Official LightGlue implementation
+lightglue @ git+https://github.com/cvg/LightGlue.git@5a650c444718caffc2669dc0094cde908f42dd73

@@ -1,8 +1,76 @@
+# ============================================================
+# Aakriti - Git Ignore Configuration
+# ============================================================
+
+# Python virtual environments
 .venv/
+.venv_backup/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing and diagnostics
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
 .env
 .env.*
-__pycache__/
-*.pyc
-data/
-runs/
-reference/
+!.env.example
+*.pem
+*.key
+
+# Project datasets and experimental outputs
+/data/
+/runs/
+/reference/
+
+# Pretrained model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+/weights/
+/checkpoints/
+
+# Generated databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Open3D visualization captures
+/ScreenCapture_*.png
+/ScreenCamera_*.json
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local IDE configuration
+/.vscode/
+/.idea/
+
+# Jupyter temporary files
+.ipynb_checkpoints/

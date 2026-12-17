@@ -1,21 +1,49 @@
----
+# Aakriti — Project Development Status
 
-## Development checkpoint — 17 December 2026
+Last updated: 17 December 2026
 
-### Project environment
+## Project title
 
-- Project root: C:\Aakriti
-- Operating system: Windows 11
+Hybrid Classical–Learned 3D Reconstruction with
+Confidence-Guided Matching and Quality-Constrained
+Mesh Optimization.
+
+## Current development status
+
+- Level 0: Development environment verified.
+- Level 1: Dataset management pending.
+- Primary object: Buddha statue.
+- Immediate target: Diagram Stage 8.
+- Exact defense date and time remain unconfirmed.
+
+## 1. Permanent project locations
+
+- Parent directory: C:\FINAL_YEAR_PROJECT
+- Project root: C:\FINAL_YEAR_PROJECT\Aakriti
+- Virtual environment: .venv
+- Standalone COLMAP: C:\FINAL_YEAR_PROJECT\Tools\COLMAP
+- Previous environment backup:
+  C:\FINAL_YEAR_PROJECT\Aakriti_venv_backup
+
+## 2. Hardware
+
+- OS: Windows 11
 - CPU: AMD Ryzen 7 8845HS
 - RAM: 16 GB
 - GPU: NVIDIA RTX 4050 Laptop
 - VRAM: 6141 MiB
 - NVIDIA driver: 610.91
-- Python: 3.11.7 x64
-- Virtual environment: .venv
-- Local Git branch: main
 
-### Verified core dependencies
+## 3. Development environment
+
+- Python 3.11.7 x64
+- Git 2.52.0.windows.1
+- VS Code
+- Git branch: main
+- GitHub repository:
+  https://github.com/ramesh07cs/aakriti_3D-reconstruction
+
+## 4. Core dependencies
 
 - NumPy 1.26.4
 - OpenCV 4.11.0.86
@@ -25,27 +53,75 @@
 - SciPy 1.15.3
 - tqdm 4.67.1
 
-### GPU environment
+## 5. Learned matching environment
 
 - PyTorch 2.9.1+cu126
 - Torchvision 0.24.1+cu126
 - CUDA runtime 12.6
-- CUDA tensor computation passed
+- Kornia 0.9.2
+- Kornia RS 0.2.0
+- SuperPoint pretrained weights downloaded
+- LightGlue pretrained weights downloaded
 
-### Reconstruction environment
+LightGlue source revision:
+
+5a650c444718caffc2669dc0094cde908f42dd73
+
+## 6. Reconstruction environment
 
 - Standalone COLMAP 4.2.1
-- Installation: C:\Tools\COLMAP
-- CUDA-enabled build verified
-- GPU SIFT extraction passed
+- COLMAP commit bd1fcf6
+- CUDA-enabled COLMAP build verified
+- GPU SIFT extraction verified
 - PyCOLMAP 4.2.1 CPU build
-- PyCOLMAP database inspection passed
+- Open3D 0.19.0
+- Trimesh 4.7.4
+
+## 7. Dependency management
+
+- requirements-core.txt
+- requirements-gpu.txt
+- requirements-matching.txt
+- requirements-reconstruction.txt
+- requirements-lock.txt
+- docs/ENVIRONMENT.md
+
+Dependency snapshot recorded 86 lines.
+
+Original lock file SHA-256:
+
+5566C09E11099ECFCC7F895231BBD2EA7A749E0A701A4949358A57B07D92E4B7
+
+## 8. Environment restoration
+
+The project was relocated from C:\Aakriti to
+C:\FINAL_YEAR_PROJECT\Aakriti.
+
+The original virtual environment contained executable
+launchers referencing the previous project location.
+
+Corrective actions:
+
+- Preserved the previous environment outside Git.
+- Created a fresh Python virtual environment.
+- Retrieved cached CUDA-enabled PyTorch packages.
+- Restored dependencies from requirements-lock.txt.
+- Verified dependency consistency.
+- Confirmed an exact pip freeze snapshot match.
+- Verified core and learned library imports.
+- Verified GPU tensor computation.
+- Confirmed no old executable path references detected.
+
+Restoration status: PASS on the same Windows laptop.
+
+Full restoration on a different computer remains untested.
+
+## 9. Verified synthetic experiments
 
 ### Experiment 01 — OpenCV SIFT
 
 Run ID: 20261217_081608_113195
 
-- Synthetic grayscale image
 - Resolution: 900 x 600
 - Keypoints: 427
 - Descriptor shape: (427, 128)
@@ -56,7 +132,6 @@ Run ID: 20261217_081608_113195
 
 Run ID: 20261217_144010_770
 
-- Synthetic grayscale image
 - Resolution: 900 x 600
 - Camera model: SIMPLE_RADIAL
 - Initial parameters: [1080, 450, 300, 0]
@@ -69,40 +144,163 @@ Run ID: 20261217_144010_770
 
 ### Experiment 03 — Database inspection
 
-- PyCOLMAP successfully read the GPU test database.
 - Cameras: 1
 - Images: 1
 - Keypoints: 912
 - Descriptors: 912
 - Raw matches: 0
 - Verified matches: 0
-- Status: PASS
+- PyCOLMAP database reading: PASS
 
-### Current limitations
+### Experiment 04 — Poisson reconstruction, depth 6
 
-- No original Buddha dataset inventory completed locally.
-- No real-image reconstruction verified.
-- No hybrid selector implemented.
-- No custom correspondence insertion verified.
-- No sparse reconstruction verified locally.
-- No dense PatchMatch execution verified.
-- No mesh generated or evaluated.
-- GitHub push confirmation pending.
+Run ID: 20261217_092438_781689
 
-### Next tasks
+- Synthetic sphere radius: 1
+- Input points: 5000
+- Random seed: 42
+- Vertices: 15470
+- Triangles: 30936
+- Reconstruction time: 0.4009 seconds
+- Boundary edges: 0
+- Non-manifold edges: 0
+- Near-degenerate faces: 2
+- Self-intersecting triangle pairs: 2
+- Connected components: 1
+- Trimesh watertight: True
+- Open3D watertight: False
+- Euler characteristic: 2
+- Surface area error: 0.033593%
+- Computed volume error: 0.006831%
+- Radial RMSE: 0.000534
 
-1. Verify Git checkpoint.
-2. Install and test Open3D and Trimesh.
-3. Configure SuperPoint and LightGlue.
-4. Record reproducible environment versions.
-5. Inventory the original Buddha photographs.
-6. Implement preprocessing and background masking.
-7. Establish a complete SIFT reconstruction baseline.
-8. Implement and evaluate the hybrid pipeline.
+Status: Reconstruction successful, quality review required.
 
-### Immediate objective
+### Experiment 05 — Poisson reconstruction, depth 5
 
-Complete a real Buddha reconstruction through diagram
-Stage 8, including mesh generation and quality assessment.
+Run ID: 20261217_093617_496003
 
-Exact defense date and time remain unconfirmed.
+- Input points: 5000
+- Random seed: 42
+- Vertices: 4004
+- Triangles: 8004
+- Reconstruction time: 0.3121 seconds
+- Boundary edges: 0
+- Non-manifold edges: 0
+- Near-degenerate faces: 0
+- Self-intersecting: True
+- Connected components: 1
+- Trimesh watertight: True
+- Surface area error: 0.030741%
+- Computed volume error: 0.120103%
+- Radial RMSE: 0.000642
+
+Status: Reconstruction successful, quality review required.
+
+Reducing depth removed the near-degenerate face warning
+but did not eliminate reported self-intersections.
+
+### Experiment 06 — SuperPoint and LightGlue
+
+Run ID: 20261217_094534_101149
+
+- Input: Synthetic image pair
+- Rotation: 15 degrees in the image plane
+- Scale: 0.90
+- Translation: (20, 10) pixels
+- Image A keypoints: 660
+- Image B keypoints: 534
+- Descriptor dimension: 256
+- Predicted matches: 390
+- Matches within 3 pixels: 238
+- Matches outside 3 pixels: 152
+- Precision at 1 pixel: 31.79%
+- Precision at 3 pixels: 61.03%
+- Precision at 5 pixels: 80.00%
+- Mean error: 3.3006 pixels
+- Median error: 2.0359 pixels
+- Maximum error: 17.8609 pixels
+- Mean matching score: 0.5885
+- Extraction time: 1.24 seconds
+- Matching time: 0.3608 seconds
+- Peak PyTorch GPU allocation: 319.35 MiB
+
+Status: GPU inference verified.
+
+## 10. Current dataset
+
+Five physical objects have been collected:
+
+1. Buddha statue
+2. Karuwa
+3. Clay pot
+4. Clay cup
+5. Shivlinga
+
+Capture arrangement:
+
+- Approximately 15-degree rotational intervals.
+- Top, centered and bottom viewing rings.
+- Mostly stationary camera.
+- Rotating physical object.
+- Background masking is critical.
+
+Actual file counts, calibration information and
+angular coverage remain to be verified.
+
+## 11. Current limitations
+
+- Original dataset inventory pending.
+- Production preprocessing pipeline pending.
+- Background segmentation pending.
+- Real-image feature matching pending.
+- Confidence-guided hybrid selector pending.
+- Custom correspondence insertion pending.
+- Real-object sparse reconstruction pending.
+- CUDA PatchMatch execution pending.
+- Real-object dense reconstruction pending.
+- Real-object mesh generation pending.
+- Synthetic mesh self-intersections unresolved.
+- Automated quality recovery pending.
+
+Synthetic experiments are environment verification
+results and must remain separate from actual artifact
+reconstruction experiments.
+
+## 12. Next implementation steps
+
+1. Inventory original Buddha photographs.
+2. Preserve original filenames and photograph contents.
+3. Implement metadata management.
+4. Validate image quality and orientation.
+5. Generate and inspect foreground masks.
+6. Generate candidate image pairs.
+7. Establish a masked SIFT reconstruction baseline.
+8. Test CUDA dense reconstruction.
+9. Implement SuperPoint and LightGlue matching.
+10. Perform independent geometric verification.
+11. Extract pair-quality numerical features.
+12. Implement the rule-based hybrid selector.
+13. Integrate selected matches with COLMAP.
+14. Evaluate sparse and dense reconstruction.
+15. Generate and assess the Buddha mesh.
+
+## 13. Research constraints
+
+- Preserve original photographs.
+- Maintain independent baseline and hybrid experiments.
+- Record intermediate outputs and configuration.
+- Preserve numerical features for future ML training.
+- Defer selector training until reliable labels exist.
+- Use relative coordinate normalization.
+- Avoid unsupported metric accuracy claims.
+- Preserve raw meshes before recovery operations.
+- Never fabricate experimental results.
+
+## 14. Immediate objective
+
+Complete a working Buddha reconstruction through
+diagram Stage 8, including mesh generation and
+quality assessment.
+
+Prioritize real-data implementation and defense readiness.
