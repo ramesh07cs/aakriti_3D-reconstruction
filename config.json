@@ -1,0 +1,19 @@
+{
+  "objects": [
+    "Buddha",
+    "Karuwa",
+    "Pot",
+    "Cup",
+    "Shivlinga"
+  ],
+  "rings": [
+    "top",
+    "mid",
+    "bottom",
+    "extra"
+  ],
+  "rotation_step_deg": 15,
+  "raw_folder": "data/raw",
+  "report_folder": "data/reports",
+  "first_object": "Buddha"
+}
