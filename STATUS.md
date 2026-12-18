@@ -517,3 +517,123 @@ Save inlier masks, geometric models and residual errors.
 Retain failed and insufficient-correspondence pair records.
 Do not select the hybrid branch yet.
 
+
+## Level 7 Checkpoint
+
+Date: 18 December 2026
+
+- Object: Buddha-S01
+- Technical execution: PASS
+- Independent archive audit: PASS
+- Candidate pairs: 934
+- Preserved recovery pairs: 3626
+- Geometry archives audited: 1868
+- Matching archives audited: 1868
+
+### Geometric configuration
+
+- Estimator: OpenCV USAC_MAGSAC
+- Threshold: 2.0 pixels
+- Confidence: 0.999
+- Maximum iterations: 10000
+- Random seed: 42
+- CPU threads: 1
+- OpenCV: 4.11.0
+- Coordinate system: Working-image pixels
+
+### SIFT branch
+
+- Estimated models: 666
+- No valid model: 257
+- Insufficient correspondences: 11
+- Raw correspondences: 34608
+- Unique correspondences: 33228
+- Raw inliers: 20041
+- Unique inliers: 19030
+- Pooled unique-inlier median residual: 0.221443 px
+- Models below 15 unique inliers: 496
+- Models with at least 15 unique inliers: 170
+- Geometry processing time: 120.161849 seconds
+
+### SuperPoint-LightGlue branch
+
+- Estimated models: 867
+- No valid model: 16
+- Insufficient correspondences: 51
+- Raw correspondences: 717917
+- Unique inliers: 499644
+- Pooled unique-inlier median residual: 0.765415 px
+- Models below 15 unique inliers: 85
+- Models with at least 15 unique inliers: 782
+- Near-zero pair-median residuals: 64
+- Native/common mask disagreements: 5
+- Geometry processing time: 293.238180 seconds
+
+### Model overlap
+
+- Both branches: 631
+- SIFT only: 35
+- LightGlue only: 236
+- Neither branch: 32
+- Combined estimated-model edges: 902
+
+### Graph diagnostics
+
+Exploratory minimum support: 15 unique inliers.
+
+- SIFT edges: 170
+- SIFT connected components: 6
+- SIFT largest component: 91/96
+- SIFT isolated images: 5
+- LightGlue edges: 782
+- LightGlue connected components: 1
+- LightGlue largest component: 96/96
+- LightGlue isolated images: 0
+- Combined diagnostic edges: 782
+
+The exploratory cutoff is not a final acceptance rule.
+
+### Pinned runs
+
+- runs/geometry-inputs-20261218-185154-987453
+- runs/geometry-pilot-20261218-185645-073572
+- runs/geometry-full-20261218-190218-811376
+- runs/geometry-audit-20261218-192446-122909
+
+### Provenance
+
+Geometry runner SHA256:
+cc602a5740f29582d6a57a47d1c9e932e4bf73ab362c24fe7ada2e1dbde471da
+
+Geometry manifest SHA256:
+72d1b876d660e28e651001dd706d5886ef9c0af83c9094140c4b91602a3f19f9
+
+Checkpoint verifier SHA256:
+65795ef617c9a65e446bb2ffe52bc049aae789f2f7b4e6651b7f54b54244220f
+
+### Findings and limitations
+
+- LightGlue provides stronger geometric support.
+- SIFT demonstrates model-estimation complementarity.
+- No additional SIFT edges survive the exploratory
+  15-inlier cutoff beyond the learned graph.
+- BOTTOM-030/MID-019 remains unsuccessful in both branches.
+- Homography-dominant flags: 0 in both branches.
+- Homography estimation errors: 0 in both branches.
+- Individual mask approval: PENDING
+- Visual overlay approval: PENDING
+- Pair acceptance: NOT_ASSESSED
+- Camera pose verification: NOT_RUN
+- Reconstruction accuracy: NOT_ESTABLISHED
+- Hybrid selection: NOT_RUN
+- ML selector training: POSTPONED
+
+### Next module
+
+Level 8: Pair-quality feature extraction.
+
+Preserve both matching branches and all failed pairs.
+Extract numerical confidence and geometric quality features.
+Do not perform hybrid selection until Level 9.
+Do not fabricate training labels.
+
