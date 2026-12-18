@@ -704,3 +704,56 @@ Date: 18 December 2026. Object: Buddha-S01.
 - Union/intersection deferred; final policy sensitivity pending.
 - Mask and matching visual approval pending; camera poses and reconstruction accuracy not established.
 - Next: Level 10 — custom COLMAP database integration.
+
+
+## Level 10 Checkpoint
+
+Date: 18 December 2026. Object: Buddha-S01.
+
+- Custom COLMAP database integration: PASS.
+- Input and compatibility verification: PASS.
+- Real-pair integration pilot: PASS.
+- Full three-database integration: PASS.
+- Independent checkpoint audit: PASS.
+- Images per database: 96.
+- Candidate pairs: 934.
+- Recovery pairs preserved: 3626.
+- Keypoints (SIFT / learned / hybrid):
+  371946 / 339043 / 710989.
+- Verified pairs: 168 / 779 / 779.
+- Verified inliers: 14493 / 498659 / 454013.
+- Graph components: 7 / 1 / 1.
+- Largest components: 80 / 96 / 96.
+- Isolated images: 5 / 0 / 0.
+- Aggregate database image records: 288.
+- Aggregate keypoints: 1421978.
+- Aggregate pair records: 1726.
+- Aggregate verified inliers: 967165.
+- SQL integrity, correspondence indices, fundamental
+  matrices, graph topology and pilot consistency: PASS.
+
+### Pinned runs
+
+- runs/colmap-inputs-20261218-215119-108922
+- runs/colmap-db-pilot-20261218-220406-263859
+- runs/colmap-db-full-20261218-220816-896611
+- runs/colmap-db-audit-20261218-221637-654399
+
+Independent audit summary SHA256:
+a883538e4a2819e3cd12605efe7a1ee062b794790f58e70a7231e65e4487fb42
+
+### Remaining limitations
+
+- Provisional per-image camera intrinsics.
+- Cross-detector track fragmentation possible.
+- Mask and matching visual approval pending.
+- Camera poses: NOT_ESTIMATED.
+- Sparse reconstruction: NOT_RUN.
+- Reconstruction accuracy: NOT_ESTABLISHED.
+- ML selector training: POSTPONED.
+
+### Next module
+
+Level 11 - Structure from Motion.
+
+See docs/LEVEL_11_HANDOFF.md.
