@@ -13,7 +13,9 @@ Mesh Optimization.
 - Level 0: Development environment verified.
 - Level 1: Buddha dataset and catalog checks passed.
 - Level 2: Full 96-image masking generated and overview reviewed; provisional use for prototype, individual mask approval pending.
-- Next: Level 3 candidate image-pair generation after local checkpoint verification.
+- Level 3: Candidate image-pair generation and graph
+  verification passed.
+- Next: Level 4 — SIFT feature detection and description.
 - Primary object: Buddha statue.
 - Immediate target: Diagram Stage 8.
 - Defense date reported as 21 December 2026, Nepal time. Hour unconfirmed.
@@ -313,3 +315,22 @@ diagram Stage 8, including mesh generation and
 quality assessment.
 
 Prioritize real-data implementation and defense readiness.
+
+
+## Level 3 Checkpoint
+
+- Images retained: 96
+- Candidate pairs: 934
+- Recovery pairs: 3626
+- Initial pair count reduction: 79.52%
+- Connected components: 1
+- Isolated images: 0
+- Bridges: 0
+- Articulation points: 0
+- Degree min/median/mean/max: 15/18/19.46/29
+- Technical verification: PASS
+- Individual mask review: PENDING
+- Geometric verification: PENDING
+
+See docs/LEVEL_3.md for pinned provenance and results.
+See docs/LEVEL_4_HANDOFF.md for the next module.
