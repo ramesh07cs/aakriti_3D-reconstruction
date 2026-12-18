@@ -1,6 +1,6 @@
 # Aakriti — Project Development Status
 
-Last updated: 17 December 2026
+Last updated: 18 December 2026
 
 ## Project title
 
@@ -11,10 +11,10 @@ Mesh Optimization.
 ## Current development status
 
 - Level 0: Development environment verified.
-- Level 1: Dataset management pending.
+- Level 1: Buddha dataset and catalog checks passed. Level 2 masking is next.
 - Primary object: Buddha statue.
 - Immediate target: Diagram Stage 8.
-- Exact defense date and time remain unconfirmed.
+- Defense date reported as 21 December 2026, Nepal time. Hour unconfirmed.
 
 ## 1. Permanent project locations
 
@@ -237,21 +237,16 @@ Five physical objects have been collected:
 4. Clay cup
 5. Shivlinga
 
-Capture arrangement:
+Buddha session S01 contains 96 JPEGs (35 bottom, 33 mid, 28 top). All decoded and passed hash checks. All 96 working PNGs remain eligible for masking. The local catalog check covered 192 files, 96 quality records, 4,560 unordered pairs, seven runs and 16 source records. SQLite integrity passed with zero foreign key violations.
 
-- Approximately 15-degree rotational intervals.
-- Top, centered and bottom viewing rings.
-- Mostly stationary camera.
-- Rotating physical object.
-- Background masking is critical.
+- Catalog path: `data/metadata/catalog-20261218-111125-674518/aakriti.sqlite`
+- SHA-256: `bbe8447b96e3ddd30bf3e1b8d674185103e42080a9ec5edf24b92f3e0eb8a955`
+- See [Level 1 review](docs/LEVEL_1.md) for evidence and limitations.
 
-Actual file counts, calibration information and
-angular coverage remain to be verified.
+Manual clockwise rotation and full turns were reported. Handheld capture, uneven steps and different starting views prevent assigning poses from filenames. EXIF camera model, focal length and capture time are missing. Possible crops remain unresolved.
 
 ## 11. Current limitations
 
-- Original dataset inventory pending.
-- Production preprocessing pipeline pending.
 - Background segmentation pending.
 - Real-image feature matching pending.
 - Confidence-guided hybrid selector pending.
@@ -269,11 +264,11 @@ reconstruction experiments.
 
 ## 12. Next implementation steps
 
-1. Inventory original Buddha photographs.
-2. Preserve original filenames and photograph contents.
-3. Implement metadata management.
-4. Validate image quality and orientation.
-5. Generate and inspect foreground masks.
+1. Read the verified working_images view and check processed paths.
+2. Pilot masks on all three rings and inspect edges and background leakage.
+3. Validate full-resolution mask alignment on the working PNG grid.
+4. Recheck foreground quality and review camera grouping.
+5. Freeze the approved mask manifest for both experiments.
 6. Generate candidate image pairs.
 7. Establish a masked SIFT reconstruction baseline.
 8. Test CUDA dense reconstruction.

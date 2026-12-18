@@ -1,19 +1,35 @@
 {
-  "objects": [
-    "Buddha",
-    "Karuwa",
-    "Pot",
-    "Cup",
-    "Shivlinga"
-  ],
-  "rings": [
-    "top",
-    "mid",
-    "bottom",
-    "extra"
-  ],
-  "rotation_step_deg": 15,
-  "raw_folder": "data/raw",
-  "report_folder": "data/reports",
-  "first_object": "Buddha"
+    "objects": [
+        "Buddha",
+        "Karuwa",
+        "Pot",
+        "Cup",
+        "Shivlinga"
+    ],
+
+    "rings": [
+        "top",
+        "mid",
+        "bottom",
+        "extra"
+    ],
+
+    "rotation_step_deg": 15,
+
+    "raw_folder": "data/raw",
+    "processed_folder": "data/processed",
+    "report_folder": "data/reports",
+    "metadata_folder": "data/metadata",
+    "mask_folder": "data/masks",
+
+    "first_object": "Buddha",
+
+    "preprocessing": {
+        "max_long_edge": 2048,
+        "allow_upscale": false,
+        "resampling": "LANCZOS",
+        "output_format": "PNG",
+        "png_compress_level": 6,
+        "normalize_exif_orientation": true
+    }
 }
