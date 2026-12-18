@@ -1,0 +1,39 @@
+{
+  "policy_version": "9.2-branch-selection-v1",
+  "experimental_scope": "Buddha-S01 provisional three-strategy selector; no independently validated thresholds",
+  "analysis_run": "runs/selector-analysis-20261218-202854-281052",
+  "analysis_summary_sha256": "db780dda2781dc07523c76d021f7ec9dfb90c5714313456e273c0a07f9354784",
+  "source_full_run": "runs/pair-quality-full-20261218-195809-989940",
+  "source_full_summary_sha256": "688aceb711fc83cfc137586c0ace352f79f86ca95920f6e46fd69b13f81ce0b3",
+  "enabled_strategies": ["SIFT", "LEARNED", "REJECT"],
+  "deferred_strategies": ["UNION", "INTERSECTION"],
+  "gates": {
+    "minimum_unique_inliers": 15,
+    "minimum_unique_inlier_ratio": 0.25,
+    "minimum_foreground_grid_occupancy": 0.10,
+    "minimum_hull_coverage_exclusive": 0.0,
+    "maximum_common_residual_px": 2.0,
+    "maximum_f_sv3_over_sv2_exclusive": 0.000001,
+    "minimum_f_sv2_over_sv1_exclusive": 0.000000000001
+  },
+  "scoring": {
+    "support_saturation_count": 200,
+    "weights": {"support": 0.35, "coverage": 0.25, "residual": 0.40},
+    "tie_epsilon": 0.000000000001
+  },
+  "warnings": {
+    "boundary_risk_fraction": 0.15,
+    "near_duplicate_fraction": 0.0
+  },
+  "rationale": {
+    "minimum_unique_inliers": "Inherited exploratory 15-inlier cutoff; all 64 near-zero-residual learned cases have fewer than 15. Not independently validated.",
+    "minimum_unique_inlier_ratio": "Conservative provisional screen of 0.25, below observed support>=15 p10 of 0.46918 (SIFT) and 0.44451 (learned).",
+    "minimum_foreground_grid_occupancy": "Conservative provisional 0.10 on the weaker endpoint, below observed p10 of 0.19505 and 0.175. Simultaneous gate survival is not yet measured.",
+    "hull_coverage": "Require nonzero 2D area at both endpoints; do not double-weight hull, bbox, entropy and occupancy.",
+    "residual": "Use common 2 px threshold from Level 7; p90 as tail-quality measure, median only checked for consistency. No lower residual cutoff.",
+    "support_saturation": "200 is a rounded reference near SIFT support>=15 p90 of 213.1. Log-scale support plus cap limits domination by LightGlue's larger counts.",
+    "weights": "Provisional explicit grouped weighting: correlated support+coverage jointly 0.60, residual 0.40. Not fitted or validated; test sensitivity before claims.",
+    "warning_thresholds": "Boundary fraction 0.15 is a soft warning near the learned p90 0.14257; positive near-duplicates are logged, not rejected.",
+    "fusion": "No cross-detector feature merging. Use stable per-image concatenated index space, keep distinct detector tracks. Union and intersection explicitly deferred until association, conflict resolution and re-verification are implemented."
+  }
+}
