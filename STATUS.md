@@ -757,3 +757,36 @@ a883538e4a2819e3cd12605efe7a1ee062b794790f58e70a7231e65e4487fb42
 Level 11 - Structure from Motion.
 
 See docs/LEVEL_11_HANDOFF.md.
+
+## Level 11 Checkpoint
+
+Date: 18 December 2026
+Object: Buddha-S01
+
+- Structure from Motion: technical PASS.
+- All three experimental branches executed.
+- Mapper configuration equivalence: PASS.
+- Original database preservation: PASS.
+- Independent model audit: PASS.
+- Binary model files audited: 15.
+- Registered images (SIFT / learned / hybrid): 20 / 96 / 96.
+- Sparse points: 1410 / 42866 / 43459.
+- Mean reprojection error (px): 0.634393 / 1.339665 / 1.318277.
+- Hybrid visual inspection: preliminary PASS.
+- Learned visual similarity: user-reported.
+- SIFT: incomplete reconstruction.
+- Absolute geometric accuracy: NOT_ESTABLISHED.
+- ML selector training: POSTPONED.
+
+### Pinned runs
+
+- runs/sfm-hybrid-primary-20261218-223734-7506173
+- runs/sfm-learned-primary-20261218-224855-2115332
+- runs/sfm-sift-primary-20261218-225820-3839775
+- runs/sfm-audit-20261218-232439-7556065
+
+### Next module
+
+Level 12 - Sparse reconstruction quality assessment.
+
+See docs/LEVEL_12_HANDOFF.md.
