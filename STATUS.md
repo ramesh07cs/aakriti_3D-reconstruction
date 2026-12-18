@@ -15,7 +15,8 @@ Mesh Optimization.
 - Level 2: Full 96-image masking generated and overview reviewed; provisional use for prototype, individual mask approval pending.
 - Level 3: Candidate image-pair generation and graph
   verification passed.
-- Next: Level 4 — SIFT feature detection and description.
+- Level 4: Masked SIFT extraction and independent checkpoint passed.
+- Next: Level 5 — SuperPoint feature detection and description.
 - Primary object: Buddha statue.
 - Immediate target: Diagram Stage 8.
 - Defense date reported as 21 December 2026, Nepal time. Hour unconfirmed.
@@ -334,3 +335,55 @@ Prioritize real-data implementation and defense readiness.
 
 See docs/LEVEL_3.md for pinned provenance and results.
 See docs/LEVEL_4_HANDOFF.md for the next module.
+
+## Level 4 Checkpoint
+
+Date: 18 December 2026
+
+- Object: Buddha-S01
+- Technical verification: PASS
+- Images processed: 96/96
+- Feature archives independently audited: 96
+- Decodable overlays: 96
+- Failed images: 0
+- Total retained keypoints: 371946
+- Minimum keypoints: 2034
+- Median keypoints: 4096
+- Maximum keypoints: 4096
+- Descriptor dimension: 128
+- Descriptor dtype: float32
+- Maximum retained features per image: 4096
+- Weak-feature images: 0
+- Zero-feature images: 0
+- Median grid coverage: 94.8043185 percent
+- Boundary-risk features: 8.182102 percent
+- Extraction time: 66.869 seconds
+- Total execution time: 132.159 seconds
+- Automatic image exclusions: 0
+
+### Pinned run
+
+runs/sift-features-20261218-170559-065929
+
+### Remaining limitations
+
+- Individual mask review: PENDING
+- Overlay visual approval: NOT VERIFIED
+- Geometric verification: NOT_RUN
+- Boundary-risk indicators are diagnostic only.
+- High feature counts do not establish matching accuracy.
+- Real-object reconstruction remains unverified.
+
+### Documentation
+
+- docs/LEVEL_4.md
+- docs/LEVEL_4_RUN.md
+- docs/LEVEL_5_HANDOFF.md
+
+### Next module
+
+Level 5: SuperPoint feature detection and description.
+
+Use the same pinned working images, foreground masks
+and coordinate system. Preserve SIFT outputs unchanged.
+Use the local RTX 4050 for learned feature extraction.
