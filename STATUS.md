@@ -637,3 +637,51 @@ Extract numerical confidence and geometric quality features.
 Do not perform hybrid selection until Level 9.
 Do not fabricate training labels.
 
+
+## Level 8 Checkpoint
+
+Date: 18 December 2026
+Object: Buddha-S01
+
+### Technical verification
+
+- Input verification: PASS
+- Pilot extraction: PASS
+- Full extraction: PASS
+- Independent checkpoint audit: PASS
+- Candidate pairs: 934
+- Recovery pairs preserved: 3626
+- Branch records: 1868
+- Fields per branch: 215
+- Paired records: 934
+- Fields per paired record: 410
+- Total audited field checks: 784560
+- Feature archives audited: 192
+- Matching archives audited: 1868
+- Geometry archives audited: 1868
+- Masks audited: 96
+
+### Pinned runs
+
+- runs/pair-quality-inputs-20261218-194148-051903
+- runs/pair-quality-pilot-20261218-195535-736736
+- runs/pair-quality-full-20261218-195809-989940
+- runs/pair-quality-audit-20261218-200827-198321
+
+### Findings and limitations
+
+- Numerical pair-quality extraction completed.
+- CSV/JSON and pilot/full consistency verified.
+- Both matching branches and failed pairs preserved.
+- Mask review: PENDING
+- Pair acceptance: NOT_ASSESSED
+- Hybrid selection: NOT_RUN
+- Camera pose verification: NOT_RUN
+- Reconstruction accuracy: NOT_ESTABLISHED
+- ML selector training: POSTPONED
+
+### Next module
+
+Level 9: Rule-based confidence-guided hybrid selector.
+
+See docs/LEVEL_9_HANDOFF.md.
