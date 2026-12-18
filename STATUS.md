@@ -11,7 +11,9 @@ Mesh Optimization.
 ## Current development status
 
 - Level 0: Development environment verified.
-- Level 1: Buddha dataset and catalog checks passed. Level 2 masking is next.
+- Level 1: Buddha dataset and catalog checks passed.
+- Level 2: Full 96-image masking generated and overview reviewed; provisional use for prototype, individual mask approval pending.
+- Next: Level 3 candidate image-pair generation after local checkpoint verification.
 - Primary object: Buddha statue.
 - Immediate target: Diagram Stage 8.
 - Defense date reported as 21 December 2026, Nepal time. Hour unconfirmed.
@@ -245,9 +247,21 @@ Buddha session S01 contains 96 JPEGs (35 bottom, 33 mid, 28 top). All decoded an
 
 Manual clockwise rotation and full turns were reported. Handheld capture, uneven steps and different starting views prevent assigning poses from filenames. EXIF camera model, focal length and capture time are missing. Possible crops remain unresolved.
 
-## 11. Current limitations
+## 11. Level 2 — Background segmentation and masking
 
-- Background segmentation pending.
+- Twelve-view pilot comparison: GrabCut, box-only SAM and U²-Net/Rembg. U²-Net selected based on qualitative visual review; prepared SAM point refinement has no verified run result.
+- Full run: 96 masks generated (35 bottom, 33 mid, 28 top); 0 degenerate; 96 foreground quality records; 46 images review-flagged; 0 automatically rejected.
+- Flags: 38 border contact, 12 multiple components, 3 unusual foreground coverage (overlap allowed).
+- Foreground coverage min/median/max: 22.85% / 37.29% / 52.63%.
+- 12/12 pilot repeats pixel-identical, minimum repeat IoU 1.000; this is reproducibility, not ground-truth accuracy.
+- Mean inference 0.93746 seconds/image; CPU explicitly selected in isolated Rembg source (separate environment under Tools/rembg-venv).
+- User-supplied summary reports visual_review=PENDING. Contact sheets reviewed qualitatively; all 96 retained provisionally, not individually approved. Targeted mask review and downstream validation remain necessary.
+- Source details and limitations: docs/LEVEL_2.md. Pin actual local run and checksums in docs/LEVEL_2_RUN.md using checkpoint verification before the next experiment.
+- Do not overwrite original images or change recorded mask outputs in place.
+
+## 12. Current limitations
+
+- Final individual mask approval and downstream feature-mask conventions still pending.
 - Real-image feature matching pending.
 - Confidence-guided hybrid selector pending.
 - Custom correspondence insertion pending.
@@ -262,14 +276,14 @@ Synthetic experiments are environment verification
 results and must remain separate from actual artifact
 reconstruction experiments.
 
-## 12. Next implementation steps
+## 13. Next implementation steps
 
-1. Read the verified working_images view and check processed paths.
-2. Pilot masks on all three rings and inspect edges and background leakage.
-3. Validate full-resolution mask alignment on the working PNG grid.
-4. Recheck foreground quality and review camera grouping.
-5. Freeze the approved mask manifest for both experiments.
-6. Generate candidate image pairs.
+1. Recheck and pin the existing provisional 96-image mask manifest and run provenance.
+2. Retain review flags; finalize mask approval or version corrections when required by downstream geometry.
+3. Generate deterministic candidate pairs and validate graph connectivity, including cross-ring links.
+4. Verify feature-mask coordinate conventions for both branches.
+5. Keep the same mask and pair manifests for baseline and hybrid comparisons.
+6. Preserve all run data for recovery.
 7. Establish a masked SIFT reconstruction baseline.
 8. Test CUDA dense reconstruction.
 9. Implement SuperPoint and LightGlue matching.
@@ -280,7 +294,7 @@ reconstruction experiments.
 14. Evaluate sparse and dense reconstruction.
 15. Generate and assess the Buddha mesh.
 
-## 13. Research constraints
+## 14. Research constraints
 
 - Preserve original photographs.
 - Maintain independent baseline and hybrid experiments.
@@ -292,7 +306,7 @@ reconstruction experiments.
 - Preserve raw meshes before recovery operations.
 - Never fabricate experimental results.
 
-## 14. Immediate objective
+## 15. Immediate objective
 
 Complete a working Buddha reconstruction through
 diagram Stage 8, including mesh generation and
