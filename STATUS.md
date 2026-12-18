@@ -16,7 +16,9 @@ Mesh Optimization.
 - Level 3: Candidate image-pair generation and graph
   verification passed.
 - Level 4: Masked SIFT extraction and independent checkpoint passed.
-- Next: Level 5 — SuperPoint feature detection and description.
+- Level 5: SuperPoint extraction and independent verification passed.
+- Level 6: Classical and learned matching independently verified.
+- Next: Level 7 — Geometric verification using RANSAC.
 - Primary object: Buddha statue.
 - Immediate target: Diagram Stage 8.
 - Defense date reported as 21 December 2026, Nepal time. Hour unconfirmed.
@@ -439,3 +441,79 @@ runs/superpoint-features-20261218-173738-896445
 Level 6: Classical SIFT and learned LightGlue matching.
 Use the same 934 candidate pairs for both branches.
 Preserve 3626 recovery pairs and all feature outputs.
+
+## Level 6 Checkpoint
+
+Date: 18 December 2026
+
+- Object: Buddha-S01
+- Technical verification: PASS
+- Candidate pairs: 934
+- Preserved recovery pairs: 3626
+- Original feature archives audited: 192
+- Full matching archives audited: 1868
+- Pilot matching archives audited: 24
+- Pilot overlays decoded: 24
+- Matching execution failures: 0
+
+### Classical SIFT branch
+
+- Matcher: OpenCV BFMatcher
+- Distance: L2
+- Lowe ratio threshold: 0.75
+- Successful pairs: 934
+- Total raw correspondences: 34608
+- Minimum matches: 4
+- Median matches: 21
+- Maximum matches: 1431
+- Zero-match pairs: 0
+- Matching time: 73.8114 seconds
+
+### Learned LightGlue branch
+
+- Features: SuperPoint
+- Device: CUDA RTX 4050
+- Filtering threshold: 0.10
+- Successful pairs: 934
+- Total raw correspondences: 717917
+- Minimum matches: 0
+- Median matches: 619
+- Maximum matches: 2654
+- Zero-match pairs: 1
+- Zero-match pair: BOTTOM-030/MID-019
+- Matching time: 78.7243 seconds
+- Peak allocated GPU memory: 531.5684 MiB
+
+### Reproducibility
+
+- SIFT pilot/full exact indices: 12/12
+- SIFT pilot/full exact scores: 12/12
+- LightGlue pilot/full exact indices: 12/12
+- LightGlue pilot/full exact scores: 12/12
+
+### Pinned runs
+
+- runs/matching-inputs-20261218-181030-166443
+- runs/matching-pilot-20261218-181425-267561
+- runs/matching-full-20261218-181657-630627
+- runs/matching-audit-20261218-182853-742808
+
+### Remaining limitations
+
+- Individual mask review: PENDING
+- Geometric verification: NOT_RUN
+- Raw match counts do not establish accuracy.
+- Camera calibration metadata unavailable.
+- Real-object reconstruction remains unverified.
+
+### Next module
+
+Level 7: Independent geometric verification using RANSAC.
+
+Use the saved raw correspondences from both branches.
+Preserve original feature indices and matching scores.
+Estimate fundamental matrices in working-image coordinates.
+Save inlier masks, geometric models and residual errors.
+Retain failed and insufficient-correspondence pair records.
+Do not select the hybrid branch yet.
+
