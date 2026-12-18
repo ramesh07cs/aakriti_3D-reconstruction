@@ -387,3 +387,55 @@ Level 5: SuperPoint feature detection and description.
 Use the same pinned working images, foreground masks
 and coordinate system. Preserve SIFT outputs unchanged.
 Use the local RTX 4050 for learned feature extraction.
+
+
+## Level 5 Checkpoint
+
+Date: 18 December 2026
+
+- Object: Buddha-S01
+- Technical verification: PASS
+- Images processed: 96/96
+- Failed images: 0
+- Feature archives independently audited: 96
+- SIFT archives rechecked: 96
+- Decodable overlays: 96
+- Initially detected keypoints: 417710
+- Foreground keypoints: 376396
+- Retained SuperPoint keypoints: 339043
+- Descriptor dimension: 256
+- Minimum keypoints: 2338
+- Median keypoints: 3567.5
+- Maximum keypoints: 4096
+- Median grid coverage: 100 percent
+- Boundary-risk percentage: 16.3348 percent
+- Weak-feature images: 0
+- Zero-feature images: 0
+- Extraction time: 15.1914 seconds
+- Total execution time: 91.9105 seconds
+- Peak allocated GPU memory: 1553.3555 MiB
+- Pilot/full exact array agreement: 3/3
+- Automatic image exclusions: 0
+
+### Pinned run
+
+runs/superpoint-features-20261218-173738-896445
+
+### Remaining limitations
+
+- Individual mask review: PENDING
+- Overlay visual approval: PENDING
+- Geometric verification: NOT_RUN
+- Real reconstruction remains unverified.
+
+### Documentation
+
+- docs/LEVEL_5.md
+- docs/LEVEL_5_RUN.md
+- docs/LEVEL_6_HANDOFF.md
+
+### Next module
+
+Level 6: Classical SIFT and learned LightGlue matching.
+Use the same 934 candidate pairs for both branches.
+Preserve 3626 recovery pairs and all feature outputs.
