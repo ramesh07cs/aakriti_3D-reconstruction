@@ -866,3 +866,67 @@ SIFT: incomplete classical baseline.
 Level 13 - Coordinate Alignment and Normalization.
 
 See docs/LEVEL_13_HANDOFF.md.
+
+## Level 13 Checkpoint
+
+Date: 19 December 2026
+Object: Buddha-S01
+
+- Coordinate normalization and alignment: technical PASS.
+- Original models verified: 3.
+- Normalized models: 3.
+- Aligned comparison models: 2.
+- Transformations independently verified: 5.
+- Point transformation checks: 132011.
+- Observation transformation checks: 666686.
+- Direct projection samples: 656.
+- Maximum projection discrepancy: 2.046363079e-12 px.
+- Original binary files verified: 15.
+- Generated artifacts verified: 37.
+- Track and observation identities: PASS.
+- Original, normalized and aligned models unchanged: PASS.
+- Points removed: 0.
+
+### Alignment findings
+
+- Learned/hybrid common cameras: 96.
+- SIFT/hybrid common cameras: 20.
+- Learned camera RMSE: 0.126559 -> 0.007788.
+- SIFT camera RMSE: 1.092298 -> 0.064909.
+- Learned relative RMSE: 0.008886.
+- SIFT relative RMSE: 0.159824.
+- Learned mean rotation difference: 0.133728 degrees.
+- SIFT mean rotation difference: 4.002792 degrees.
+
+All transformations preserve projections within numerical
+tolerance. Relative camera agreement does not establish
+physical reconstruction accuracy.
+
+### Pinned independent audit
+
+runs/coordinate-alignment-audit-20261219-110828-680270
+
+Summary SHA256:
+75888aa8104f6e302368bec9d298b119d1b15e70dc5e93d8b1b0b2fb284185bf
+
+### Primary dense input
+
+runs/coordinate-normalization-20261219-110102-313471/hybrid/sparse/0
+
+### Remaining limitations
+
+- Final visual mask approval pending.
+- Camera calibration and distortion concerns.
+- Repeated-image tracks.
+- Absolute geometric accuracy: NOT_ESTABLISHED.
+- Physical vertical axis: NOT_ESTABLISHED.
+- Metric scale: NOT_ESTABLISHED.
+- Surface completeness: NOT_ESTABLISHED.
+- Dense reconstruction: NOT_RUN.
+- ML selector training: POSTPONED.
+
+### Next module
+
+Level 14 - Dense Multi-View Stereo Reconstruction.
+
+See docs/LEVEL_14_HANDOFF.md.
