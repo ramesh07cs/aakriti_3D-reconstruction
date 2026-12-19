@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "policy_id": "level14_dense_v1",
+  "object": "Buddha-S01",
+  "branch": "hybrid",
+  "source_preflight": "runs/dense-inputs-20261219-115503-496463/summary.json",
+  "source_preflight_sha256": "88fa83292aa0209d4d0fcbea23d5ab858a628fcc02a6e479fd1fa201b014cc6b",
+  "colmap_path": "C:\\FINAL_YEAR_PROJECT\\Tools\\COLMAP\\COLMAP.bat",
+  "image_root": "data/processed",
+  "primary_model": "runs/coordinate-normalization-20261219-110102-313471/hybrid/sparse/0",
+  "fallback_model": "runs/sfm-hybrid-primary-20261218-223734-7506173/sparse/0",
+  "comparison_model": "runs/coordinate-normalization-20261219-110102-313471/learned/sparse/0",
+  "image_undistorter": {
+    "output_type": "COLMAP",
+    "max_image_size": 1024
+  },
+  "pilot": {
+    "target_reference_images_min": 8,
+    "target_reference_images_max": 12,
+    "max_source_images_per_reference": 8,
+    "selection": "overlap_baseline_and_ring_support",
+    "require_source_depth_dependencies": true,
+    "separate_workspace": true
+  },
+  "patch_match_stereo": {
+    "PatchMatchStereo.max_image_size": 1024,
+    "PatchMatchStereo.gpu_index": 0,
+    "PatchMatchStereo.geom_consistency": true,
+    "PatchMatchStereo.filter": true,
+    "PatchMatchStereo.cache_size": 1.0
+  },
+  "stereo_fusion": {
+    "input_type": "geometric",
+    "StereoFusion.max_image_size": 1024,
+    "StereoFusion.num_threads": 4,
+    "StereoFusion.use_cache": true,
+    "StereoFusion.cache_size": 1.0,
+    "StereoFusion.min_num_pixels": 5
+  },
+  "foreground_policy": {
+    "original_mask_approval": "PENDING",
+    "direct_patchmatch_mask_support": false,
+    "fusion_mask_support": true,
+    "fusion_mask_option": "StereoFusion.mask_path",
+    "require_undistorted_mask_grid": true,
+    "require_visual_alignment_review": true,
+    "apply_mask_during_fusion": "DEFERRED",
+    "preserve_original_masks": true
+  },
+  "full_reconstruction": {
+    "target_registered_images": 96,
+    "max_source_images_per_reference": 8,
+    "require_pilot_review": true,
+    "execution_approved": false,
+    "separate_workspace": true
+  },
+  "recovery_policy": {
+    "reduced_source_view_limit": 6,
+    "reduced_max_image_size": 800,
+    "require_separate_experiment": true
+  },
+  "preservation": {
+    "preserve_original_models": true,
+    "preserve_original_photographs": true,
+    "preserve_depth_maps": true,
+    "preserve_normal_maps": true,
+    "preserve_raw_fused_cloud": true,
+    "perform_point_cloud_cleaning": false
+  },
+  "claim_boundaries": {
+    "metric_scale": "NOT_ESTABLISHED",
+    "absolute_geometry_accuracy": "NOT_ESTABLISHED",
+    "surface_completeness": "NOT_ESTABLISHED",
+    "hybrid_superiority": "NOT_ESTABLISHED"
+  }
+}

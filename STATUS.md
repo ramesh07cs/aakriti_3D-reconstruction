@@ -930,3 +930,44 @@ runs/coordinate-normalization-20261219-110102-313471/hybrid/sparse/0
 Level 14 - Dense Multi-View Stereo Reconstruction.
 
 See docs/LEVEL_14_HANDOFF.md.
+
+## Level 14 Checkpoint
+
+Date: 19 December 2026
+Object: Buddha-S01
+
+- Technical verification: PASS.
+- Visual assessment: CONDITIONAL PASS.
+- Dense reconstruction: COMPLETED.
+- Reference images: 96.
+- Generated and decoded maps: 384.
+- Full PatchMatch runtime: 1342.606 seconds.
+- Mean geometric depth coverage: 36.233224%.
+- Stereo fusion runtime: 39.365 seconds.
+- Dense points: 636440.
+- Exact duplicate points: 0.
+- Finite coordinates: PASS.
+- Colors and normals: available.
+- Raw dense cloud integrity: PASS.
+
+### Pinned dense input for Level 15
+
+runs/dense-full-hybrid-20261219-131121-033119/fusion-geometric-20261219-134800-676818/fused.ply
+
+SHA256:
+6a98b2f6f00e6bef003d3a1b4c18169e97c27c37940407c3981bc6dbe1db8e86
+
+### Remaining limitations
+
+- Background contamination and isolated points.
+- Uneven density and surface noise.
+- Final foreground mask approval pending.
+- Physical scale: NOT_ESTABLISHED.
+- Absolute geometric accuracy: NOT_ESTABLISHED.
+- Surface completeness: NOT_ESTABLISHED.
+
+### Next module
+
+Level 15 - Point Cloud Processing.
+
+See docs/LEVEL_15_HANDOFF.md.
