@@ -1,0 +1,65 @@
+{
+  "label": "buddha-baseline",
+  "created": "2026-12-20T02:35:43",
+  "root": "C:\\FINAL_YEAR_PROJECT\\Aakriti",
+  "hash_algorithm": "SHA-256 (streamed, 8388608-byte chunks)",
+  "excluded_directories": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "baseline_protection"
+  ],
+  "symlinks": "skipped",
+  "protected_files": 8941,
+  "protected_bytes": 6306284556,
+  "groups": {
+    "(root files)": {
+      "files": 10,
+      "bytes": 60395
+    },
+    "configs": {
+      "files": 4,
+      "bytes": 7198
+    },
+    "data": {
+      "files": 222,
+      "bytes": 923407876
+    },
+    "defense": {
+      "files": 119,
+      "bytes": 49517249
+    },
+    "docs": {
+      "files": 59,
+      "bytes": 227643
+    },
+    "reference": {
+      "files": 18,
+      "bytes": 109202
+    },
+    "runs": {
+      "files": 8407,
+      "bytes": 4780737768
+    },
+    "scripts": {
+      "files": 82,
+      "bytes": 1074489
+    },
+    "src": {
+      "files": 18,
+      "bytes": 102712
+    },
+    "weights": {
+      "files": 2,
+      "bytes": 551040024
+    }
+  },
+  "git_head": "1a184a10ee41016cac6c9d199b1a1d5f7f83a224",
+  "git_tracked_files": 170,
+  "manifest_sha256": "d537898cd4caddb19f41e76c91ca0f675d01d79cf48b63ad551d88cb22ee21bf",
+  "git_state_sha256": "0e59a4eea65afaa9bb3b944395cb5b811b0d8de6cc7150b30053cb2f1497e585",
+  "tracked_inventory_sha256": "6f21eb7c0894d2cae3498650f7e4ef13d2ae3743a942fb9ef1881df4d807dd68",
+  "generator_sha256": "abf79ccc0c12aa193f1bd25540ecec1323f808b01938aeaa8072d60d48c8d668",
+  "python": "3.11.7",
+  "platform": "Windows-10-10.0.26300-SP0"
+}

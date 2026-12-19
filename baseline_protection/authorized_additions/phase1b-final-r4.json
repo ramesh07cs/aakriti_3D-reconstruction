@@ -1,0 +1,126 @@
+{
+  "authorized_deletions": [
+    {
+      "authorized_by": "project owner (user statement)",
+      "path": "project_audit.md",
+      "reason": "Deleted by project owner (stated in session 2026-12-20): similar file exists at defense/PROJECT_AUDIT.md",
+      "sha256": "a28c26c4dc237087d0c9ae5e836118ec820d4f63d6f61b30e4f2c7950e612b4e",
+      "size_bytes": 20277
+    }
+  ],
+  "created": "2026-12-19T21:46:41+00:00",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "41590fd737f4c90ba186a0910968ab595682f3a4835e74865b8aa0ee8b9e1ccc",
+      "size_bytes": 217
+    },
+    {
+      "path": "configs/pipeline/object_config.example.json",
+      "sha256": "6fcd7d7078a68c3dae8c6749aa47fc873fc318cc3c1aaae81cdd07f7e6a9a926",
+      "size_bytes": 705
+    },
+    {
+      "path": "docs/PIPELINE_PHASE_1A.md",
+      "sha256": "8c42ed746344ee9f0a53d9f1606ca35ef440565c63ab9b80d19793466421c274",
+      "size_bytes": 4061
+    },
+    {
+      "path": "docs/PIPELINE_PHASE_1B.md",
+      "sha256": "219089f55fd9d30ba772b5c75d8c61b5b9f797ccc4fc4fa5d7c6bbdc70b0c1f5",
+      "size_bytes": 13303
+    },
+    {
+      "path": "src/aakriti_pipeline/__init__.py",
+      "sha256": "ac87ce5bbd4812817c458759aa54db97f1031b8e6e76c8d05e29f5455417b1ce",
+      "size_bytes": 183
+    },
+    {
+      "path": "src/aakriti_pipeline/artifacts.py",
+      "sha256": "ae4cd06fa8aef8af963586cf7db2f1b50355e0ac56a49a487ce159e4f518eb8e",
+      "size_bytes": 2961
+    },
+    {
+      "path": "src/aakriti_pipeline/baseline.py",
+      "sha256": "39f1600c725338f3465b9b5e17d92457271ab483ffd4d64415ec4a08f4bbcddf",
+      "size_bytes": 8245
+    },
+    {
+      "path": "src/aakriti_pipeline/config.py",
+      "sha256": "34ce81c8e71b1ea56f881ae4eba39978d973c32372cbd81438765e57e23a8761",
+      "size_bytes": 7700
+    },
+    {
+      "path": "src/aakriti_pipeline/errors.py",
+      "sha256": "4cee63cfd2b05bddbd46ce4a014d1c9e02ee3bb26f76d34f5837a212e43eeca0",
+      "size_bytes": 594
+    },
+    {
+      "path": "src/aakriti_pipeline/events.py",
+      "sha256": "b9fa9f33d0e07adddbb00d340b2d00ddded8c51f048f72cdd898d03b9757b417",
+      "size_bytes": 1050
+    },
+    {
+      "path": "src/aakriti_pipeline/fileio.py",
+      "sha256": "fecc4ff6991299863a5bdf0a122ee759d39e7bf596b2a2e579d11f85e9d9527c",
+      "size_bytes": 2334
+    },
+    {
+      "path": "src/aakriti_pipeline/locking.py",
+      "sha256": "acb037c8bb78277912794a5914610248345c5a57f8f732eb01953c16c64c89a2",
+      "size_bytes": 3299
+    },
+    {
+      "path": "src/aakriti_pipeline/paths.py",
+      "sha256": "7dce6bcb3481011dd659af04dd66aa38d862a69d544540b3e2b91f6036cb7840",
+      "size_bytes": 6043
+    },
+    {
+      "path": "src/aakriti_pipeline/session.py",
+      "sha256": "fbee276856000b0a332a22cdd1d0411bd5289e0d7ff937e33059c4f541d6791c",
+      "size_bytes": 13371
+    },
+    {
+      "path": "src/aakriti_pipeline/state.py",
+      "sha256": "6fc60193e0d5630952db64a612c8543fd802b1fe8a74cb035a20c1de8e311ed7",
+      "size_bytes": 7435
+    },
+    {
+      "path": "tests/aakriti_pipeline/_fixtures.py",
+      "sha256": "31522b14ad3435404b0012409363c0d2634457ae31e72130e7163a422e05258f",
+      "size_bytes": 3475
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_baseline.py",
+      "sha256": "6afa4c1db8f7af63c4bf520708c14e3138953e3122923318481606a11c99805a",
+      "size_bytes": 6869
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_config.py",
+      "sha256": "53b1dbc702fc10939e149662d3c902a2fb7e62ac9ee8566f2727cb73c6e5eb71",
+      "size_bytes": 3997
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_fileio.py",
+      "sha256": "1226fdc1f4593fca851c4f6fa8949e2806529ec9dc9a6e45af0a50f3218b6ccb",
+      "size_bytes": 2795
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_locking.py",
+      "sha256": "550179cf2d38a396bac54e24e6f6ff61881bf0f7e9092da593a90ed57d53ce7f",
+      "size_bytes": 2810
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_paths.py",
+      "sha256": "bd847dcc56f4ac0121092d731453c39608142a2dad5e15349d679ddc6a216040",
+      "size_bytes": 5589
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_session.py",
+      "sha256": "da74773beb61187744a1ac1926ac251224ffbb188c537ef8dbe8c5d554a87e07",
+      "size_bytes": 18514
+    }
+  ],
+  "manifest": "baseline_protection/manifests/buddha-baseline-20261220-023303",
+  "note": "Phase 1B additions incl. .gitattributes + owner-authorized deletion of project_audit.md"
+}

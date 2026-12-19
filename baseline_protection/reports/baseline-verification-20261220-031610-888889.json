@@ -1,0 +1,41 @@
+{
+  "authorized_additions": [
+    "configs/pipeline/object_config.example.json",
+    "docs/PIPELINE_PHASE_1A.md",
+    "docs/PIPELINE_PHASE_1B.md",
+    "src/aakriti_pipeline/__init__.py",
+    "src/aakriti_pipeline/artifacts.py",
+    "src/aakriti_pipeline/baseline.py",
+    "src/aakriti_pipeline/config.py",
+    "src/aakriti_pipeline/errors.py",
+    "src/aakriti_pipeline/events.py",
+    "src/aakriti_pipeline/fileio.py",
+    "src/aakriti_pipeline/locking.py",
+    "src/aakriti_pipeline/paths.py",
+    "src/aakriti_pipeline/session.py",
+    "src/aakriti_pipeline/state.py",
+    "tests/aakriti_pipeline/_fixtures.py",
+    "tests/aakriti_pipeline/test_baseline.py",
+    "tests/aakriti_pipeline/test_config.py",
+    "tests/aakriti_pipeline/test_fileio.py",
+    "tests/aakriti_pipeline/test_locking.py",
+    "tests/aakriti_pipeline/test_paths.py",
+    "tests/aakriti_pipeline/test_session.py"
+  ],
+  "authorized_modified": [],
+  "expected_files": 8941,
+  "files_rehashed": 8940,
+  "inventory": "baseline_protection/authorized_additions/phase1b-final.json",
+  "inventory_missing": [],
+  "manifest": "baseline_protection\\manifests\\buddha-baseline-20261220-023303",
+  "manifest_problems": [],
+  "missing": [
+    "project_audit.md"
+  ],
+  "modified": [],
+  "recorded_files": 8941,
+  "size_changed": [],
+  "status": "FAIL",
+  "unauthorized_additions": [],
+  "verified_at": "2026-12-19T21:31:10+00:00"
+}

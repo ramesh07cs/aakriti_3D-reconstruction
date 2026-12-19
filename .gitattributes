@@ -1,0 +1,7 @@
+# Preserve exact bytes for research reproducibility
+baseline_protection/** -text
+src/aakriti_pipeline/** -text
+tests/aakriti_pipeline/** -text
+configs/pipeline/** -text
+docs/PIPELINE_*.md -text
+.gitattributes -text

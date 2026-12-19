@@ -1,0 +1,18 @@
+{
+  "config_version": "1",
+  "object": "example",
+  "session": "s01",
+  "display_name": "Example object (template, not a real dataset)",
+  "raw_inputs": ["data/raw/Example"],
+  "image_extensions": [".jpg", ".jpeg", ".png"],
+  "rings": [
+    {"name": "top", "order": 0, "expected_images": null, "min_images": null},
+    {"name": "mid", "order": 1, "expected_images": null, "min_images": null},
+    {"name": "bottom", "order": 2, "expected_images": null, "min_images": null}
+  ],
+  "capture_order": "ring_then_angle",
+  "rotation_step_deg": null,
+  "tools": {"colmap": null, "python": null},
+  "approval_stages": [],
+  "protected_manifest": "baseline_protection/manifests/buddha-baseline-20261220-023303"
+}

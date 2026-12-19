@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-20T02:58:04",
+  "manifest": "C:\\FINAL_YEAR_PROJECT\\Aakriti\\baseline_protection\\manifests\\buddha-baseline-20261220-023303",
+  "status": "PASS",
+  "recorded_files": 8941,
+  "expected_files": 8941,
+  "files_rehashed": 8941,
+  "bytes_rehashed": 6306284556,
+  "missing": [],
+  "modified": [],
+  "size_changed": [],
+  "manifest_problems": [],
+  "added_unprotected_files": [
+    "docs/PIPELINE_PHASE_1A.md"
+  ],
+  "verifier_sha256": "de4e0b868587c6f8764776f22a39fd67e1890ecaff9e7f2e78e11c5c7fe270d8"
+}
