@@ -29,7 +29,8 @@ def utcnow():
 
 
 class StateStore:
-    def __init__(self, path, object_id, session_id, lock, approval_stages=(), clock=utcnow):
+    def __init__(self, path, object_id, session_id, lock, approval_stages=(), clock=utcnow, experiment_id=None):
+        self.experiment_id = experiment_id
         self.path = path
         self.object_id = object_id
         self.session_id = session_id
@@ -41,7 +42,7 @@ class StateStore:
     def _skeleton(self):
         return {"schema_version": SCHEMA_VERSION, "object": self.object_id,
                 "session": self.session_id, "created_at": self.clock(), "updated_at": None,
-                "stages": {}}
+                "experiment_id": self.experiment_id, "execution_class": None, "stages": {}}
 
     def load(self):
         if not self.path.exists():
@@ -54,6 +55,10 @@ class StateStore:
             raise CrossObjectError(
                 f"state file belongs to {state.get('object')}/{state.get('session')}, "
                 f"not {self.object_id}/{self.session_id}")
+        bound = state.get("experiment_id")
+        if bound is not None and self.experiment_id is not None and bound != self.experiment_id:
+            raise CrossObjectError(
+                f"session results are bound to experiment {bound!r}; configuration says {self.experiment_id!r}")
         for stage, entry in state["stages"].items():
             for i, a in enumerate(entry.get("attempts", []), 1):
                 if a.get("status") not in STATUSES or a.get("attempt") != i:
@@ -80,6 +85,8 @@ class StateStore:
         if not self.lock.held:
             raise StateError("state mutation requires the session lock")
         state = self.load()
+        if state.get("experiment_id") is None and self.experiment_id is not None:
+            state["experiment_id"] = self.experiment_id  # bind legacy/unbound state on first write
         result = fn(state)
         state["updated_at"] = self.clock()
         atomic_write_json(self.path, state)
@@ -88,8 +95,15 @@ class StateStore:
     def initialize(self):
         self._mutate(lambda s: None)
 
-    def begin_attempt(self, stage, run_dir, script, config_sha256, inputs):
+    def begin_attempt(self, stage, run_dir, script, config_sha256, inputs, labels=None):
         def fn(state):
+            if labels:
+                bound = state.get("execution_class")
+                if bound is not None and bound != labels["execution_class"]:
+                    raise CrossObjectError(
+                        f"session is bound to execution class {bound!r}; a {labels['execution_class']!r} "
+                        f"attempt would mix synthetic and real results")
+                state["execution_class"] = labels["execution_class"]
             prev = self.latest(state, stage)
             if prev and prev["status"] == RUNNING:
                 raise StateError(f"stage {stage} already has a RUNNING attempt (#{prev['attempt']})")
@@ -103,6 +117,8 @@ class StateStore:
                  "started_at": now, "ended_at": None, "script": script,
                  "config_sha256": config_sha256, "inputs": inputs, "outputs": [], "failure": None,
                  "approval": None, "superseded": None, "history": [{"status": RUNNING, "at": now}]}
+            if labels:
+                a.update({k: labels[k] for k in ("execution_class", "inference", "experiment_id")})
             attempts.append(a)
             return dict(a)
         return self._mutate(fn)

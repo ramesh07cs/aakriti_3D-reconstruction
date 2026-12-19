@@ -73,7 +73,7 @@ def write_json_exclusive(path, obj):
 
 
 def read_csv(path):
-    with open(path, "r", encoding="utf-8", newline="") as f:
+    with open(path, "r", encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
 
 

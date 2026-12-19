@@ -1,0 +1,231 @@
+{
+  "authorized_deletions": [
+    {
+      "authorized_by": "project owner (user statement)",
+      "path": "project_audit.md",
+      "reason": "Deleted by project owner (stated in session 2026-12-20): similar file exists at defense/PROJECT_AUDIT.md",
+      "sha256": "a28c26c4dc237087d0c9ae5e836118ec820d4f63d6f61b30e4f2c7950e612b4e",
+      "size_bytes": 20277
+    }
+  ],
+  "created": "2026-12-19T22:43:24+00:00",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "6ad0e23f6e4363a24b82019bbd37146aeaa3c1abe5df6bb1d2329c05f9f3057b",
+      "size_bytes": 235
+    },
+    {
+      "path": "configs/pipeline/levels_1_3.example.json",
+      "sha256": "92dd94edfe620cbb644fe6b432957905c515e5dca2a4c83ef120b657279eecc2",
+      "size_bytes": 952
+    },
+    {
+      "path": "configs/pipeline/object_config.example.json",
+      "sha256": "6fcd7d7078a68c3dae8c6749aa47fc873fc318cc3c1aaae81cdd07f7e6a9a926",
+      "size_bytes": 705
+    },
+    {
+      "path": "docs/PIPELINE_PHASE_1A.md",
+      "sha256": "8c42ed746344ee9f0a53d9f1606ca35ef440565c63ab9b80d19793466421c274",
+      "size_bytes": 4061
+    },
+    {
+      "path": "docs/PIPELINE_PHASE_1B.md",
+      "sha256": "219089f55fd9d30ba772b5c75d8c61b5b9f797ccc4fc4fa5d7c6bbdc70b0c1f5",
+      "size_bytes": 13303
+    },
+    {
+      "path": "docs/PIPELINE_PHASE_2.md",
+      "sha256": "5a43fc140f063aee8117e231e86d52a651b33041a27ef44c7ebb1504051be50e",
+      "size_bytes": 15823
+    },
+    {
+      "path": "src/aakriti_pipeline/__init__.py",
+      "sha256": "ac87ce5bbd4812817c458759aa54db97f1031b8e6e76c8d05e29f5455417b1ce",
+      "size_bytes": 183
+    },
+    {
+      "path": "src/aakriti_pipeline/artifacts.py",
+      "sha256": "ae4cd06fa8aef8af963586cf7db2f1b50355e0ac56a49a487ce159e4f518eb8e",
+      "size_bytes": 2961
+    },
+    {
+      "path": "src/aakriti_pipeline/baseline.py",
+      "sha256": "afc5d4aa42f76f3dfb4dec7f3389164e510aca8eaf6134288396b9f37e05ab7d",
+      "size_bytes": 8586
+    },
+    {
+      "path": "src/aakriti_pipeline/capture.py",
+      "sha256": "abfbaf30515df527d8375b73d00344270a4e1f92366a48af48c482eb81cdd21e",
+      "size_bytes": 4525
+    },
+    {
+      "path": "src/aakriti_pipeline/config.py",
+      "sha256": "e857136ce511ed806b9263b47645bd65111ed927ac63e4cb159b9dc37f95a975",
+      "size_bytes": 10219
+    },
+    {
+      "path": "src/aakriti_pipeline/errors.py",
+      "sha256": "e30455fc45d60739ecbe7c07e845e1e5362b546455f41b33355cebb6f4ec26a6",
+      "size_bytes": 930
+    },
+    {
+      "path": "src/aakriti_pipeline/events.py",
+      "sha256": "b9fa9f33d0e07adddbb00d340b2d00ddded8c51f048f72cdd898d03b9757b417",
+      "size_bytes": 1050
+    },
+    {
+      "path": "src/aakriti_pipeline/fileio.py",
+      "sha256": "dd7dcad3aa164d86f5daa772cb38b0667547822c1f1af0a3780f70fefb17eb76",
+      "size_bytes": 2424
+    },
+    {
+      "path": "src/aakriti_pipeline/locking.py",
+      "sha256": "acb037c8bb78277912794a5914610248345c5a57f8f732eb01953c16c64c89a2",
+      "size_bytes": 3299
+    },
+    {
+      "path": "src/aakriti_pipeline/methodology.py",
+      "sha256": "dcbd65b327cfca4a641d50ff4228b6f00f86890c9f5b4da6fd35fd61b1263c3f",
+      "size_bytes": 5513
+    },
+    {
+      "path": "src/aakriti_pipeline/pairing.py",
+      "sha256": "e4aac8c45f58f28514c70381e0b23f81f487f42ae41ff8b4f507fba88e9398da",
+      "size_bytes": 3345
+    },
+    {
+      "path": "src/aakriti_pipeline/paths.py",
+      "sha256": "a608c62e61795598c78001006b8a2febdef769b50737c118476a80c8242425e4",
+      "size_bytes": 7441
+    },
+    {
+      "path": "src/aakriti_pipeline/rembg_worker.py",
+      "sha256": "6902dc8aaa2904d94c5e43eeebb92ed637aa5839f9b76716190afb28213e61bf",
+      "size_bytes": 7372
+    },
+    {
+      "path": "src/aakriti_pipeline/research.py",
+      "sha256": "7ce35e984249dd39de5a6d8e1fa2784ff32227f6a649643374e4e75294f4e18b",
+      "size_bytes": 11649
+    },
+    {
+      "path": "src/aakriti_pipeline/results.py",
+      "sha256": "73f35ec8c16b133ced7103df673987640367dc09b112caa8d5c34f71db0cddaa",
+      "size_bytes": 3804
+    },
+    {
+      "path": "src/aakriti_pipeline/session.py",
+      "sha256": "1ce0a2fef23eeca166d69c4b8f06708a168f0a4e05d8869387867a61e5ae5867",
+      "size_bytes": 17557
+    },
+    {
+      "path": "src/aakriti_pipeline/stages/__init__.py",
+      "sha256": "e60fd1da8480787ec67fd08534db3378ccb2b6c9e728e164523f1c36e26a97e8",
+      "size_bytes": 80
+    },
+    {
+      "path": "src/aakriti_pipeline/stages/common.py",
+      "sha256": "a8e3d6f44711e83a990d1fa16e13057469a9c725393e8f95cfd23cf050baa2fc",
+      "size_bytes": 2901
+    },
+    {
+      "path": "src/aakriti_pipeline/stages/level1.py",
+      "sha256": "ffa6dc1962dfcaffc482d42e0cc799e350e5229bec1ccc50f8dacc591c219afc",
+      "size_bytes": 31262
+    },
+    {
+      "path": "src/aakriti_pipeline/stages/level1_catalog.py",
+      "sha256": "5698d71349845e5c5f234024cbb16b683a8221e1d79212d0ec087836093e2bde",
+      "size_bytes": 12362
+    },
+    {
+      "path": "src/aakriti_pipeline/stages/level2.py",
+      "sha256": "6a09ec78c35e0811ee2eb160a0e4ee230412dcc0c6e850797f4d1bc6ac9b672f",
+      "size_bytes": 28449
+    },
+    {
+      "path": "src/aakriti_pipeline/stages/level3.py",
+      "sha256": "71bf9b8fdc6869b8c16a1b0e1f3e2f4875db830558b74911d63981bfdb0e3cb2",
+      "size_bytes": 27200
+    },
+    {
+      "path": "src/aakriti_pipeline/state.py",
+      "sha256": "6fc60193e0d5630952db64a612c8543fd802b1fe8a74cb035a20c1de8e311ed7",
+      "size_bytes": 7435
+    },
+    {
+      "path": "tests/aakriti_pipeline/_fixtures.py",
+      "sha256": "31522b14ad3435404b0012409363c0d2634457ae31e72130e7163a422e05258f",
+      "size_bytes": 3475
+    },
+    {
+      "path": "tests/aakriti_pipeline/_synthetic.py",
+      "sha256": "24b3f37aaeb074d6aa5235948b713fbb8fdf2db61695751b0db2a0bf141f1c9a",
+      "size_bytes": 7515
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_baseline.py",
+      "sha256": "6afa4c1db8f7af63c4bf520708c14e3138953e3122923318481606a11c99805a",
+      "size_bytes": 6869
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_config.py",
+      "sha256": "53b1dbc702fc10939e149662d3c902a2fb7e62ac9ee8566f2727cb73c6e5eb71",
+      "size_bytes": 3997
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_fileio.py",
+      "sha256": "1226fdc1f4593fca851c4f6fa8949e2806529ec9dc9a6e45af0a50f3218b6ccb",
+      "size_bytes": 2795
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_level1.py",
+      "sha256": "5cd355219fcb92cb525f6c072780781c924d2d4d065765c17fcfdc3bf7dbe37e",
+      "size_bytes": 17558
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_level2.py",
+      "sha256": "91818023cc842b6f823a535b71b886cb911390faf0e9ec0d86627294481a752f",
+      "size_bytes": 15375
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_level3.py",
+      "sha256": "51055f77a7191cf6ff08e9fda5e883e513f451dc6e0d1b1d94a3b68bb726cecb",
+      "size_bytes": 16015
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_locking.py",
+      "sha256": "550179cf2d38a396bac54e24e6f6ff61881bf0f7e9092da593a90ed57d53ce7f",
+      "size_bytes": 2810
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_methodology.py",
+      "sha256": "78df8723797afb747a24960c422c38693e7a4009ac6fd416537b269ae57341b4",
+      "size_bytes": 3014
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_paths.py",
+      "sha256": "bd847dcc56f4ac0121092d731453c39608142a2dad5e15349d679ddc6a216040",
+      "size_bytes": 5589
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_phase2_infra.py",
+      "sha256": "884c9cd36358510a675dc9b8ff046feb9f75ce51cfdc4fbc76741569fb970240",
+      "size_bytes": 8653
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_results.py",
+      "sha256": "dc2a4eb98506373cf6b3b3f12e6e2c5e75ddae9427ae5296300c542a1937c6f8",
+      "size_bytes": 8170
+    },
+    {
+      "path": "tests/aakriti_pipeline/test_session.py",
+      "sha256": "da74773beb61187744a1ac1926ac251224ffbb188c537ef8dbe8c5d554a87e07",
+      "size_bytes": 18514
+    }
+  ],
+  "manifest": "baseline_protection/manifests/buddha-baseline-20261220-023303",
+  "note": "All Phase 2 additions incl. docs/PIPELINE_PHASE_2.md; Phase 1B files extended in Phase 2; .gitattributes as committed in a8e72dc. The unexpected missing defense .lnk shortcut is deliberately NOT authorized here."
+}

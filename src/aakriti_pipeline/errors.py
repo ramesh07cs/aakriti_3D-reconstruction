@@ -43,3 +43,11 @@ class ApprovalError(StateError):
 
 class LockError(PipelineError):
     pass
+
+
+class UnsupportedCaptureStructure(PipelineError):
+    """The declared capture structure is not supported by the preserved methodology."""
+
+
+class UnsupportedPilotDesign(PipelineError):
+    """The pilot-image manifest differs from the preserved pilot design and is not approved."""

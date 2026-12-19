@@ -15,9 +15,14 @@ RESERVED_NAMES = ({"con", "prn", "aux", "nul", "clock$"}
 CAPTURE_ORDERS = ("ring_then_angle", "angle_then_ring")
 _TOP_KEYS = {"config_version", "object", "session", "display_name", "raw_inputs", "image_extensions",
              "rings", "capture_order", "rotation_step_deg", "tools", "approval_stages",
-             "protected_manifest"}
+             "protected_manifest", "experiment_id", "within_ring_order", "segmentation"}
 _REQUIRED = {"config_version", "object", "session", "raw_inputs", "rings"}
 _RING_KEYS = {"name", "order", "expected_images", "min_images"}
+ORDER_BASES = ("filename_sequence", "exif_capture_time")
+_SEG_KEYS = {"worker_python", "cpu_threads", "weights_dir", "pilot_deviation_approval"}
+DEFAULT_EXPERIMENT_ID = "multi_object_v1"
+DEFAULT_SEGMENTATION = {"worker_python": None, "cpu_threads": 4, "weights_dir": "weights/rembg",
+                        "pilot_deviation_approval": None}
 
 
 def validate_identifier(value, kind="identifier"):
@@ -77,6 +82,9 @@ class PipelineConfig:
     tools: dict
     approval_stages: tuple
     protected_manifest: object
+    experiment_id: str = DEFAULT_EXPERIMENT_ID
+    within_ring_order: object = None   # None (undeclared) or {"basis": ..., "closed_loop": bool}
+    segmentation: object = None        # operational settings only; model/threshold are locked
 
     def to_dict(self):
         return {
@@ -88,6 +96,10 @@ class PipelineConfig:
             "capture_order": self.capture_order, "rotation_step_deg": self.rotation_step_deg,
             "tools": dict(self.tools), "approval_stages": list(self.approval_stages),
             "protected_manifest": self.protected_manifest,
+            "experiment_id": self.experiment_id,
+            "within_ring_order": None if self.within_ring_order is None
+            else {k: (dict(v) if isinstance(v, dict) else v) for k, v in self.within_ring_order.items()},
+            "segmentation": dict(self.segmentation or DEFAULT_SEGMENTATION),
         }
 
     @property
@@ -170,8 +182,50 @@ def parse_config(data):
     display = data.get("display_name", obj)
     if not isinstance(display, str) or not display.strip():
         raise ConfigError("display_name must be a non-empty string")
+    experiment = validate_identifier(data.get("experiment_id", DEFAULT_EXPERIMENT_ID), "experiment_id")
+    order = data.get("within_ring_order")
+    if order is not None:
+        if (not isinstance(order, dict) or not {"basis", "closed_loop"} <= set(order)
+                or set(order) - {"basis", "closed_loop", "groups", "methodology_approval"}
+                or order["basis"] not in ORDER_BASES or not isinstance(order["closed_loop"], bool)):
+            raise ConfigError(f"within_ring_order must be null or {{basis in {ORDER_BASES}, closed_loop: bool, "
+                              f"optional groups, optional methodology_approval}}")
+        clean = {"basis": order["basis"], "closed_loop": order["closed_loop"]}
+        if "groups" in order:
+            groups = order["groups"]
+            if not isinstance(groups, dict) or not groups:
+                raise ConfigError("within_ring_order.groups must map ring names to group settings")
+            clean["groups"] = {}
+            for ring, g in groups.items():
+                if ring not in names:
+                    raise ConfigError(f"within_ring_order.groups names an unconfigured ring: {ring!r}")
+                if not isinstance(g, dict) or not g or set(g) - {"closed_loop", "supplementary"} \
+                        or not all(isinstance(v, bool) for v in g.values()):
+                    raise ConfigError(f"group {ring!r}: allowed boolean keys are closed_loop, supplementary")
+                if g.get("supplementary") and g.get("closed_loop", order["closed_loop"]):
+                    raise ConfigError(f"group {ring!r}: a supplementary group is never a closed circular ring; "
+                                      f"set closed_loop to false")
+                clean["groups"][ring] = dict(g)
+        if "methodology_approval" in order:
+            approval = order["methodology_approval"]
+            if not isinstance(approval, str) or not approval.strip():
+                raise ConfigError("within_ring_order.methodology_approval must be a non-empty reference string")
+            clean["methodology_approval"] = approval
+        order = clean
+    seg = dict(DEFAULT_SEGMENTATION)
+    seg_in = data.get("segmentation", {})
+    if not isinstance(seg_in, dict) or set(seg_in) - _SEG_KEYS:
+        raise ConfigError(f"segmentation accepts only {sorted(_SEG_KEYS)} (model and threshold are locked)")
+    seg.update(seg_in)
+    if (isinstance(seg["cpu_threads"], bool) or not isinstance(seg["cpu_threads"], int)
+            or not 1 <= seg["cpu_threads"] <= 16):
+        raise ConfigError("segmentation.cpu_threads must be an integer in 1..16")
+    seg["weights_dir"] = _rel_path(seg["weights_dir"], "segmentation.weights_dir")
+    for key in ("worker_python", "pilot_deviation_approval"):
+        if seg[key] is not None and (not isinstance(seg[key], str) or not seg[key].strip()):
+            raise ConfigError(f"segmentation.{key} must be null or a non-empty string")
     return PipelineConfig(version, obj, sess, display, raw_inputs, tuple(exts), tuple(rings),
-                          order_kind, step, dict(tools), approvals, pm)
+                          order_kind, step, dict(tools), approvals, pm, experiment, order, seg)
 
 
 def load_config(path):

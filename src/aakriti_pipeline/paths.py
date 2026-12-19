@@ -123,3 +123,25 @@ class PathGuard:
         if target.exists() and (target.is_dir() or not overwrite):
             raise PathSafetyError(f"refusing to overwrite existing path: {rel}")
         return target
+
+    # -- consolidated research results -----------------------------------------------
+    def results_root(self, experiment_id, object_id, session_id):
+        for value, kind in ((experiment_id, "experiment_id"), (object_id, "object"),
+                            (session_id, "session")):
+            validate_identifier(value, kind)
+        return self.root / "results" / experiment_id / object_id / session_id
+
+    def check_results_write(self, path, experiment_id, object_id, session_id):
+        """Write guard for immutable result records: results/<experiment>/<object>/<session>/ only,
+        never a protected baseline file, never an existing path."""
+        target = self.resolve(path)
+        rel = self.to_rel(target)
+        if self.is_protected(rel):
+            raise ProtectedPathError(f"write to protected baseline file rejected: {rel}")
+        base = ("results", experiment_id, object_id, session_id)
+        parts = PurePosixPath(rel).parts
+        if parts[:4] != base or len(parts) <= 4:
+            raise ProtectedPathError(f"results write outside {'/'.join(base)}/ rejected: {rel}")
+        if target.exists():
+            raise PathSafetyError(f"refusing to overwrite existing result record: {rel}")
+        return target

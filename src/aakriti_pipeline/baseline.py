@@ -57,6 +57,10 @@ def in_pipeline_namespace(root, rel):
     if rel.startswith(DATA_NAMESPACE_PREFIX):
         return True
     parts = rel.split("/")
+    if len(parts) >= 5 and parts[0] == "results":  # results/<experiment>/<object>/<session>/...
+        exp, obj, sess = parts[1], parts[2], parts[3]
+        return (all(ID_RE.match(x) for x in (exp, obj, sess)) and not LEGACY_RUN_RE.search(obj)
+                and (Path(root) / "runs" / obj / sess / "pipeline_state.json").is_file())
     if len(parts) < 4 or parts[0] != "runs":
         return False
     obj, sess = parts[1], parts[2]
