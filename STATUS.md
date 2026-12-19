@@ -790,3 +790,79 @@ Object: Buddha-S01
 Level 12 - Sparse reconstruction quality assessment.
 
 See docs/LEVEL_12_HANDOFF.md.
+
+## Level 12 Checkpoint
+
+Date: 19 December 2026
+Object: Buddha-S01
+
+- Sparse reconstruction quality assessment: technical PASS.
+- All three experimental branches assessed.
+- Historical binary fingerprints: 15/15 PASS.
+- Checkpoint summaries verified: 6.
+- Generated artifacts verified: 75.
+- Diagnostic plots decoded: 10.
+- Registered camera records: 212.
+- Sparse points assessed: 87735.
+- Observations assessed: 441553.
+- Independent direct projection samples: 400.
+- Maximum direct projection discrepancy: 6.845e-13 px.
+- Original models unchanged: PASS.
+- Points removed: 0.
+
+### Comparative findings
+
+- Branch order: SIFT / learned / hybrid.
+- Registered images: 20 / 96 / 96.
+- Sparse points: 1410 / 42866 / 43459.
+- Mean point error (px): 0.634393 / 1.339665 / 1.318277.
+- Mean observation error (px): 0.674937 / 1.559388 / 1.536034.
+- Mean distinct views: 3.572340 / 5.050040 / 4.906855.
+- Cross-ring points: 1277 / 27805 / 29113.
+- Geometry diagnostic flags: 165 / 2010 / 2023.
+- Radial distortion flags: 0 / 17 / 17.
+- Learned/hybrid shared radial flags: 16.
+- Invalid projections: 0.
+- Nonpositive depths: 0.
+
+Hybrid has modest favorable differences in several metrics,
+but learned retains stronger distinct-view support.
+
+General hybrid superiority: NOT_ESTABLISHED.
+
+### Pinned runs
+
+- runs/sparse-quality-inputs-20261219-101219-364760
+- runs/sparse-quality-extraction-20261219-101520-931107
+- runs/sparse-quality-reprojection-20261219-101758-875929
+- runs/sparse-quality-camera-20261219-102144-840472
+- runs/sparse-quality-geometry-20261219-102426-574539
+- runs/sparse-quality-comparison-20261219-102717-472990
+- runs/sparse-quality-audit-20261219-102922-654474
+
+Independent audit summary SHA256:
+ccec1052ca1613887d88083ba1cfbd588df2d89fbcc3c9e4a0556b884d8d523a
+
+### Remaining limitations
+
+- Provisional camera calibration and possible image cropping.
+- Final visual mask approval pending.
+- Repeated-image tracks in all branches.
+- Spatial and radial distortion diagnostic flags.
+- Absolute geometric accuracy: NOT_ESTABLISHED.
+- Metric scale: NOT_ESTABLISHED.
+- Surface completeness: NOT_ESTABLISHED.
+- Dense reconstruction: NOT_RUN.
+- ML selector training: POSTPONED.
+
+### Development decision
+
+Hybrid: conditional dense reconstruction candidate.
+Learned: principal comparison baseline.
+SIFT: incomplete classical baseline.
+
+### Next module
+
+Level 13 - Coordinate Alignment and Normalization.
+
+See docs/LEVEL_13_HANDOFF.md.
