@@ -1,0 +1,156 @@
+[
+  {
+    "figure": "C01_L04_L05_features.png",
+    "sha256": "de2837cc8b3048c2e9f46aa3fdd38b9657315a47947737e0df7bfa8073f9d243",
+    "sources": [
+      {
+        "path": "runs/sift-features-20261218-170559-065929/summary.json",
+        "sha256": "0d34c127be23853c1771094cb2535bbea0d8f6efba30421fe8a7ea3d7c86fa6d"
+      },
+      {
+        "path": "runs/superpoint-features-20261218-173738-896445/summary.json",
+        "sha256": "facec2fc4729bb5a1e77577628263bdf71bdd539fdafbd29a711fef65ba1bbc7"
+      }
+    ],
+    "caption_note": "96 images per branch; feature count and spatial coverage are not geometric accuracy."
+  },
+  {
+    "figure": "C02_L06_L07_matching.png",
+    "sha256": "c4280ae49ec6bada06c861666190bc44959698f291c845d38e8333310b48a631",
+    "sources": [
+      {
+        "path": "runs/matching-full-20261218-181657-630627/summary.json",
+        "sha256": "483b4f6706ddb501b6b06111b4bb4f57769dd3e93f5060ee3ab5b964126f5505"
+      },
+      {
+        "path": "runs/geometry-full-20261218-190218-811376/summary.json",
+        "sha256": "4b58312b1c220bf3b72f1a0fe55f2095a0a7ee86a106fef1be12dd8fe3b7b302"
+      },
+      {
+        "path": "runs/pair-quality-full-20261218-195809-989940/paired_features.csv",
+        "sha256": "22c56254346ed4bd9aa05d67071661730ea472311f2531c7873ea3b63f6aba12"
+      }
+    ],
+    "caption_note": "Same 934 pairs; USAC_MAGSAC, 2 px threshold. Inliers precede Level 9 eligibility filtering."
+  },
+  {
+    "figure": "C03_L08_pair_quality.png",
+    "sha256": "020737feb4d5676958d73b04b1719f589c0de09f2c8ed1c4c1e461bcd46eeb1e",
+    "sources": [
+      {
+        "path": "runs/pair-quality-full-20261218-195809-989940/paired_features.csv",
+        "sha256": "22c56254346ed4bd9aa05d67071661730ea472311f2531c7873ea3b63f6aba12"
+      }
+    ],
+    "caption_note": "Boxes show median and IQR; whiskers 1.5\u00d7IQR. Missing values excluded; outlier markers hidden."
+  },
+  {
+    "figure": "C04_L09_selector.png",
+    "sha256": "6f21af0d7affe8288e6a96a616a3771273b09f539acb1ac6d4b44eee376fd59c",
+    "sources": [
+      {
+        "path": "runs/selector-full-20261218-210013-306417/summary.json",
+        "sha256": "2a0831e6bf4e547d16f36e330f1876d95d77a3c6661e59e7c67dc84df79069b9"
+      },
+      {
+        "path": "runs/selector-full-20261218-210013-306417/decisions.csv",
+        "sha256": "fe4fd6e848960257889aacb3fc31484e9e34a2d4f954819a45dbd89d343bf4bb"
+      }
+    ],
+    "caption_note": "29 SIFT selections are replacements within the learned-eligible graph, not additional edges."
+  },
+  {
+    "figure": "C05_L09_graph.png",
+    "sha256": "d439f52e2b83a8dd13db18834d888736780cb93f588a62b4a703d48645582cb2",
+    "sources": [
+      {
+        "path": "runs/selector-full-20261218-210013-306417/summary.json",
+        "sha256": "2a0831e6bf4e547d16f36e330f1876d95d77a3c6661e59e7c67dc84df79069b9"
+      },
+      {
+        "path": "runs/selector-full-20261218-210013-306417/graph_metrics.csv",
+        "sha256": "2d1e76cece12e36c483ac392dcf90129e2b418e050c262287742bc27caca74f3"
+      }
+    ],
+    "caption_note": "Learned and hybrid have identical accepted edge sets. Graph connectivity does not guarantee camera registration."
+  },
+  {
+    "figure": "C06_L11_L12_sparse.png",
+    "sha256": "56e4a64ed88d9aa81b23bf28df4d3b47cf7351ba650972a2afc6d261b8c16ea1",
+    "sources": [
+      {
+        "path": "runs/sparse-quality-comparison-20261219-102717-472990/comparison.csv",
+        "sha256": "163da40a24bcb58d4dc55c55ceca649b0df4470bf44607d846bfd101d91e3ac4"
+      }
+    ],
+    "caption_note": "Error measured on 20 common registered images; observation sets can differ. Sparse point count is not surface accuracy."
+  },
+  {
+    "figure": "C07_L15_dense_cleaning.png",
+    "sha256": "bad6469a822f4d15a89d45c1a60740a460c804e033de88676dc2f7caf700e76c",
+    "sources": [
+      {
+        "path": "docs/LEVEL_15_RUN.md",
+        "sha256": "0f967ce5c12266bce32de4d8b3b76f3e55371836a7f3eea7f19653f16c8e01c5"
+      }
+    ],
+    "caption_note": "Cleaned SOR is the primary result: 99.4688% retained. Radius filtering was an alternative, not a sequential stage."
+  },
+  {
+    "figure": "C08_L16_mesh_tradeoffs.png",
+    "sha256": "ca4c641d841ecdc0db153b8cf3420c5a699a52822126788239b386e53e31a6bc",
+    "sources": [
+      {
+        "path": "runs/mesh-optimization-20261219-164231-398766/comparison.csv",
+        "sha256": "0c940ee514edcfb803c2c7c6c2762dc37f73574edaed6f993f17ec39556084d9"
+      }
+    ],
+    "caption_note": "M1\u2013M4 failed the original constraints. Log scale on unsupported surface; coverage is threshold-based."
+  },
+  {
+    "figure": "C09_L16_mesh_topology.png",
+    "sha256": "c4d31718cc49402b1e23f3b5fac86e2ee8d91995ad750b5632b83b27ab02b7d8",
+    "sources": [
+      {
+        "path": "runs/mesh-optimization-20261219-164231-398766/comparison.csv",
+        "sha256": "0c940ee514edcfb803c2c7c6c2762dc37f73574edaed6f993f17ec39556084d9"
+      },
+      {
+        "path": "runs/mesh-component-repair-20261219-165606-393971/M6A_edge_repair.json",
+        "sha256": "944d7f393aac2d1181409d993635462f7b182c9884a4c4fb0af4ec3ff2623d8a"
+      },
+      {
+        "path": "runs/mesh-component-repair-20261219-165606-393971/M6B_dominant_component.json",
+        "sha256": "b7bf83576575fd917bc913efb637d400c13161443dec4d4cbaa3ecb94b2a015a"
+      },
+      {
+        "path": "runs/mesh-selection-20261219-170653-030185/summary.json",
+        "sha256": "e871f31bbc2f5677d4643c3ece7f9531227eab30d1d31ae569f07e1dd676f0bd"
+      }
+    ],
+    "caption_note": "M6A and M6B remain non-watertight, non-orientable and non-vertex-manifold. Self-intersection not evaluated."
+  },
+  {
+    "figure": "C10_L16_final_mesh_support.png",
+    "sha256": "d12500d5ed02963f76c7810248fedd96749bab5acff5bbe226f4cec049cbacdf",
+    "sources": [
+      {
+        "path": "runs/mesh-optimization-20261219-164231-398766/comparison.csv",
+        "sha256": "0c940ee514edcfb803c2c7c6c2762dc37f73574edaed6f993f17ec39556084d9"
+      },
+      {
+        "path": "runs/mesh-component-repair-20261219-165606-393971/M6A_edge_repair.json",
+        "sha256": "944d7f393aac2d1181409d993635462f7b182c9884a4c4fb0af4ec3ff2623d8a"
+      },
+      {
+        "path": "runs/mesh-component-repair-20261219-165606-393971/M6B_dominant_component.json",
+        "sha256": "b7bf83576575fd917bc913efb637d400c13161443dec4d4cbaa3ecb94b2a015a"
+      },
+      {
+        "path": "runs/mesh-selection-20261219-170653-030185/summary.json",
+        "sha256": "e871f31bbc2f5677d4643c3ece7f9531227eab30d1d31ae569f07e1dd676f0bd"
+      }
+    ],
+    "caption_note": "M6A primary; M6B demonstration. Supported area is not total area; original area constraint failed (documented exception). No ground truth."
+  }
+]

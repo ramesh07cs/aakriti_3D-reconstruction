@@ -5,3 +5,4 @@ tests/aakriti_pipeline/** -text
 configs/pipeline/** -text
 docs/PIPELINE_*.md -text
 .gitattributes -text
+defense/** -text
