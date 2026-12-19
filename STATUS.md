@@ -1027,3 +1027,91 @@ Summary SHA256:
 Level 16 - Mesh Generation.
 
 See docs/LEVEL_16_HANDOFF.md.
+
+## Level 16 Checkpoint
+
+Date: 19 December 2026
+Object: Buddha-S01
+Branch: hybrid
+
+- Mesh generation and optimization: technical PASS.
+- Independent checkpoint audit: PASS.
+- Visual assessment: CONDITIONAL PASS.
+- Input cloud: 633059 points.
+- Poisson depths evaluated: 8 and 9.
+- Selected optimization depth: 9.
+- Raw depth-9 vertices: 351691.
+- Raw depth-9 triangles: 703162.
+- Primary research candidate: M6A_edge_repair.
+- Secondary demonstration candidate: M6B_dominant_component.
+- Primary vertices: 347979.
+- Primary triangles: 694402.
+- Duplicate vertices: 0.
+- Duplicate triangles: 0.
+- Zero-area triangles: 0.
+- Near-zero-area triangles: 104.
+- Non-manifold edges: 0.
+- Non-manifold vertices: 21.
+- Boundary edges: 1474.
+- Connected components: 77.
+- Cloud-to-mesh RMSE: 0.0008573203425664536.
+- Mesh-to-cloud RMSE: 0.0008211968681494947.
+- Cloud coverage: 98.32116753730695 percent.
+- Estimated unsupported surface: 0.018 percent.
+- Estimated supported-area retention: 99.46950089700074 percent.
+- Original total-area retention constraint: FAIL.
+- Selection exception: DOCUMENTED.
+- Experiment summaries verified: 9.
+- Pinned files verified: 14.
+- Selected meshes audited: 2.
+- Vertex colors: PASS.
+- Input preservation: PASS.
+
+### Primary research mesh
+
+runs/mesh-component-repair-20261219-165606-393971/M6A_edge_repair.ply
+
+SHA256:
+f4512aa1a8d743138585371dafff603d90c66f7cde36be600ced3879d1a3ac79
+
+### Secondary demonstration mesh
+
+runs/mesh-component-repair-20261219-165606-393971/M6B_dominant_component.ply
+
+SHA256:
+3a3bc69b1e4255fa27c4c6ca4f58eb8fe7ff71d170de8b42cedb8a72d7f2a72e
+
+### Selection record
+
+runs/mesh-selection-20261219-170653-030185/summary.json
+
+SHA256:
+e871f31bbc2f5677d4643c3ece7f9531227eab30d1d31ae569f07e1dd676f0bd
+
+### Independent audit
+
+runs/mesh-audit-20261219-170839-336986/summary.json
+
+SHA256:
+4d54dbb389c98afec8fb60d9ebc272b6020c6d4f235caf8a3cfc3ae92e9bf457
+
+### Remaining limitations
+
+- Watertight: false.
+- Orientable: false.
+- Vertex manifold: false.
+- Self-intersection: DEFERRED_TO_LEVEL_17.
+- Complete background removal: NOT_ESTABLISHED.
+- Absolute geometric accuracy: NOT_ESTABLISHED.
+- Surface completeness: NOT_ESTABLISHED.
+- Metric scale: NOT_ESTABLISHED.
+- Photographic UV texture mapping: NOT_IMPLEMENTED.
+- Dense and mesh-level baseline comparison: NOT_PERFORMED.
+- Original total-area retention constraint remains failed.
+- ML selector training: POSTPONED.
+
+### Next module
+
+Level 17 - Formal Mesh Quality Assessment.
+
+See docs/LEVEL_17_HANDOFF.md.
