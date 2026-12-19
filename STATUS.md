@@ -971,3 +971,59 @@ SHA256:
 Level 15 - Point Cloud Processing.
 
 See docs/LEVEL_15_HANDOFF.md.
+
+## Level 15 Checkpoint
+
+Date: 19 December 2026
+Object: Buddha-S01
+
+- Point cloud processing: technical PASS.
+- Independent checkpoint audit: PASS.
+- Visual assessment: CONDITIONAL PASS.
+- Raw dense points: 636440.
+- SOR candidate: 633604.
+- Radius candidate: 630075.
+- Spatially cleaned points: 633059.
+- Total removed from primary candidate: 3381.
+- Retention from raw: 99.4688 percent.
+- Spatial components: 68.
+- Removed components: 21.
+- Normal sign corrections: 13.
+- Full-resolution candidate: 633059.
+- Voxel-downsampled candidate: 381259.
+- Experiment summaries verified: 5.
+- Recorded artifacts verified: 21.
+- Diagnostic plots decoded: 6.
+- Voxel memberships verified: 633059.
+- Original coordinate and color preservation: PASS.
+- Raw cloud preservation: PASS.
+
+### Primary mesh input
+
+runs/point-cloud-normals-20261219-143948-701968/full_resolution.ply
+
+SHA256:
+27948d0870989aa9fb605b94779bd8df0193d84e63a61d2751724aa5c42ae8e6
+
+### Independent audit
+
+runs/point-cloud-audit-20261219-153605-290294
+
+Summary SHA256:
+7be429be607ce15aca01b09c573c8722d4bf9789fe5f9fbf951ce00ef02ffffe
+
+### Remaining limitations
+
+- Complete background removal: NOT_ESTABLISHED.
+- Global outward normal orientation: NOT_ESTABLISHED.
+- Absolute geometric accuracy: NOT_ESTABLISHED.
+- Surface completeness: NOT_ESTABLISHED.
+- Metric scale: NOT_ESTABLISHED.
+- Mesh generation: NOT_RUN.
+- ML selector training: POSTPONED.
+
+### Next module
+
+Level 16 - Mesh Generation.
+
+See docs/LEVEL_16_HANDOFF.md.
