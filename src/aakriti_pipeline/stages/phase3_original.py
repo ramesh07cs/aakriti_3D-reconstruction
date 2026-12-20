@@ -65,10 +65,10 @@ def check_pilot_provenance(model, current, pilot):
 
 
 @contextmanager
-def stage_run(session, stage, **kwargs):
+def stage_run(session, stage, *, methodology_version="aakriti-levels-4-8/v1", **kwargs):
     attempt = None
     try:
-        with _stage_run(session, stage, methodology_version="aakriti-levels-4-8/v1", **kwargs) as (run, rec):
+        with _stage_run(session, stage, methodology_version=methodology_version, **kwargs) as (run, rec):
             attempt = run.attempt
             yield run, rec
     finally:

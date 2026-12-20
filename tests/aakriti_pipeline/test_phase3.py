@@ -11,6 +11,7 @@ import cv2
 import numpy as np
 
 from _synthetic import ChainCase, pipeline_config
+from _level9_fixture import exercise_level9, prepare_level9
 from aakriti_pipeline.errors import IntegrityError, UpstreamError
 from aakriti_pipeline.fileio import read_json, sha256_file
 from aakriti_pipeline.results import export_attempt
@@ -18,11 +19,12 @@ from aakriti_pipeline.session import Session
 from aakriti_pipeline.stages import phase3_features as f, phase3_matching as m
 from aakriti_pipeline.stages import phase3_geometry as g, phase3_quality as q
 from aakriti_pipeline.stages.level3 import S_PAIR_INPUTS
+from aakriti_pipeline.stages.level9_inputs import PILOT_GATE as SELECTOR_PILOT_GATE
 from aakriti_pipeline.stages.phase3_original import check_pilot_provenance, load_original
 
 ROOT = Path(__file__).resolve().parents[2]
 APPROVALS = ["l02_pilot", "l02_mask_verification", f.SUPERPOINT_PILOT + "_verify",
-             m.PILOT + "_verify", g.PILOT + "_verify", q.PILOT + "_verify"]
+             m.PILOT + "_verify", g.PILOT + "_verify", q.PILOT + "_verify", SELECTOR_PILOT_GATE]
 SYNTHETIC = {"execution_class": "synthetic"}
 
 
@@ -158,6 +160,8 @@ class Phase3Integration(ChainCase):
             self.assert_passed(q.verify_pair_quality(session, pilot=False, **SYNTHETIC))
             self.assertEqual(len(self.read(session, q.FULL, "paired_features_csv")), len(pairs))
             self.assertEqual(self.record(session, m.FULL)["inference"], "mock")
+            prepare_level9(self)
+            exercise_level9(self, session)
             session.supersede(m.FULL, "Synthetic lineage test")
             with self.assertRaises(UpstreamError):
                 session.check_lineage([q.FULL])

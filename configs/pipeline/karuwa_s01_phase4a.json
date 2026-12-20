@@ -1,0 +1,35 @@
+{
+  "config_version": "1",
+  "object": "karuwa",
+  "session": "s01",
+  "display_name": "Karuwa",
+  "raw_inputs": ["data/objects/karuwa/s01/incoming"],
+  "image_extensions": [".jpg"],
+  "rings": [
+    {"name": "bottom", "order": 0, "expected_images": 6},
+    {"name": "mid", "order": 1, "expected_images": 11},
+    {"name": "top", "order": 2, "expected_images": 8},
+    {"name": "extra", "order": 3, "expected_images": 3}
+  ],
+  "capture_order": "ring_then_angle",
+  "rotation_step_deg": null,
+  "tools": {},
+  "approval_stages": [
+    "l02_pilot", "l02_mask_verification", "l05_superpoint_pilot_verify", "l06_matching_pilot_verify",
+    "l07_geometry_pilot_verify", "l08_pair_quality_pilot_verify", "l09_selector_pilot_verify"
+  ],
+  "protected_manifest": "baseline_protection/manifests/buddha-baseline-20261220-023303",
+  "experiment_id": "multi_object_v1",
+  "within_ring_order": {
+    "basis": "filename_sequence",
+    "closed_loop": true,
+    "groups": {"extra": {"closed_loop": false, "supplementary": true}},
+    "methodology_approval": "Karuwa-S01 owner approval, 2026-12-20; operator_inputs/source_manifest.json"
+  },
+  "segmentation": {
+    "worker_python": "C:\\FINAL_YEAR_PROJECT\\Tools\\rembg-venv\\Scripts\\python.exe",
+    "cpu_threads": 4,
+    "weights_dir": "weights/rembg",
+    "pilot_deviation_approval": null
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "profile": "aakriti-generalized-level9/v1",
+  "policy_version": "9.2-branch-selection-v1",
+  "enabled_strategies": ["SIFT", "LEARNED", "REJECT"],
+  "deferred_strategies": ["UNION", "INTERSECTION"],
+  "gates": {
+    "minimum_unique_inliers": 15,
+    "minimum_unique_inlier_ratio": 0.25,
+    "minimum_foreground_grid_occupancy": 0.10,
+    "minimum_hull_coverage_exclusive": 0.0,
+    "maximum_common_residual_px": 2.0,
+    "maximum_f_sv3_over_sv2_exclusive": 1e-6,
+    "minimum_f_sv2_over_sv1_exclusive": 1e-12
+  },
+  "scoring": {
+    "support_saturation_count": 200,
+    "weights": {"support": 0.35, "coverage": 0.25, "residual": 0.40},
+    "tie_epsilon": 1e-12
+  },
+  "warnings": {"boundary_risk_fraction": 0.15, "near_duplicate_fraction": 0.0}
+}
