@@ -122,6 +122,7 @@ class ResearchRecord:
         self.started_at = _now()
         self._t0 = time.perf_counter()
         self.environment = environment()
+        self.methodology_version = METHODOLOGY_VERSION
 
     # -- content ----------------------------------------------------------------------
     def measure(self, name, value, unit=None):
@@ -163,7 +164,7 @@ class ResearchRecord:
             "identity": {"experiment_id": cfg.experiment_id, "object": cfg.object_id,
                          "session": cfg.session_id, "stage": self.stage, "attempt": run.attempt,
                          "run_dir": s.guard.to_rel(run.run_dir)},
-            "methodology_version": METHODOLOGY_VERSION,
+            "methodology_version": self.methodology_version,
             "execution_class": self.execution_class,
             "inference": self.inference,
             "parameters": self.parameters,
@@ -171,7 +172,7 @@ class ResearchRecord:
             "provenance": {"config_sha256": attempt["config_sha256"], "script": attempt["script"],
                            "reused_modules": reused_module_hashes(),
                            "inputs": [{k: i.get(k) for k in ("kind", "path", "sha256", "size_bytes",
-                                                             "stage", "attempt", "role")}
+                                                             "stage", "attempt", "role", "from_stage")}
                                       for i in attempt["inputs"]]},
             "measurements": self.measurements,
             "runtime": {"started_at": self.started_at, "ended_at": end,
@@ -179,7 +180,7 @@ class ResearchRecord:
             "resources": {"available_memory_bytes_at_end": available,
                           "peak_working_set_bytes": _peak_memory_bytes(),
                           "disk_free_bytes_project_drive": shutil.disk_usage(s.guard.root).free,
-                          "gpu": {"available": False, "reason": "not measured; Levels 1-3 use CPU only"}},
+                          "gpu": self._gpu_resources()},
             "artifacts": [{k: r[k] for k in ("path", "sha256", "size_bytes", "role")}
                           for r in run._outputs.values()],
             "warnings": self.warnings,
@@ -194,10 +195,18 @@ class ResearchRecord:
             "unavailable": self.unavailable,
         }
 
+    def _gpu_resources(self):
+        if self.methodology_version == METHODOLOGY_VERSION:
+            return {"available": False, "reason": "not measured; Levels 1-3 use CPU only"}
+        peak = self.measurements.get("peak_gpu_mib", {}).get("value")
+        return {"available": peak is not None, "peak_allocated_mib": peak,
+                "reason": None if peak is not None else "No device allocation measurement recorded"}
+
 
 @contextmanager
 def stage_run(session, stage, *, script, upstream=(), external_inputs=(), parameters=None,
-              execution_class, inference="not_applicable", requires_approval=False):
+              execution_class, inference="not_applicable", requires_approval=False,
+              methodology_version=METHODOLOGY_VERSION):
     """Run one stage attempt with a complete research record, preserving failures.
 
     ``requires_approval`` stages must be listed in ``config.approval_stages``; they then end in
@@ -210,6 +219,7 @@ def stage_run(session, stage, *, script, upstream=(), external_inputs=(), parame
         raise ConfigError(f"stage {stage} requires human approval: add it to approval_stages")
     review = stage in session.config.approval_stages
     rec = ResearchRecord(session, stage, execution_class, inference, parameters, review)  # validates labels
+    rec.methodology_version = methodology_version
     labels = {"execution_class": execution_class, "inference": inference,
               "experiment_id": session.config.experiment_id}
     run = session.start_stage(stage, script, upstream=upstream, external_inputs=external_inputs, labels=labels)
