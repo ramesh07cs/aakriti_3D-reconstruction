@@ -1,0 +1,4025 @@
+{
+  "artifacts": [
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l05_superpoint_verify-20261220-131927-867632/feature_audit.json",
+      "role": "feature_audit",
+      "sha256": "09390883deacc5c72a7a93980af794c958d0a1ed6b60f92703baa4aa4def765a",
+      "size_bytes": 1747,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l05_superpoint_verify-20261220-131927-867632/research_record.json",
+      "role": "research_record",
+      "sha256": "46274256f1ca82c4db3f1b2d29b7b98596add63f80e86ec7e9752b0535824b79",
+      "size_bytes": 85188,
+      "verified": true
+    }
+  ],
+  "attempt": {
+    "approval": null,
+    "config_sha256": "f13717f224abbde800c7d469f1f3a8b3c0d9b4d9f53e0c11c7f9f9ca3e18645f",
+    "ended_at": "2026-12-20T07:34:33+00:00",
+    "failure": null,
+    "history": [
+      {
+        "at": "2026-12-20T07:34:27+00:00",
+        "status": "RUNNING"
+      },
+      {
+        "at": "2026-12-20T07:34:33+00:00",
+        "status": "PASSED"
+      }
+    ],
+    "script": {
+      "path": "pkg:aakriti_pipeline/stages/phase3_features.py",
+      "sha256": "dae23129666287a3780f355cf27d46f30f2950f21f56585d91aa514e574ba2d1"
+    },
+    "started_at": "2026-12-20T07:34:27+00:00",
+    "superseded": null
+  },
+  "currency_at_export": {
+    "classification": "current",
+    "reasons": []
+  },
+  "execution_class": "real",
+  "exported_at": "2026-12-20T07:34:33+00:00",
+  "failure_summary": null,
+  "identity": {
+    "attempt": 1,
+    "experiment_id": "multi_object_v1",
+    "object": "karuwa",
+    "session": "s01",
+    "stage": "l05_superpoint_verify",
+    "status": "PASSED"
+  },
+  "inference": "not_applicable",
+  "inputs": [
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/input_manifest.csv",
+      "role": "input_manifest",
+      "sha256": "ff95f2c5e20a418d870ffad492fbdbbe8b85608dba66c85e9a951a8b24908915",
+      "size_bytes": 31467,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/pairing_inputs_summary.json",
+      "role": "pairing_inputs_summary",
+      "sha256": "5638119bd58c7ec59785ee10e4aaaa109dbcb36309a1599032c0f6c2ca9bda7e",
+      "size_bytes": 1732,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/research_record.json",
+      "role": "research_record",
+      "sha256": "54012c1d76c3907d33eaf43b4e4043460e66ff07ae8c54cd84b0a9884d3e7282",
+      "size_bytes": 63966,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/node_diagnostics.csv",
+      "role": "node_diagnostics",
+      "sha256": "434197269753698f41060ed69bc834b0fd3b45574c2a93c530210a5db2cd204d",
+      "size_bytes": 3458,
+      "stage": "l03_graph"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/candidate_graph.graphml",
+      "role": "candidate_graph",
+      "sha256": "91fe9d71f28b1714ccb4cef907c9159c25dabafa18ae322a1fda142c24b3729c",
+      "size_bytes": 96540,
+      "stage": "l03_graph"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/graph_summary.json",
+      "role": "graph_summary",
+      "sha256": "ec39c1fcc37dd430e1fbfae9db651bedabfad616b33021591e7d75d0c33f1f01",
+      "size_bytes": 1959,
+      "stage": "l03_graph"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/research_record.json",
+      "role": "research_record",
+      "sha256": "9a505c4c46aaa79a4aec6c613aa6b3ab55c1ae58c14e72b8f78c3f4a3d14404f",
+      "size_bytes": 9133,
+      "stage": "l03_graph"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120717.png",
+      "role": "working_image",
+      "sha256": "c1e5a93ceff7bf4edf2f5e751c31d66ff8f31fc6b0baadd0d62fc1fc1a74a078",
+      "size_bytes": 2954750,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120745.png",
+      "role": "working_image",
+      "sha256": "dec3bbe9d92eb9adecf98aa6511cfcbc2d1279c7e75e07d0f15b0a1c1fe088ff",
+      "size_bytes": 3141950,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120751.png",
+      "role": "working_image",
+      "sha256": "bb4d6dbafd1d11c48f11bae5a9632863d4b73a6ceabe8dc4a68537df5a238fad",
+      "size_bytes": 3084943,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120758.png",
+      "role": "working_image",
+      "sha256": "85047683cb22bce1817176db3e89da8ca1609b95824859f2e40b2d24f3f9a689",
+      "size_bytes": 3102100,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120806.png",
+      "role": "working_image",
+      "sha256": "4fe68743bbd0f57dfe81be8d51ade02e84fbe2f4e2550109413b3b8e084d0f30",
+      "size_bytes": 3235536,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120815.png",
+      "role": "working_image",
+      "sha256": "785d078f97cc2d99f25ee151e4489235e4762244fe9ff2ebd73dfd7dc3a8a04a",
+      "size_bytes": 3188158,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/extra/IMG_20260719_121807.png",
+      "role": "working_image",
+      "sha256": "eae963215ae86e0f6b47cdb42c3f4a978cb348e812e0d4739a1bfb6a3be44d8b",
+      "size_bytes": 4346136,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/extra/IMG_20260719_121813.png",
+      "role": "working_image",
+      "sha256": "ba527e93e8985611978e355bfa3316efa97b177b08bf98b87cb1d23860dbfd58",
+      "size_bytes": 4472372,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/extra/IMG_20260719_121827.png",
+      "role": "working_image",
+      "sha256": "35e0a571fa762a4c88029222a2e1de4ed6f7ca5b6e7985c9da1b7e7d2c1b4c2a",
+      "size_bytes": 4206385,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121015.png",
+      "role": "working_image",
+      "sha256": "dd9a73c907c7761748448859668ceea78dd635851d7a08678aefb0887c339e3a",
+      "size_bytes": 5211852,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121028.png",
+      "role": "working_image",
+      "sha256": "9a16725285a40572f6aa56d9e8d191bfc38a7a80f1ad9d8c699ab7d4e7406511",
+      "size_bytes": 4635312,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121034.png",
+      "role": "working_image",
+      "sha256": "609c626ec3bac0edbf45c8d12df2c9f6f21af4565b018bce0cc3e479295e126d",
+      "size_bytes": 4958241,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121039.png",
+      "role": "working_image",
+      "sha256": "74d9a85809b068b5538fd713d935e60c2ead23d1d1f7dc914e09a39e4b8e1118",
+      "size_bytes": 4770990,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121050.png",
+      "role": "working_image",
+      "sha256": "5e2386eb9c67bfa000f7d3f51fae610d732ad534b2a1b11e4ab77a9ee1a46794",
+      "size_bytes": 4756124,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121055.png",
+      "role": "working_image",
+      "sha256": "866e0408613b3511f4f1ce82fbefa4331df32e0a56217bc5f4ff5470101764bc",
+      "size_bytes": 5013852,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121114.png",
+      "role": "working_image",
+      "sha256": "6f62d664c45be638786d31e975f3bc0b94a41b6dd11172b501caa49eb1f2f24d",
+      "size_bytes": 3887013,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121120.png",
+      "role": "working_image",
+      "sha256": "5396314c4a8d5f0e07a5903ba2c03dcbac62633227e4b4d8af86e6e678080eaf",
+      "size_bytes": 3870790,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121124.png",
+      "role": "working_image",
+      "sha256": "af76d3ad2b04f7410b9670d6a8a69dc6e908fd9c50372c24c8ac01e0f087ad29",
+      "size_bytes": 3878493,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121130.png",
+      "role": "working_image",
+      "sha256": "b97ca7de0b8ef91312e03bda9c34a3a661dce2ff4b35aa6b3991b84e15926da4",
+      "size_bytes": 3907018,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121135.png",
+      "role": "working_image",
+      "sha256": "7c0d706bfe5441f1882c7e507f6e8cac94b5539e55074659cc9b9cf47e515708",
+      "size_bytes": 3746582,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121541.png",
+      "role": "working_image",
+      "sha256": "c424fb30160656a9d57c052c45aa372ad13d4df2f435e31c2a124d6db4a745aa",
+      "size_bytes": 4427092,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121554.png",
+      "role": "working_image",
+      "sha256": "8de44b48030b37754b0182c66a4ba66037307a3fe2686f76565ca47a21a6fa12",
+      "size_bytes": 4432783,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121603.png",
+      "role": "working_image",
+      "sha256": "1d18eed103ca2e10d1f3cde9099d92c157db29919b4746059373a48ca074f98a",
+      "size_bytes": 3859050,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121614.png",
+      "role": "working_image",
+      "sha256": "aac0199a12739b3d6576bb3d5fd593407fbb746e2d153e8662d6cf6d9fb83969",
+      "size_bytes": 3710406,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121625.png",
+      "role": "working_image",
+      "sha256": "7ebb1bf3fd8eefb1f974b50653a96a67f0d251d2325f483f5d922debf6615cdb",
+      "size_bytes": 3779992,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121631.png",
+      "role": "working_image",
+      "sha256": "5a2a273152ef99448345f1ed8156417cb0fca3cb83ace0b5dec51c194362875d",
+      "size_bytes": 3850074,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121635.png",
+      "role": "working_image",
+      "sha256": "8be0fe0be6db0a23086425fd2d15ad409615007b35a80de23366d48f92df757e",
+      "size_bytes": 3718079,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121640.png",
+      "role": "working_image",
+      "sha256": "98751614a7190beab436b5139cb3b72ad53de1531c89f9268f6fc1ab8e8423dc",
+      "size_bytes": 3746533,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/preprocessing_manifest.csv",
+      "role": "preprocessing_manifest",
+      "sha256": "21ea88fe9b930657068414a25a0646599d23a3b60f8ab23f12b42d6be2011276",
+      "size_bytes": 11523,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/transformations.jsonl",
+      "role": "transformations",
+      "sha256": "d96d3aaab2bc7998685e619469e807a6c48b0b361d280e127aca39dd1aa3984f",
+      "size_bytes": 41455,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/preprocessing_summary.json",
+      "role": "preprocessing_summary",
+      "sha256": "ccc8879692b3e1476996c55f34321652f5a2ae8d0775719760ca9bcc44eaf290",
+      "size_bytes": 545,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/research_record.json",
+      "role": "research_record",
+      "sha256": "2575cea1ad5afec13f29855907733e96770114dfe31dbd2bd0c42914fb7db50d",
+      "size_bytes": 28222,
+      "stage": "l01_preprocessing"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/input_manifest.csv",
+      "role": "input_manifest",
+      "sha256": "520663a9a51c835e2762359a79911b4d02919ccd1cf20f4f1cba9c69851f7202",
+      "size_bytes": 12490,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_request.json",
+      "role": "worker_request",
+      "sha256": "12cf2de09e3ca32c73021d0c103bdcdc74d94b2ee3cc36d2422706ded142020a",
+      "size_bytes": 13782,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_stdout.txt",
+      "role": "worker_log",
+      "sha256": "bb9543d6fc2c78b7d23a5e8e6648d22efbcf8de49737804a1374fc2717b1dd27",
+      "size_bytes": 715,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_stderr.txt",
+      "role": "worker_log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_run.json",
+      "role": "worker_run",
+      "sha256": "1b1ca86a1165e903f67ff7548a190b0c7214386c97b4d268a309ca902944071e",
+      "size_bytes": 894,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_results.csv",
+      "role": "worker_results",
+      "sha256": "1b70b2bc89e22a15cccda1f80e48797b75c1c5374d34d80719fecc900b3f9cb9",
+      "size_bytes": 11028,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/rembg_requirements_snapshot.txt",
+      "role": "worker_requirements",
+      "sha256": "fe8925ab61d48bd6227909c9f7c6f12dbfb168f17072e0cf393f0d096d94a05b",
+      "size_bytes": 585,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120717.png.png",
+      "role": "mask",
+      "sha256": "41b79afe0898515fa85e828fa0d20b7df3018ca8c333fd1336083b2a79863677",
+      "size_bytes": 11910,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120717.png.png",
+      "role": "score_map",
+      "sha256": "943cad4928e8999761a7e6ca3d7e7658609b8572be42cc78ae2ba850c7a8ed5d",
+      "size_bytes": 91413,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-001.jpg",
+      "role": "overlay",
+      "sha256": "10ad2ed17fef31c3a7ee442f0dac1ada222936fc8c48f8c91fd922bc7aa6c743",
+      "size_bytes": 497185,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120745.png.png",
+      "role": "mask",
+      "sha256": "51a7a1d53bafe9e3c1c3e09cfd0ec03b894120690cdfe8943d71167283fb04ee",
+      "size_bytes": 10830,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120745.png.png",
+      "role": "score_map",
+      "sha256": "92673b974b60af230e356e2051cb18d90181a68f546f3847aa7ac5add9da02cd",
+      "size_bytes": 74908,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-002.jpg",
+      "role": "overlay",
+      "sha256": "d2fdc2aa52a431da95f5dff4b0461e5a4d3c5dd701831233bf23a18a0877edea",
+      "size_bytes": 533723,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120751.png.png",
+      "role": "mask",
+      "sha256": "72bbb58d5c2aadd085301df23fbb1e131fe8a497d96c39efd476bac4dcedfd5e",
+      "size_bytes": 11828,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120751.png.png",
+      "role": "score_map",
+      "sha256": "6ec61400024ab9a2264375ebffa063e93235c68db98d8990c5eeec4050c2e731",
+      "size_bytes": 87287,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-003.jpg",
+      "role": "overlay",
+      "sha256": "42bf2d2f9c7abb81501a9594a5c1563736841b5ca28f3fa47af981e96e49d5ad",
+      "size_bytes": 520255,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120758.png.png",
+      "role": "mask",
+      "sha256": "972b04c238026774ed2d2a66f10c8b8e5f3e7a92de5760ccb3026d1898a50b17",
+      "size_bytes": 11578,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120758.png.png",
+      "role": "score_map",
+      "sha256": "0719b19aa2df594d74e570fab42d3851065ba005783612cb8d2e2667a761f933",
+      "size_bytes": 85985,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-004.jpg",
+      "role": "overlay",
+      "sha256": "15f59e2694ef6e47109816e9786fc5844a28ddabe1eed6b2b4f1bedccc674c5b",
+      "size_bytes": 525610,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120806.png.png",
+      "role": "mask",
+      "sha256": "9434ad5d1cf1ab44691f0c2c57579170e46c8064f45f3c2d58833526518fc53d",
+      "size_bytes": 10543,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120806.png.png",
+      "role": "score_map",
+      "sha256": "5464f36764b46dd160be092988a58e46cff6551d03237482d8c74e6e7fb6a8a7",
+      "size_bytes": 68102,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-005.jpg",
+      "role": "overlay",
+      "sha256": "530f78f7cf1101080daf8f02178f3905d00fbd8d26bb4c2931fe02bff63fa539",
+      "size_bytes": 560003,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120815.png.png",
+      "role": "mask",
+      "sha256": "d4bd5f33c6f877dbd8c591591ce1c834b076295597cfc7a24b0471a0a9bbd8ff",
+      "size_bytes": 11929,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120815.png.png",
+      "role": "score_map",
+      "sha256": "30bd30dbc6ecb92d7af016c775d1ff6ce5b1bbb21858da64be4eec3d605550ea",
+      "size_bytes": 89767,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-006.jpg",
+      "role": "overlay",
+      "sha256": "ebd9d5bfe27532fb4f75f74430391d37bf301583c3207a8ba8a70e6bef78b762",
+      "size_bytes": 560271,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/extra/IMG_20260719_121807.png.png",
+      "role": "mask",
+      "sha256": "455dc6cb16de5265f375c0190dec32d46b56ea5945502c11956750fafa2996b4",
+      "size_bytes": 8767,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/extra/IMG_20260719_121807.png.png",
+      "role": "score_map",
+      "sha256": "02adeef416889c5fe59feb2cfa09c1296bcc24e3780051c4d047f09617a4c98d",
+      "size_bytes": 48648,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/EXTRA-001.jpg",
+      "role": "overlay",
+      "sha256": "119784a4051efaf0df60f725b43c3efd52a2516b48c0de764136cee76339476c",
+      "size_bytes": 574581,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/extra/IMG_20260719_121813.png.png",
+      "role": "mask",
+      "sha256": "8dc1a8e9bf2bc3237ea879be59c7ef7176b090c66f0083b394a5f0a59947f862",
+      "size_bytes": 8691,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/extra/IMG_20260719_121813.png.png",
+      "role": "score_map",
+      "sha256": "c2b5fb76ffa659cd0cc5b3cde42c29c0311742eb4a02a3e4006eeda6b882c10e",
+      "size_bytes": 50104,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/EXTRA-002.jpg",
+      "role": "overlay",
+      "sha256": "f90eadac6c6ad761718c37b0f715eb7c4d564c4a3b5b3cc8f49894cd01b47bc5",
+      "size_bytes": 590377,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/extra/IMG_20260719_121827.png.png",
+      "role": "mask",
+      "sha256": "0c5798a27812f03be5bc8dd3509262230a87f2e17059aabeb715825c931aca2f",
+      "size_bytes": 8338,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/extra/IMG_20260719_121827.png.png",
+      "role": "score_map",
+      "sha256": "bb11801c5b44b0d2b5f531eb0bf2c77d430a01e1417c8a70e0a2464038f29877",
+      "size_bytes": 46963,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/EXTRA-003.jpg",
+      "role": "overlay",
+      "sha256": "c9bb9b99a111f43e875f5e4dc444144a202706666e15056796964fdb2ef15fee",
+      "size_bytes": 604243,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121015.png.png",
+      "role": "mask",
+      "sha256": "853dcaf97ecb1ee12255c3d1e5f93492f357fa0894419d11ed0603e7d17c58e5",
+      "size_bytes": 13468,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121015.png.png",
+      "role": "score_map",
+      "sha256": "e8bf58573d6c1dcb6d680ad9b209c7e57e6e776ffc01872f2157240d3056e4d8",
+      "size_bytes": 96647,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-001.jpg",
+      "role": "overlay",
+      "sha256": "122ffecfbe71043f76bfa5daa47f13db39ec89aeb87bf4b2040f6b5c46f4021b",
+      "size_bytes": 1113915,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121028.png.png",
+      "role": "mask",
+      "sha256": "b96d5a3adebb06f519cb89897166fda559e9b9fb0d3e528fb35de0605cb2cef8",
+      "size_bytes": 12343,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121028.png.png",
+      "role": "score_map",
+      "sha256": "16e915459a0ae003d989f019697522ba71170813f352c55226f22a94842c08e9",
+      "size_bytes": 87805,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-002.jpg",
+      "role": "overlay",
+      "sha256": "06741cfaed4828e746c7c86a46edd74b3a8232c70564941ca363a0cca0497d40",
+      "size_bytes": 976215,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121034.png.png",
+      "role": "mask",
+      "sha256": "a7fa4863006337812029bd0454c0df8379675d702601079c370aa54a4dbd4506",
+      "size_bytes": 12631,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121034.png.png",
+      "role": "score_map",
+      "sha256": "cb451396ea7ad202a8abd8c244ded517faf2135fa09c8f1ca0bb58ff21edb5a5",
+      "size_bytes": 92173,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-003.jpg",
+      "role": "overlay",
+      "sha256": "c47e8052ba76736c88c5754f532c0e2d40de1c1add832e92648ac4d619d3b896",
+      "size_bytes": 1065284,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121039.png.png",
+      "role": "mask",
+      "sha256": "843e31ecf979ccef915256742a3e26813bdba64e5328cda8bfada4d19c320efb",
+      "size_bytes": 12340,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121039.png.png",
+      "role": "score_map",
+      "sha256": "47178c960154bb535c827e42202409e7cfec199caabc2078993c28176efafd5d",
+      "size_bytes": 85078,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-004.jpg",
+      "role": "overlay",
+      "sha256": "547ba73ce50fd71f5b50905698692d9d3d1822790eddf0dbcd7ecd851333db2b",
+      "size_bytes": 1021806,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121050.png.png",
+      "role": "mask",
+      "sha256": "c191934c86603a8fc20f50cf9f2d815ab4151cdb732b5bb4f429d87f42311f91",
+      "size_bytes": 12200,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121050.png.png",
+      "role": "score_map",
+      "sha256": "4981681f8f860617a4d4a1309df8c0d9cfdd16072934acb013f5c78d7cb44d4b",
+      "size_bytes": 86204,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-005.jpg",
+      "role": "overlay",
+      "sha256": "da13b4de9e7219469dd701113b1c8fea40265d30e9063ac010cb73fd8df89c11",
+      "size_bytes": 1014802,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121055.png.png",
+      "role": "mask",
+      "sha256": "7ed108473f9e00d95ea83774485bfdec30c91b3af941c3f4be80b79e9d2253e7",
+      "size_bytes": 12583,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121055.png.png",
+      "role": "score_map",
+      "sha256": "235f136c69a3e3d5b7e2bd197d98d66dc2cb3c4c61b33d093971dc4dcf45e4eb",
+      "size_bytes": 89335,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-006.jpg",
+      "role": "overlay",
+      "sha256": "0085ff5ba542b2854b2dc218c98f46f1e77f26409bb703823431ca976c7f2c38",
+      "size_bytes": 1083103,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121114.png.png",
+      "role": "mask",
+      "sha256": "79fcb75b9ce667a5fb45da00a2faa42f26524209cfbb1422b7fa2e0bfbd1e80c",
+      "size_bytes": 12849,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121114.png.png",
+      "role": "score_map",
+      "sha256": "31ac98c79fb0d1de9b654987804ba55756023269b63acde813fd37a60f8b5034",
+      "size_bytes": 93776,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-007.jpg",
+      "role": "overlay",
+      "sha256": "3baa22d23fd22da9ca021460a37f239221798c78740a3197a155d5bd3992259d",
+      "size_bytes": 849200,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121120.png.png",
+      "role": "mask",
+      "sha256": "9ca45f238855bd59e5470665101ff209045e1ce23e552d591edbd524c613e8be",
+      "size_bytes": 13180,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121120.png.png",
+      "role": "score_map",
+      "sha256": "9e57d582db1921740c4c93c9d7c00374cae24ffa32ee2b529ea5bad116385300",
+      "size_bytes": 96530,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-008.jpg",
+      "role": "overlay",
+      "sha256": "dc0b292ff1fc9be222d9428b496ec6c71cb47ccd69f023df3486eea5563aa93b",
+      "size_bytes": 839801,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121124.png.png",
+      "role": "mask",
+      "sha256": "21cf486c45e7e80e35b9e01786936f56637bd6f532c96ad1fc9c1b4051ace46d",
+      "size_bytes": 13177,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121124.png.png",
+      "role": "score_map",
+      "sha256": "37cde6a881a4f3087dbe54a540b748a6c0248ac4e0b6c7c6be1e4eea088c007b",
+      "size_bytes": 99582,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-009.jpg",
+      "role": "overlay",
+      "sha256": "b834983180e240412856429ba205c232ec14702b71361558d6c35f13de57ff6c",
+      "size_bytes": 848470,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121130.png.png",
+      "role": "mask",
+      "sha256": "6cc4b4175d9a44b5c538424e66b706ea3222b00feb5b658655eefc01df38104b",
+      "size_bytes": 12559,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121130.png.png",
+      "role": "score_map",
+      "sha256": "d6dfbc384cc2a3bc44741f768d6a8e0dc281630162f33653f8e6c9754b4d6409",
+      "size_bytes": 89383,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-010.jpg",
+      "role": "overlay",
+      "sha256": "d782b5cafe935b072211d1096cda172820534fe8f7f2d6f3a2e6a79f3dd8ee53",
+      "size_bytes": 849925,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121135.png.png",
+      "role": "mask",
+      "sha256": "72494bd86e274300c08b0ca46bceda0b37bef15b06def3620b8b8f8765dd87ad",
+      "size_bytes": 11598,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121135.png.png",
+      "role": "score_map",
+      "sha256": "07372767706baf47c8db26c1b2050b5bcdbb03963e3a390eff08268b5fc93404",
+      "size_bytes": 77559,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-011.jpg",
+      "role": "overlay",
+      "sha256": "f65257bdb93a6a9e6414badd2819964d07de113b20e040d926d057533f6e2892",
+      "size_bytes": 797089,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121541.png.png",
+      "role": "mask",
+      "sha256": "18ef77b52d184f7c580119e2987349a43b9ddc42eaf2a617bc018a611237c4f4",
+      "size_bytes": 8553,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121541.png.png",
+      "role": "score_map",
+      "sha256": "934ecab1984e0aefd284e549828622cb267bf4562fb9812b13d582576dfac833",
+      "size_bytes": 54965,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-001.jpg",
+      "role": "overlay",
+      "sha256": "0b870450e090358ee2a2aac17a4a917026f261c41ce83562586acecb3ab45f39",
+      "size_bytes": 614612,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121554.png.png",
+      "role": "mask",
+      "sha256": "0ac6a6063c3224b9779f7c103d3040fa58a1f2ede072d39ed314a8cccded3a32",
+      "size_bytes": 10964,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121554.png.png",
+      "role": "score_map",
+      "sha256": "d69fa9be568101b2e00f310ffc065b1292158f257a8ae30a46a252bbc62d3d1e",
+      "size_bytes": 73909,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-002.jpg",
+      "role": "overlay",
+      "sha256": "b8b0385a0716d0688c519f368fe4dbfe0292787ce064a64002dfe4aca2531f71",
+      "size_bytes": 627055,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121603.png.png",
+      "role": "mask",
+      "sha256": "96ea66ae2e7b8e722dcc7c18cbec56bbccff9fb40936a50c273174d8ab9e60aa",
+      "size_bytes": 12024,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121603.png.png",
+      "role": "score_map",
+      "sha256": "97f618dbb7c32cf5883314e1411efe6c20afc1b74fdf93c71187142654804e05",
+      "size_bytes": 81367,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-003.jpg",
+      "role": "overlay",
+      "sha256": "9fc07be2ab51c49629b1244a83756acbedb2d8e2d68be068d5d579b4a5f418a4",
+      "size_bytes": 627884,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121614.png.png",
+      "role": "mask",
+      "sha256": "10013a15a5594a84465dca6441c4b42810ac23bcdc1570cb5606e0446f947882",
+      "size_bytes": 11664,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121614.png.png",
+      "role": "score_map",
+      "sha256": "dbaf27dd696c9ce6f3f0430e71b8539d38caf4c9be7d909850fa364fadc5ee5d",
+      "size_bytes": 79168,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-004.jpg",
+      "role": "overlay",
+      "sha256": "fff970a2f5f51312cae013d325004e9ee052569210f9511284e78eb57f9c43f5",
+      "size_bytes": 581033,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121625.png.png",
+      "role": "mask",
+      "sha256": "19a304aea6142871fcd5a8a5508aeebebd765ae4b2014145157a3c3157dd02d7",
+      "size_bytes": 10636,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121625.png.png",
+      "role": "score_map",
+      "sha256": "3edfcaf54c39c8599a77d66e171098c5494f046e8ac19da21ed3f8459b58939c",
+      "size_bytes": 71226,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-005.jpg",
+      "role": "overlay",
+      "sha256": "7c915f07cbe2796dd5c6b6bd8953af269fe0da2f13b2c2d9faa0e8fd246b7396",
+      "size_bytes": 603484,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121631.png.png",
+      "role": "mask",
+      "sha256": "bb6d926b4d97574c1794ddf59441fc0c038d4742bf20aa533d55ede66a460e26",
+      "size_bytes": 10285,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121631.png.png",
+      "role": "score_map",
+      "sha256": "20372b877e41e9466edf4a77d979a29633b3ff34d1d6b210559c6031501ab266",
+      "size_bytes": 67968,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-006.jpg",
+      "role": "overlay",
+      "sha256": "d34207b92a51fc563cf746c7fedc4f2fe512b5df1ea7f495d9875dfa43a51656",
+      "size_bytes": 621292,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121635.png.png",
+      "role": "mask",
+      "sha256": "46b7017b5e201c27ba0aac74f9bb2bd516fe8c405a6709c2e5c74e3bf604da31",
+      "size_bytes": 10754,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121635.png.png",
+      "role": "score_map",
+      "sha256": "26cc6aa4f8281eb6819ffb02336f07f15825993cf35125f81a04eaabd8171793",
+      "size_bytes": 68732,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-007.jpg",
+      "role": "overlay",
+      "sha256": "cc2f67608a3300da5613cb1d07b67cd50f99800df23f914c26ac8d6c12ea874e",
+      "size_bytes": 581608,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121640.png.png",
+      "role": "mask",
+      "sha256": "ca1d27857cff2e746b0b015ed24cde9ab2bd82c18b00296a5980e2226cc2e9a4",
+      "size_bytes": 11048,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121640.png.png",
+      "role": "score_map",
+      "sha256": "99d59639137d4db48c64eaa0c836f090cad9dd0e34e09cf24953ac2ad4e746d9",
+      "size_bytes": 71677,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-008.jpg",
+      "role": "overlay",
+      "sha256": "a4740f21ca088de14d2d1ed2bed6123be97667a8f181af3c06e887a8eb48db87",
+      "size_bytes": 584427,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/foreground_quality.jsonl",
+      "role": "foreground_quality",
+      "sha256": "db5366b6afa20769c1a394bafebf590f9c0f9e9831a60414326183c8fe974d5a",
+      "size_bytes": 53080,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/mask_manifest.csv",
+      "role": "mask_manifest",
+      "sha256": "6507a172bcd982f8710839e1f96af57bcf1f36b542638d710b41cb3b91676cb4",
+      "size_bytes": 27147,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/review_queue.csv",
+      "role": "review_queue",
+      "sha256": "26c0930fe7373bd478b8c7dd6f2581a68a1006e784399d2ba11e48ea1fd0fa7b",
+      "size_bytes": 2640,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/summary.json",
+      "role": "mask_summary",
+      "sha256": "9e2df53f7f2a3c3fbb47999a2110ddd906e3d4306c9be514c3ffdf72a6f01490",
+      "size_bytes": 908,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/research_record.json",
+      "role": "research_record",
+      "sha256": "53163ef25567c9a0174de2b3b4a70578c8d5560d1eeb3b600592f8d8b544702c",
+      "size_bytes": 50990,
+      "stage": "l02_full_masks"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/0.npz",
+      "role": "feature_archive",
+      "sha256": "a9cee69ed9378ce40331eb51090cd1ba968c32aa4e3502690519a1e22294536f",
+      "size_bytes": 2902051,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/0.jpg",
+      "role": "feature_overlay",
+      "sha256": "df6739bf12ac4af2670978f75b15251b41fe54ce303c127cdf13fbd88c02e817",
+      "size_bytes": 359128,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/1.npz",
+      "role": "feature_archive",
+      "sha256": "81330100765dc9152644017122f403c0e417cca0315237c2516b15ff8b0ccf1f",
+      "size_bytes": 2464802,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/1.jpg",
+      "role": "feature_overlay",
+      "sha256": "0760681033263ce2fed8db6850dcdd03e18c5285957943b811d28437a0ff87d4",
+      "size_bytes": 351669,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/2.npz",
+      "role": "feature_archive",
+      "sha256": "0dc5920b96d9eefc557273e43d26e09e1b5d737162c2ac44cb73e7361199437b",
+      "size_bytes": 3350326,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/2.jpg",
+      "role": "feature_overlay",
+      "sha256": "639518a817b618c2e02a18fcfe37eb6ad32ccb084400ba9d766bd81faf58e010",
+      "size_bytes": 381738,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/3.npz",
+      "role": "feature_archive",
+      "sha256": "0798af8ecfcc3e6c7eb220a40c43a0ecbc205a079981d99245846c8415ea13b3",
+      "size_bytes": 2974707,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/3.jpg",
+      "role": "feature_overlay",
+      "sha256": "f5a8ce0519001fbfac0fa5a822d0b180381848ac434dfd36a4e682ae1c18e5fa",
+      "size_bytes": 370267,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/4.npz",
+      "role": "feature_archive",
+      "sha256": "8a7c7eb400a233db12359f03ca1e031ddacb71ababdcb75539a1e63f25f2a36a",
+      "size_bytes": 2570149,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/4.jpg",
+      "role": "feature_overlay",
+      "sha256": "dc04fa863ab1b8f68d8d38ac2d290ef02a4f71b35964f3301566ef6ebe5a885e",
+      "size_bytes": 370180,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/5.npz",
+      "role": "feature_archive",
+      "sha256": "b1eadc639ea6ff541d1cd4028918b16563bdd97380ff081f41f5b0dd5cd876bf",
+      "size_bytes": 3372526,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/5.jpg",
+      "role": "feature_overlay",
+      "sha256": "378eed9b69198bd60b219e562f9e7d1581ccc2d7aa9cc5c5b4f6568d58b2628a",
+      "size_bytes": 428574,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/6.npz",
+      "role": "feature_archive",
+      "sha256": "3408c847560609533450869bb277fdc4a65a65716da66bd254c962afd806533a",
+      "size_bytes": 1586232,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/6.jpg",
+      "role": "feature_overlay",
+      "sha256": "80a36b470ee6fc5cb03739f944cac85496234124728f624801b271aafd8c784a",
+      "size_bytes": 287990,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/7.npz",
+      "role": "feature_archive",
+      "sha256": "bc706a6e7cab55d698b824dd89d8a0140e0a0dc4df77c7e4da4809f955f3209b",
+      "size_bytes": 2040591,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/7.jpg",
+      "role": "feature_overlay",
+      "sha256": "070be43695972fbb17f353e3316eb843ce07a334bab2bdeda028803edf8cf016",
+      "size_bytes": 333383,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/8.npz",
+      "role": "feature_archive",
+      "sha256": "a3744a83eb72fd2305737b4e87bc3bb224a79750c0c432717877a8042142ec26",
+      "size_bytes": 1986897,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/8.jpg",
+      "role": "feature_overlay",
+      "sha256": "41456ae13fa601b3ede8b392889bcdbb0dae5261921d3cd82f980338bb67dbfa",
+      "size_bytes": 325868,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/9.npz",
+      "role": "feature_archive",
+      "sha256": "a2df5b360ef6ff76eb13573dadc4871267fbeb2515d4866204a5749f7254e6dc",
+      "size_bytes": 2921443,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/9.jpg",
+      "role": "feature_overlay",
+      "sha256": "ae57b60d4bfdd2b0559c54db0f6e367f625de0cdb0ffb9ed682d8d41bff76174",
+      "size_bytes": 616023,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/10.npz",
+      "role": "feature_archive",
+      "sha256": "7e078b5cf4edd12fda2810746d808a487bdf5cc357ee7c4bfc587ac4a45ef608",
+      "size_bytes": 2619181,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/10.jpg",
+      "role": "feature_overlay",
+      "sha256": "66f9f6816a33847a136bea11cdf67faba264a041a69ab9a312fe990f910155f6",
+      "size_bytes": 512842,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/11.npz",
+      "role": "feature_archive",
+      "sha256": "1e7399f0907d39400b789af5cbffb2645d979e5090a439df0a7624788e59df17",
+      "size_bytes": 2909943,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/11.jpg",
+      "role": "feature_overlay",
+      "sha256": "413261b0bfd7cbfa2574285119cde584a4e7d1130050d5c68a17e907fe364d94",
+      "size_bytes": 583930,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/12.npz",
+      "role": "feature_archive",
+      "sha256": "a3dc97b7bcbfa4d7700f25b64c57e6e36562a55ecb3fd99a744f9837bb2a9162",
+      "size_bytes": 2852100,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/12.jpg",
+      "role": "feature_overlay",
+      "sha256": "c26ed664b4359281bf2c2ed767aca978ad53face85ccba1cf30394b867129325",
+      "size_bytes": 558807,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/13.npz",
+      "role": "feature_archive",
+      "sha256": "4cb3c5175095afe7dfb5d395e0321b447e045ea0c27416cd08e354ca2f2559e9",
+      "size_bytes": 2618826,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/13.jpg",
+      "role": "feature_overlay",
+      "sha256": "dbcec5f06d3dd29fe2e510907f2ee33e3d73c031a4ed61b74c7c662a89e9983e",
+      "size_bytes": 534043,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/14.npz",
+      "role": "feature_archive",
+      "sha256": "f3e533b709686726f6b3ca86499452abf6290fa3598a3effe40b0c6ee5b5c15d",
+      "size_bytes": 2865285,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/14.jpg",
+      "role": "feature_overlay",
+      "sha256": "b80218883083ea24d5f2e90829d87fa464934806fb5b238b2ba621e5f5200677",
+      "size_bytes": 593185,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/15.npz",
+      "role": "feature_archive",
+      "sha256": "42679c0ae55dcde074c2ab4837fdad85a51c88b0b185d1475215fbe474a7fa67",
+      "size_bytes": 3029738,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/15.jpg",
+      "role": "feature_overlay",
+      "sha256": "e53313c1e9bf1c0d43c0c7de3f2e50476e40c75ffc0865e9535efc463668b88d",
+      "size_bytes": 505613,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/16.npz",
+      "role": "feature_archive",
+      "sha256": "4690f7756837b4ed9a18a86c960a6ecb27f28a469dbc3b9b01f8a02cc03a05d1",
+      "size_bytes": 3134945,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/16.jpg",
+      "role": "feature_overlay",
+      "sha256": "a7e19555487a2de5b4cf36c2eaea2e439c2ea2da2ba7e7638686c9be2e963382",
+      "size_bytes": 503578,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/17.npz",
+      "role": "feature_archive",
+      "sha256": "68213ac4457402214c3021244a061bfb8edebb731e91fd9c97dcbcaadf363a69",
+      "size_bytes": 3116996,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/17.jpg",
+      "role": "feature_overlay",
+      "sha256": "60da68904a6af44220531b2d4f342d723aff7d9f719107f1da3d83b2a46ed366",
+      "size_bytes": 502604,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/18.npz",
+      "role": "feature_archive",
+      "sha256": "41c97a57402b2df6e82dbac8049cf596cf2347aafc35d544387fb5a6807bc762",
+      "size_bytes": 2995117,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/18.jpg",
+      "role": "feature_overlay",
+      "sha256": "b0efd2dd637c16c1191a495c72548e3ef8d83fe9550fe24eb4da6e9c7b3dc119",
+      "size_bytes": 491745,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/19.npz",
+      "role": "feature_archive",
+      "sha256": "e559c47180863e69a02312cf56d98c86bcd0bf94663941f2144bdc5988010a80",
+      "size_bytes": 2844388,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/19.jpg",
+      "role": "feature_overlay",
+      "sha256": "41ac5c4281f4e53faef0d8aa5ba02110067aa0de5127116cdcdfa1beeff11848",
+      "size_bytes": 460017,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/20.npz",
+      "role": "feature_archive",
+      "sha256": "dc9bf81680d848e1e8b0344e2f9e5d85667fa6ff6a5f3b457f610ab299aa6f72",
+      "size_bytes": 2463301,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/20.jpg",
+      "role": "feature_overlay",
+      "sha256": "496803c34ca8bae87629d97dbd91c3359cfd6af5bc0eb2bff9541e4aa8fdc630",
+      "size_bytes": 368469,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/21.npz",
+      "role": "feature_archive",
+      "sha256": "099a8ac09a3e8f2c4d84d0405d744bf067b36362bcd2cda90fffb6670ea3e5f6",
+      "size_bytes": 2629614,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/21.jpg",
+      "role": "feature_overlay",
+      "sha256": "be9390bb798cac8f2f594854803a153dea7cf914b324d23e154ec62c2e1528c8",
+      "size_bytes": 405026,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/22.npz",
+      "role": "feature_archive",
+      "sha256": "91b83c2a14465973d01e07fb88e06eef45b5f9c6b8e77701398b20a404957e59",
+      "size_bytes": 2430064,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/22.jpg",
+      "role": "feature_overlay",
+      "sha256": "f078c8b33a75e898e6b759a570fa8d691566a8d08580f513a74b9b70e8ab6be4",
+      "size_bytes": 401306,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/23.npz",
+      "role": "feature_archive",
+      "sha256": "279a343549d8c11927e4704dbd943c9d1542d6ce653decff7e2d7976ae5d2097",
+      "size_bytes": 2279284,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/23.jpg",
+      "role": "feature_overlay",
+      "sha256": "b35aed7d0b03ef1601290824bea84efb0ae3c56cfbd94210c93e42f44ccce221",
+      "size_bytes": 375524,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/24.npz",
+      "role": "feature_archive",
+      "sha256": "8cd3be7ceb48a88f4cc00c3729b672c6efdeee64e3d042ae32c5585ab17655fd",
+      "size_bytes": 2587310,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/24.jpg",
+      "role": "feature_overlay",
+      "sha256": "95b739b70645de07e46cca19e0d70bf2d8a3bb9f80799dc2479c0c3bbb93c9a1",
+      "size_bytes": 399315,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/25.npz",
+      "role": "feature_archive",
+      "sha256": "95ad5e5d8057af662be0fc442c3073d006d8ceb66f499a22dd8a81a5ba20b771",
+      "size_bytes": 2635502,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/25.jpg",
+      "role": "feature_overlay",
+      "sha256": "10bfd0412597d383430f446ca48de951e3ef1038b959dca78007e9ddd97b2b8b",
+      "size_bytes": 409675,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/26.npz",
+      "role": "feature_archive",
+      "sha256": "b15dc3812e0cc34b6fb1189cbd3920c3f3b8b448bebba1785617a26aa06e30f5",
+      "size_bytes": 2350686,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/26.jpg",
+      "role": "feature_overlay",
+      "sha256": "47834acfbad6fd439136b9c52f3eab456ca21d54dd534690adb2825f4392054a",
+      "size_bytes": 369614,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/27.npz",
+      "role": "feature_archive",
+      "sha256": "d34c89fe235591ce1f481ed06108873e6c93b88a0f3c9a51bd37912b72965a96",
+      "size_bytes": 2223765,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/27.jpg",
+      "role": "feature_overlay",
+      "sha256": "038e6d2185382a2579555aa65b48c44811cc7d1d7bdd8295267d14db524187db",
+      "size_bytes": 365101,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/feature_manifest.csv",
+      "role": "feature_manifest",
+      "sha256": "09b5ec87e8d8007351f4a1e0ba8838418e6366ac27272e619f157f26dc5f4abc",
+      "size_bytes": 43860,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/research_record.json",
+      "role": "research_record",
+      "sha256": "f43b5da6705a06b3cdd8b816fe1cdfa68ff67d0e8af0e7093550afbf5904fbb0",
+      "size_bytes": 75612,
+      "stage": "l05_superpoint"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/0.npz",
+      "role": "feature_archive",
+      "sha256": "0798af8ecfcc3e6c7eb220a40c43a0ecbc205a079981d99245846c8415ea13b3",
+      "size_bytes": 2974707,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/0.jpg",
+      "role": "feature_overlay",
+      "sha256": "f5a8ce0519001fbfac0fa5a822d0b180381848ac434dfd36a4e682ae1c18e5fa",
+      "size_bytes": 370267,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/1.npz",
+      "role": "feature_archive",
+      "sha256": "bc706a6e7cab55d698b824dd89d8a0140e0a0dc4df77c7e4da4809f955f3209b",
+      "size_bytes": 2040591,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/1.jpg",
+      "role": "feature_overlay",
+      "sha256": "070be43695972fbb17f353e3316eb843ce07a334bab2bdeda028803edf8cf016",
+      "size_bytes": 333383,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/2.npz",
+      "role": "feature_archive",
+      "sha256": "f3e533b709686726f6b3ca86499452abf6290fa3598a3effe40b0c6ee5b5c15d",
+      "size_bytes": 2865285,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/2.jpg",
+      "role": "feature_overlay",
+      "sha256": "b80218883083ea24d5f2e90829d87fa464934806fb5b238b2ba621e5f5200677",
+      "size_bytes": 593185,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/3.npz",
+      "role": "feature_archive",
+      "sha256": "8cd3be7ceb48a88f4cc00c3729b672c6efdeee64e3d042ae32c5585ab17655fd",
+      "size_bytes": 2587310,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/3.jpg",
+      "role": "feature_overlay",
+      "sha256": "95b739b70645de07e46cca19e0d70bf2d8a3bb9f80799dc2479c0c3bbb93c9a1",
+      "size_bytes": 399315,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/feature_manifest.csv",
+      "role": "feature_manifest",
+      "sha256": "3a1568b0a331395bf00d99fbc75fee5260197e1f97d33a9084137ef756bef099",
+      "size_bytes": 7187,
+      "stage": "l05_superpoint_pilot"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/research_record.json",
+      "role": "research_record",
+      "sha256": "b4099189e621917c024c12806bedf2bf3232e45499e235fcf09749a8d7bfab60",
+      "size_bytes": 63158,
+      "stage": "l05_superpoint_pilot"
+    }
+  ],
+  "methodology_version": "aakriti-levels-4-8/v1",
+  "record_kind": "research_record",
+  "research_record": {
+    "artifacts": [
+      {
+        "path": "runs/karuwa/s01/l05_superpoint_verify-20261220-131927-867632/feature_audit.json",
+        "role": "feature_audit",
+        "sha256": "09390883deacc5c72a7a93980af794c958d0a1ed6b60f92703baa4aa4def765a",
+        "size_bytes": 1747
+      }
+    ],
+    "environment": {
+      "available_memory_bytes_at_start": 2760318976,
+      "cpu_count": 16,
+      "machine": "AMD64",
+      "packages": {
+        "Pillow": "12.2.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": null,
+        "opencv-python": "4.11.0.86",
+        "rembg": null,
+        "scipy": "1.15.3"
+      },
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.7",
+      "python_executable": "C:\\FINAL_YEAR_PROJECT\\Aakriti\\.venv\\Scripts\\python.exe",
+      "total_memory_bytes": 16390533120
+    },
+    "execution_class": "real",
+    "human_review": {
+      "note": null,
+      "required": false,
+      "status": "NOT_REQUIRED"
+    },
+    "identity": {
+      "attempt": 1,
+      "experiment_id": "multi_object_v1",
+      "object": "karuwa",
+      "run_dir": "runs/karuwa/s01/l05_superpoint_verify-20261220-131927-867632",
+      "session": "s01",
+      "stage": "l05_superpoint_verify"
+    },
+    "inference": "not_applicable",
+    "limitations": [],
+    "measurements": {
+      "verified_images": {
+        "unit": "images",
+        "value": 28
+      }
+    },
+    "methodology_version": "aakriti-levels-4-8/v1",
+    "observations": [],
+    "outcome": {
+      "failure": null,
+      "status": "PASSED"
+    },
+    "parameters": {},
+    "provenance": {
+      "config_sha256": "f13717f224abbde800c7d469f1f3a8b3c0d9b4d9f53e0c11c7f9f9ca3e18645f",
+      "inputs": [
+        {
+          "attempt": 1,
+          "from_stage": "l03_inputs",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/input_manifest.csv",
+          "role": "input_manifest",
+          "sha256": "ff95f2c5e20a418d870ffad492fbdbbe8b85608dba66c85e9a951a8b24908915",
+          "size_bytes": 31467,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l03_inputs",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/pairing_inputs_summary.json",
+          "role": "pairing_inputs_summary",
+          "sha256": "5638119bd58c7ec59785ee10e4aaaa109dbcb36309a1599032c0f6c2ca9bda7e",
+          "size_bytes": 1732,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l03_inputs",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/research_record.json",
+          "role": "research_record",
+          "sha256": "54012c1d76c3907d33eaf43b4e4043460e66ff07ae8c54cd84b0a9884d3e7282",
+          "size_bytes": 63966,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l03_graph",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/node_diagnostics.csv",
+          "role": "node_diagnostics",
+          "sha256": "434197269753698f41060ed69bc834b0fd3b45574c2a93c530210a5db2cd204d",
+          "size_bytes": 3458,
+          "stage": "l03_graph"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l03_graph",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/candidate_graph.graphml",
+          "role": "candidate_graph",
+          "sha256": "91fe9d71f28b1714ccb4cef907c9159c25dabafa18ae322a1fda142c24b3729c",
+          "size_bytes": 96540,
+          "stage": "l03_graph"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l03_graph",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/graph_summary.json",
+          "role": "graph_summary",
+          "sha256": "ec39c1fcc37dd430e1fbfae9db651bedabfad616b33021591e7d75d0c33f1f01",
+          "size_bytes": 1959,
+          "stage": "l03_graph"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l03_graph",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/research_record.json",
+          "role": "research_record",
+          "sha256": "9a505c4c46aaa79a4aec6c613aa6b3ab55c1ae58c14e72b8f78c3f4a3d14404f",
+          "size_bytes": 9133,
+          "stage": "l03_graph"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120717.png",
+          "role": "working_image",
+          "sha256": "c1e5a93ceff7bf4edf2f5e751c31d66ff8f31fc6b0baadd0d62fc1fc1a74a078",
+          "size_bytes": 2954750,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120745.png",
+          "role": "working_image",
+          "sha256": "dec3bbe9d92eb9adecf98aa6511cfcbc2d1279c7e75e07d0f15b0a1c1fe088ff",
+          "size_bytes": 3141950,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120751.png",
+          "role": "working_image",
+          "sha256": "bb4d6dbafd1d11c48f11bae5a9632863d4b73a6ceabe8dc4a68537df5a238fad",
+          "size_bytes": 3084943,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120758.png",
+          "role": "working_image",
+          "sha256": "85047683cb22bce1817176db3e89da8ca1609b95824859f2e40b2d24f3f9a689",
+          "size_bytes": 3102100,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120806.png",
+          "role": "working_image",
+          "sha256": "4fe68743bbd0f57dfe81be8d51ade02e84fbe2f4e2550109413b3b8e084d0f30",
+          "size_bytes": 3235536,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/bottom/IMG_20260719_120815.png",
+          "role": "working_image",
+          "sha256": "785d078f97cc2d99f25ee151e4489235e4762244fe9ff2ebd73dfd7dc3a8a04a",
+          "size_bytes": 3188158,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/extra/IMG_20260719_121807.png",
+          "role": "working_image",
+          "sha256": "eae963215ae86e0f6b47cdb42c3f4a978cb348e812e0d4739a1bfb6a3be44d8b",
+          "size_bytes": 4346136,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/extra/IMG_20260719_121813.png",
+          "role": "working_image",
+          "sha256": "ba527e93e8985611978e355bfa3316efa97b177b08bf98b87cb1d23860dbfd58",
+          "size_bytes": 4472372,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/extra/IMG_20260719_121827.png",
+          "role": "working_image",
+          "sha256": "35e0a571fa762a4c88029222a2e1de4ed6f7ca5b6e7985c9da1b7e7d2c1b4c2a",
+          "size_bytes": 4206385,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121015.png",
+          "role": "working_image",
+          "sha256": "dd9a73c907c7761748448859668ceea78dd635851d7a08678aefb0887c339e3a",
+          "size_bytes": 5211852,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121028.png",
+          "role": "working_image",
+          "sha256": "9a16725285a40572f6aa56d9e8d191bfc38a7a80f1ad9d8c699ab7d4e7406511",
+          "size_bytes": 4635312,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121034.png",
+          "role": "working_image",
+          "sha256": "609c626ec3bac0edbf45c8d12df2c9f6f21af4565b018bce0cc3e479295e126d",
+          "size_bytes": 4958241,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121039.png",
+          "role": "working_image",
+          "sha256": "74d9a85809b068b5538fd713d935e60c2ead23d1d1f7dc914e09a39e4b8e1118",
+          "size_bytes": 4770990,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121050.png",
+          "role": "working_image",
+          "sha256": "5e2386eb9c67bfa000f7d3f51fae610d732ad534b2a1b11e4ab77a9ee1a46794",
+          "size_bytes": 4756124,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121055.png",
+          "role": "working_image",
+          "sha256": "866e0408613b3511f4f1ce82fbefa4331df32e0a56217bc5f4ff5470101764bc",
+          "size_bytes": 5013852,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121114.png",
+          "role": "working_image",
+          "sha256": "6f62d664c45be638786d31e975f3bc0b94a41b6dd11172b501caa49eb1f2f24d",
+          "size_bytes": 3887013,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121120.png",
+          "role": "working_image",
+          "sha256": "5396314c4a8d5f0e07a5903ba2c03dcbac62633227e4b4d8af86e6e678080eaf",
+          "size_bytes": 3870790,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121124.png",
+          "role": "working_image",
+          "sha256": "af76d3ad2b04f7410b9670d6a8a69dc6e908fd9c50372c24c8ac01e0f087ad29",
+          "size_bytes": 3878493,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121130.png",
+          "role": "working_image",
+          "sha256": "b97ca7de0b8ef91312e03bda9c34a3a661dce2ff4b35aa6b3991b84e15926da4",
+          "size_bytes": 3907018,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/mid/IMG_20260719_121135.png",
+          "role": "working_image",
+          "sha256": "7c0d706bfe5441f1882c7e507f6e8cac94b5539e55074659cc9b9cf47e515708",
+          "size_bytes": 3746582,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121541.png",
+          "role": "working_image",
+          "sha256": "c424fb30160656a9d57c052c45aa372ad13d4df2f435e31c2a124d6db4a745aa",
+          "size_bytes": 4427092,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121554.png",
+          "role": "working_image",
+          "sha256": "8de44b48030b37754b0182c66a4ba66037307a3fe2686f76565ca47a21a6fa12",
+          "size_bytes": 4432783,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121603.png",
+          "role": "working_image",
+          "sha256": "1d18eed103ca2e10d1f3cde9099d92c157db29919b4746059373a48ca074f98a",
+          "size_bytes": 3859050,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121614.png",
+          "role": "working_image",
+          "sha256": "aac0199a12739b3d6576bb3d5fd593407fbb746e2d153e8662d6cf6d9fb83969",
+          "size_bytes": 3710406,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121625.png",
+          "role": "working_image",
+          "sha256": "7ebb1bf3fd8eefb1f974b50653a96a67f0d251d2325f483f5d922debf6615cdb",
+          "size_bytes": 3779992,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121631.png",
+          "role": "working_image",
+          "sha256": "5a2a273152ef99448345f1ed8156417cb0fca3cb83ace0b5dec51c194362875d",
+          "size_bytes": 3850074,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121635.png",
+          "role": "working_image",
+          "sha256": "8be0fe0be6db0a23086425fd2d15ad409615007b35a80de23366d48f92df757e",
+          "size_bytes": 3718079,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "data/objects/karuwa/s01/l01_preprocessing-20261220-052551-890704/processed/top/IMG_20260719_121640.png",
+          "role": "working_image",
+          "sha256": "98751614a7190beab436b5139cb3b72ad53de1531c89f9268f6fc1ab8e8423dc",
+          "size_bytes": 3746533,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/preprocessing_manifest.csv",
+          "role": "preprocessing_manifest",
+          "sha256": "21ea88fe9b930657068414a25a0646599d23a3b60f8ab23f12b42d6be2011276",
+          "size_bytes": 11523,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/transformations.jsonl",
+          "role": "transformations",
+          "sha256": "d96d3aaab2bc7998685e619469e807a6c48b0b361d280e127aca39dd1aa3984f",
+          "size_bytes": 41455,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/preprocessing_summary.json",
+          "role": "preprocessing_summary",
+          "sha256": "ccc8879692b3e1476996c55f34321652f5a2ae8d0775719760ca9bcc44eaf290",
+          "size_bytes": 545,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l01_preprocessing",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l01_preprocessing-20261220-052551-890704/research_record.json",
+          "role": "research_record",
+          "sha256": "2575cea1ad5afec13f29855907733e96770114dfe31dbd2bd0c42914fb7db50d",
+          "size_bytes": 28222,
+          "stage": "l01_preprocessing"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/input_manifest.csv",
+          "role": "input_manifest",
+          "sha256": "520663a9a51c835e2762359a79911b4d02919ccd1cf20f4f1cba9c69851f7202",
+          "size_bytes": 12490,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_request.json",
+          "role": "worker_request",
+          "sha256": "12cf2de09e3ca32c73021d0c103bdcdc74d94b2ee3cc36d2422706ded142020a",
+          "size_bytes": 13782,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_stdout.txt",
+          "role": "worker_log",
+          "sha256": "bb9543d6fc2c78b7d23a5e8e6648d22efbcf8de49737804a1374fc2717b1dd27",
+          "size_bytes": 715,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_stderr.txt",
+          "role": "worker_log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_run.json",
+          "role": "worker_run",
+          "sha256": "1b1ca86a1165e903f67ff7548a190b0c7214386c97b4d268a309ca902944071e",
+          "size_bytes": 894,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/worker_results.csv",
+          "role": "worker_results",
+          "sha256": "1b70b2bc89e22a15cccda1f80e48797b75c1c5374d34d80719fecc900b3f9cb9",
+          "size_bytes": 11028,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/rembg_requirements_snapshot.txt",
+          "role": "worker_requirements",
+          "sha256": "fe8925ab61d48bd6227909c9f7c6f12dbfb168f17072e0cf393f0d096d94a05b",
+          "size_bytes": 585,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120717.png.png",
+          "role": "mask",
+          "sha256": "41b79afe0898515fa85e828fa0d20b7df3018ca8c333fd1336083b2a79863677",
+          "size_bytes": 11910,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120717.png.png",
+          "role": "score_map",
+          "sha256": "943cad4928e8999761a7e6ca3d7e7658609b8572be42cc78ae2ba850c7a8ed5d",
+          "size_bytes": 91413,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-001.jpg",
+          "role": "overlay",
+          "sha256": "10ad2ed17fef31c3a7ee442f0dac1ada222936fc8c48f8c91fd922bc7aa6c743",
+          "size_bytes": 497185,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120745.png.png",
+          "role": "mask",
+          "sha256": "51a7a1d53bafe9e3c1c3e09cfd0ec03b894120690cdfe8943d71167283fb04ee",
+          "size_bytes": 10830,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120745.png.png",
+          "role": "score_map",
+          "sha256": "92673b974b60af230e356e2051cb18d90181a68f546f3847aa7ac5add9da02cd",
+          "size_bytes": 74908,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-002.jpg",
+          "role": "overlay",
+          "sha256": "d2fdc2aa52a431da95f5dff4b0461e5a4d3c5dd701831233bf23a18a0877edea",
+          "size_bytes": 533723,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120751.png.png",
+          "role": "mask",
+          "sha256": "72bbb58d5c2aadd085301df23fbb1e131fe8a497d96c39efd476bac4dcedfd5e",
+          "size_bytes": 11828,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120751.png.png",
+          "role": "score_map",
+          "sha256": "6ec61400024ab9a2264375ebffa063e93235c68db98d8990c5eeec4050c2e731",
+          "size_bytes": 87287,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-003.jpg",
+          "role": "overlay",
+          "sha256": "42bf2d2f9c7abb81501a9594a5c1563736841b5ca28f3fa47af981e96e49d5ad",
+          "size_bytes": 520255,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120758.png.png",
+          "role": "mask",
+          "sha256": "972b04c238026774ed2d2a66f10c8b8e5f3e7a92de5760ccb3026d1898a50b17",
+          "size_bytes": 11578,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120758.png.png",
+          "role": "score_map",
+          "sha256": "0719b19aa2df594d74e570fab42d3851065ba005783612cb8d2e2667a761f933",
+          "size_bytes": 85985,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-004.jpg",
+          "role": "overlay",
+          "sha256": "15f59e2694ef6e47109816e9786fc5844a28ddabe1eed6b2b4f1bedccc674c5b",
+          "size_bytes": 525610,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120806.png.png",
+          "role": "mask",
+          "sha256": "9434ad5d1cf1ab44691f0c2c57579170e46c8064f45f3c2d58833526518fc53d",
+          "size_bytes": 10543,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120806.png.png",
+          "role": "score_map",
+          "sha256": "5464f36764b46dd160be092988a58e46cff6551d03237482d8c74e6e7fb6a8a7",
+          "size_bytes": 68102,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-005.jpg",
+          "role": "overlay",
+          "sha256": "530f78f7cf1101080daf8f02178f3905d00fbd8d26bb4c2931fe02bff63fa539",
+          "size_bytes": 560003,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/bottom/IMG_20260719_120815.png.png",
+          "role": "mask",
+          "sha256": "d4bd5f33c6f877dbd8c591591ce1c834b076295597cfc7a24b0471a0a9bbd8ff",
+          "size_bytes": 11929,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/bottom/IMG_20260719_120815.png.png",
+          "role": "score_map",
+          "sha256": "30bd30dbc6ecb92d7af016c775d1ff6ce5b1bbb21858da64be4eec3d605550ea",
+          "size_bytes": 89767,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/BOTTOM-006.jpg",
+          "role": "overlay",
+          "sha256": "ebd9d5bfe27532fb4f75f74430391d37bf301583c3207a8ba8a70e6bef78b762",
+          "size_bytes": 560271,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/extra/IMG_20260719_121807.png.png",
+          "role": "mask",
+          "sha256": "455dc6cb16de5265f375c0190dec32d46b56ea5945502c11956750fafa2996b4",
+          "size_bytes": 8767,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/extra/IMG_20260719_121807.png.png",
+          "role": "score_map",
+          "sha256": "02adeef416889c5fe59feb2cfa09c1296bcc24e3780051c4d047f09617a4c98d",
+          "size_bytes": 48648,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/EXTRA-001.jpg",
+          "role": "overlay",
+          "sha256": "119784a4051efaf0df60f725b43c3efd52a2516b48c0de764136cee76339476c",
+          "size_bytes": 574581,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/extra/IMG_20260719_121813.png.png",
+          "role": "mask",
+          "sha256": "8dc1a8e9bf2bc3237ea879be59c7ef7176b090c66f0083b394a5f0a59947f862",
+          "size_bytes": 8691,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/extra/IMG_20260719_121813.png.png",
+          "role": "score_map",
+          "sha256": "c2b5fb76ffa659cd0cc5b3cde42c29c0311742eb4a02a3e4006eeda6b882c10e",
+          "size_bytes": 50104,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/EXTRA-002.jpg",
+          "role": "overlay",
+          "sha256": "f90eadac6c6ad761718c37b0f715eb7c4d564c4a3b5b3cc8f49894cd01b47bc5",
+          "size_bytes": 590377,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/extra/IMG_20260719_121827.png.png",
+          "role": "mask",
+          "sha256": "0c5798a27812f03be5bc8dd3509262230a87f2e17059aabeb715825c931aca2f",
+          "size_bytes": 8338,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/extra/IMG_20260719_121827.png.png",
+          "role": "score_map",
+          "sha256": "bb11801c5b44b0d2b5f531eb0bf2c77d430a01e1417c8a70e0a2464038f29877",
+          "size_bytes": 46963,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/EXTRA-003.jpg",
+          "role": "overlay",
+          "sha256": "c9bb9b99a111f43e875f5e4dc444144a202706666e15056796964fdb2ef15fee",
+          "size_bytes": 604243,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121015.png.png",
+          "role": "mask",
+          "sha256": "853dcaf97ecb1ee12255c3d1e5f93492f357fa0894419d11ed0603e7d17c58e5",
+          "size_bytes": 13468,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121015.png.png",
+          "role": "score_map",
+          "sha256": "e8bf58573d6c1dcb6d680ad9b209c7e57e6e776ffc01872f2157240d3056e4d8",
+          "size_bytes": 96647,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-001.jpg",
+          "role": "overlay",
+          "sha256": "122ffecfbe71043f76bfa5daa47f13db39ec89aeb87bf4b2040f6b5c46f4021b",
+          "size_bytes": 1113915,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121028.png.png",
+          "role": "mask",
+          "sha256": "b96d5a3adebb06f519cb89897166fda559e9b9fb0d3e528fb35de0605cb2cef8",
+          "size_bytes": 12343,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121028.png.png",
+          "role": "score_map",
+          "sha256": "16e915459a0ae003d989f019697522ba71170813f352c55226f22a94842c08e9",
+          "size_bytes": 87805,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-002.jpg",
+          "role": "overlay",
+          "sha256": "06741cfaed4828e746c7c86a46edd74b3a8232c70564941ca363a0cca0497d40",
+          "size_bytes": 976215,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121034.png.png",
+          "role": "mask",
+          "sha256": "a7fa4863006337812029bd0454c0df8379675d702601079c370aa54a4dbd4506",
+          "size_bytes": 12631,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121034.png.png",
+          "role": "score_map",
+          "sha256": "cb451396ea7ad202a8abd8c244ded517faf2135fa09c8f1ca0bb58ff21edb5a5",
+          "size_bytes": 92173,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-003.jpg",
+          "role": "overlay",
+          "sha256": "c47e8052ba76736c88c5754f532c0e2d40de1c1add832e92648ac4d619d3b896",
+          "size_bytes": 1065284,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121039.png.png",
+          "role": "mask",
+          "sha256": "843e31ecf979ccef915256742a3e26813bdba64e5328cda8bfada4d19c320efb",
+          "size_bytes": 12340,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121039.png.png",
+          "role": "score_map",
+          "sha256": "47178c960154bb535c827e42202409e7cfec199caabc2078993c28176efafd5d",
+          "size_bytes": 85078,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-004.jpg",
+          "role": "overlay",
+          "sha256": "547ba73ce50fd71f5b50905698692d9d3d1822790eddf0dbcd7ecd851333db2b",
+          "size_bytes": 1021806,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121050.png.png",
+          "role": "mask",
+          "sha256": "c191934c86603a8fc20f50cf9f2d815ab4151cdb732b5bb4f429d87f42311f91",
+          "size_bytes": 12200,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121050.png.png",
+          "role": "score_map",
+          "sha256": "4981681f8f860617a4d4a1309df8c0d9cfdd16072934acb013f5c78d7cb44d4b",
+          "size_bytes": 86204,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-005.jpg",
+          "role": "overlay",
+          "sha256": "da13b4de9e7219469dd701113b1c8fea40265d30e9063ac010cb73fd8df89c11",
+          "size_bytes": 1014802,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121055.png.png",
+          "role": "mask",
+          "sha256": "7ed108473f9e00d95ea83774485bfdec30c91b3af941c3f4be80b79e9d2253e7",
+          "size_bytes": 12583,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121055.png.png",
+          "role": "score_map",
+          "sha256": "235f136c69a3e3d5b7e2bd197d98d66dc2cb3c4c61b33d093971dc4dcf45e4eb",
+          "size_bytes": 89335,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-006.jpg",
+          "role": "overlay",
+          "sha256": "0085ff5ba542b2854b2dc218c98f46f1e77f26409bb703823431ca976c7f2c38",
+          "size_bytes": 1083103,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121114.png.png",
+          "role": "mask",
+          "sha256": "79fcb75b9ce667a5fb45da00a2faa42f26524209cfbb1422b7fa2e0bfbd1e80c",
+          "size_bytes": 12849,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121114.png.png",
+          "role": "score_map",
+          "sha256": "31ac98c79fb0d1de9b654987804ba55756023269b63acde813fd37a60f8b5034",
+          "size_bytes": 93776,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-007.jpg",
+          "role": "overlay",
+          "sha256": "3baa22d23fd22da9ca021460a37f239221798c78740a3197a155d5bd3992259d",
+          "size_bytes": 849200,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121120.png.png",
+          "role": "mask",
+          "sha256": "9ca45f238855bd59e5470665101ff209045e1ce23e552d591edbd524c613e8be",
+          "size_bytes": 13180,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121120.png.png",
+          "role": "score_map",
+          "sha256": "9e57d582db1921740c4c93c9d7c00374cae24ffa32ee2b529ea5bad116385300",
+          "size_bytes": 96530,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-008.jpg",
+          "role": "overlay",
+          "sha256": "dc0b292ff1fc9be222d9428b496ec6c71cb47ccd69f023df3486eea5563aa93b",
+          "size_bytes": 839801,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121124.png.png",
+          "role": "mask",
+          "sha256": "21cf486c45e7e80e35b9e01786936f56637bd6f532c96ad1fc9c1b4051ace46d",
+          "size_bytes": 13177,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121124.png.png",
+          "role": "score_map",
+          "sha256": "37cde6a881a4f3087dbe54a540b748a6c0248ac4e0b6c7c6be1e4eea088c007b",
+          "size_bytes": 99582,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-009.jpg",
+          "role": "overlay",
+          "sha256": "b834983180e240412856429ba205c232ec14702b71361558d6c35f13de57ff6c",
+          "size_bytes": 848470,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121130.png.png",
+          "role": "mask",
+          "sha256": "6cc4b4175d9a44b5c538424e66b706ea3222b00feb5b658655eefc01df38104b",
+          "size_bytes": 12559,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121130.png.png",
+          "role": "score_map",
+          "sha256": "d6dfbc384cc2a3bc44741f768d6a8e0dc281630162f33653f8e6c9754b4d6409",
+          "size_bytes": 89383,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-010.jpg",
+          "role": "overlay",
+          "sha256": "d782b5cafe935b072211d1096cda172820534fe8f7f2d6f3a2e6a79f3dd8ee53",
+          "size_bytes": 849925,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/mid/IMG_20260719_121135.png.png",
+          "role": "mask",
+          "sha256": "72494bd86e274300c08b0ca46bceda0b37bef15b06def3620b8b8f8765dd87ad",
+          "size_bytes": 11598,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/mid/IMG_20260719_121135.png.png",
+          "role": "score_map",
+          "sha256": "07372767706baf47c8db26c1b2050b5bcdbb03963e3a390eff08268b5fc93404",
+          "size_bytes": 77559,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/MID-011.jpg",
+          "role": "overlay",
+          "sha256": "f65257bdb93a6a9e6414badd2819964d07de113b20e040d926d057533f6e2892",
+          "size_bytes": 797089,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121541.png.png",
+          "role": "mask",
+          "sha256": "18ef77b52d184f7c580119e2987349a43b9ddc42eaf2a617bc018a611237c4f4",
+          "size_bytes": 8553,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121541.png.png",
+          "role": "score_map",
+          "sha256": "934ecab1984e0aefd284e549828622cb267bf4562fb9812b13d582576dfac833",
+          "size_bytes": 54965,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-001.jpg",
+          "role": "overlay",
+          "sha256": "0b870450e090358ee2a2aac17a4a917026f261c41ce83562586acecb3ab45f39",
+          "size_bytes": 614612,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121554.png.png",
+          "role": "mask",
+          "sha256": "0ac6a6063c3224b9779f7c103d3040fa58a1f2ede072d39ed314a8cccded3a32",
+          "size_bytes": 10964,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121554.png.png",
+          "role": "score_map",
+          "sha256": "d69fa9be568101b2e00f310ffc065b1292158f257a8ae30a46a252bbc62d3d1e",
+          "size_bytes": 73909,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-002.jpg",
+          "role": "overlay",
+          "sha256": "b8b0385a0716d0688c519f368fe4dbfe0292787ce064a64002dfe4aca2531f71",
+          "size_bytes": 627055,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121603.png.png",
+          "role": "mask",
+          "sha256": "96ea66ae2e7b8e722dcc7c18cbec56bbccff9fb40936a50c273174d8ab9e60aa",
+          "size_bytes": 12024,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121603.png.png",
+          "role": "score_map",
+          "sha256": "97f618dbb7c32cf5883314e1411efe6c20afc1b74fdf93c71187142654804e05",
+          "size_bytes": 81367,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-003.jpg",
+          "role": "overlay",
+          "sha256": "9fc07be2ab51c49629b1244a83756acbedb2d8e2d68be068d5d579b4a5f418a4",
+          "size_bytes": 627884,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121614.png.png",
+          "role": "mask",
+          "sha256": "10013a15a5594a84465dca6441c4b42810ac23bcdc1570cb5606e0446f947882",
+          "size_bytes": 11664,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121614.png.png",
+          "role": "score_map",
+          "sha256": "dbaf27dd696c9ce6f3f0430e71b8539d38caf4c9be7d909850fa364fadc5ee5d",
+          "size_bytes": 79168,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-004.jpg",
+          "role": "overlay",
+          "sha256": "fff970a2f5f51312cae013d325004e9ee052569210f9511284e78eb57f9c43f5",
+          "size_bytes": 581033,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121625.png.png",
+          "role": "mask",
+          "sha256": "19a304aea6142871fcd5a8a5508aeebebd765ae4b2014145157a3c3157dd02d7",
+          "size_bytes": 10636,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121625.png.png",
+          "role": "score_map",
+          "sha256": "3edfcaf54c39c8599a77d66e171098c5494f046e8ac19da21ed3f8459b58939c",
+          "size_bytes": 71226,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-005.jpg",
+          "role": "overlay",
+          "sha256": "7c915f07cbe2796dd5c6b6bd8953af269fe0da2f13b2c2d9faa0e8fd246b7396",
+          "size_bytes": 603484,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121631.png.png",
+          "role": "mask",
+          "sha256": "bb6d926b4d97574c1794ddf59441fc0c038d4742bf20aa533d55ede66a460e26",
+          "size_bytes": 10285,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121631.png.png",
+          "role": "score_map",
+          "sha256": "20372b877e41e9466edf4a77d979a29633b3ff34d1d6b210559c6031501ab266",
+          "size_bytes": 67968,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-006.jpg",
+          "role": "overlay",
+          "sha256": "d34207b92a51fc563cf746c7fedc4f2fe512b5df1ea7f495d9875dfa43a51656",
+          "size_bytes": 621292,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121635.png.png",
+          "role": "mask",
+          "sha256": "46b7017b5e201c27ba0aac74f9bb2bd516fe8c405a6709c2e5c74e3bf604da31",
+          "size_bytes": 10754,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121635.png.png",
+          "role": "score_map",
+          "sha256": "26cc6aa4f8281eb6819ffb02336f07f15825993cf35125f81a04eaabd8171793",
+          "size_bytes": 68732,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-007.jpg",
+          "role": "overlay",
+          "sha256": "cc2f67608a3300da5613cb1d07b67cd50f99800df23f914c26ac8d6c12ea874e",
+          "size_bytes": 581608,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/masks/top/IMG_20260719_121640.png.png",
+          "role": "mask",
+          "sha256": "ca1d27857cff2e746b0b015ed24cde9ab2bd82c18b00296a5980e2226cc2e9a4",
+          "size_bytes": 11048,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/scores/top/IMG_20260719_121640.png.png",
+          "role": "score_map",
+          "sha256": "99d59639137d4db48c64eaa0c836f090cad9dd0e34e09cf24953ac2ad4e746d9",
+          "size_bytes": 71677,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/overlays/TOP-008.jpg",
+          "role": "overlay",
+          "sha256": "a4740f21ca088de14d2d1ed2bed6123be97667a8f181af3c06e887a8eb48db87",
+          "size_bytes": 584427,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/foreground_quality.jsonl",
+          "role": "foreground_quality",
+          "sha256": "db5366b6afa20769c1a394bafebf590f9c0f9e9831a60414326183c8fe974d5a",
+          "size_bytes": 53080,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/mask_manifest.csv",
+          "role": "mask_manifest",
+          "sha256": "6507a172bcd982f8710839e1f96af57bcf1f36b542638d710b41cb3b91676cb4",
+          "size_bytes": 27147,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/review_queue.csv",
+          "role": "review_queue",
+          "sha256": "26c0930fe7373bd478b8c7dd6f2581a68a1006e784399d2ba11e48ea1fd0fa7b",
+          "size_bytes": 2640,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/summary.json",
+          "role": "mask_summary",
+          "sha256": "9e2df53f7f2a3c3fbb47999a2110ddd906e3d4306c9be514c3ffdf72a6f01490",
+          "size_bytes": 908,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l02_full_masks",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l02_full_masks-20261220-114540-494509/research_record.json",
+          "role": "research_record",
+          "sha256": "53163ef25567c9a0174de2b3b4a70578c8d5560d1eeb3b600592f8d8b544702c",
+          "size_bytes": 50990,
+          "stage": "l02_full_masks"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/0.npz",
+          "role": "feature_archive",
+          "sha256": "a9cee69ed9378ce40331eb51090cd1ba968c32aa4e3502690519a1e22294536f",
+          "size_bytes": 2902051,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/0.jpg",
+          "role": "feature_overlay",
+          "sha256": "df6739bf12ac4af2670978f75b15251b41fe54ce303c127cdf13fbd88c02e817",
+          "size_bytes": 359128,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/1.npz",
+          "role": "feature_archive",
+          "sha256": "81330100765dc9152644017122f403c0e417cca0315237c2516b15ff8b0ccf1f",
+          "size_bytes": 2464802,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/1.jpg",
+          "role": "feature_overlay",
+          "sha256": "0760681033263ce2fed8db6850dcdd03e18c5285957943b811d28437a0ff87d4",
+          "size_bytes": 351669,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/2.npz",
+          "role": "feature_archive",
+          "sha256": "0dc5920b96d9eefc557273e43d26e09e1b5d737162c2ac44cb73e7361199437b",
+          "size_bytes": 3350326,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/2.jpg",
+          "role": "feature_overlay",
+          "sha256": "639518a817b618c2e02a18fcfe37eb6ad32ccb084400ba9d766bd81faf58e010",
+          "size_bytes": 381738,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/3.npz",
+          "role": "feature_archive",
+          "sha256": "0798af8ecfcc3e6c7eb220a40c43a0ecbc205a079981d99245846c8415ea13b3",
+          "size_bytes": 2974707,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/3.jpg",
+          "role": "feature_overlay",
+          "sha256": "f5a8ce0519001fbfac0fa5a822d0b180381848ac434dfd36a4e682ae1c18e5fa",
+          "size_bytes": 370267,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/4.npz",
+          "role": "feature_archive",
+          "sha256": "8a7c7eb400a233db12359f03ca1e031ddacb71ababdcb75539a1e63f25f2a36a",
+          "size_bytes": 2570149,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/4.jpg",
+          "role": "feature_overlay",
+          "sha256": "dc04fa863ab1b8f68d8d38ac2d290ef02a4f71b35964f3301566ef6ebe5a885e",
+          "size_bytes": 370180,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/5.npz",
+          "role": "feature_archive",
+          "sha256": "b1eadc639ea6ff541d1cd4028918b16563bdd97380ff081f41f5b0dd5cd876bf",
+          "size_bytes": 3372526,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/5.jpg",
+          "role": "feature_overlay",
+          "sha256": "378eed9b69198bd60b219e562f9e7d1581ccc2d7aa9cc5c5b4f6568d58b2628a",
+          "size_bytes": 428574,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/6.npz",
+          "role": "feature_archive",
+          "sha256": "3408c847560609533450869bb277fdc4a65a65716da66bd254c962afd806533a",
+          "size_bytes": 1586232,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/6.jpg",
+          "role": "feature_overlay",
+          "sha256": "80a36b470ee6fc5cb03739f944cac85496234124728f624801b271aafd8c784a",
+          "size_bytes": 287990,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/7.npz",
+          "role": "feature_archive",
+          "sha256": "bc706a6e7cab55d698b824dd89d8a0140e0a0dc4df77c7e4da4809f955f3209b",
+          "size_bytes": 2040591,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/7.jpg",
+          "role": "feature_overlay",
+          "sha256": "070be43695972fbb17f353e3316eb843ce07a334bab2bdeda028803edf8cf016",
+          "size_bytes": 333383,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/8.npz",
+          "role": "feature_archive",
+          "sha256": "a3744a83eb72fd2305737b4e87bc3bb224a79750c0c432717877a8042142ec26",
+          "size_bytes": 1986897,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/8.jpg",
+          "role": "feature_overlay",
+          "sha256": "41456ae13fa601b3ede8b392889bcdbb0dae5261921d3cd82f980338bb67dbfa",
+          "size_bytes": 325868,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/9.npz",
+          "role": "feature_archive",
+          "sha256": "a2df5b360ef6ff76eb13573dadc4871267fbeb2515d4866204a5749f7254e6dc",
+          "size_bytes": 2921443,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/9.jpg",
+          "role": "feature_overlay",
+          "sha256": "ae57b60d4bfdd2b0559c54db0f6e367f625de0cdb0ffb9ed682d8d41bff76174",
+          "size_bytes": 616023,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/10.npz",
+          "role": "feature_archive",
+          "sha256": "7e078b5cf4edd12fda2810746d808a487bdf5cc357ee7c4bfc587ac4a45ef608",
+          "size_bytes": 2619181,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/10.jpg",
+          "role": "feature_overlay",
+          "sha256": "66f9f6816a33847a136bea11cdf67faba264a041a69ab9a312fe990f910155f6",
+          "size_bytes": 512842,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/11.npz",
+          "role": "feature_archive",
+          "sha256": "1e7399f0907d39400b789af5cbffb2645d979e5090a439df0a7624788e59df17",
+          "size_bytes": 2909943,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/11.jpg",
+          "role": "feature_overlay",
+          "sha256": "413261b0bfd7cbfa2574285119cde584a4e7d1130050d5c68a17e907fe364d94",
+          "size_bytes": 583930,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/12.npz",
+          "role": "feature_archive",
+          "sha256": "a3dc97b7bcbfa4d7700f25b64c57e6e36562a55ecb3fd99a744f9837bb2a9162",
+          "size_bytes": 2852100,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/12.jpg",
+          "role": "feature_overlay",
+          "sha256": "c26ed664b4359281bf2c2ed767aca978ad53face85ccba1cf30394b867129325",
+          "size_bytes": 558807,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/13.npz",
+          "role": "feature_archive",
+          "sha256": "4cb3c5175095afe7dfb5d395e0321b447e045ea0c27416cd08e354ca2f2559e9",
+          "size_bytes": 2618826,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/13.jpg",
+          "role": "feature_overlay",
+          "sha256": "dbcec5f06d3dd29fe2e510907f2ee33e3d73c031a4ed61b74c7c662a89e9983e",
+          "size_bytes": 534043,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/14.npz",
+          "role": "feature_archive",
+          "sha256": "f3e533b709686726f6b3ca86499452abf6290fa3598a3effe40b0c6ee5b5c15d",
+          "size_bytes": 2865285,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/14.jpg",
+          "role": "feature_overlay",
+          "sha256": "b80218883083ea24d5f2e90829d87fa464934806fb5b238b2ba621e5f5200677",
+          "size_bytes": 593185,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/15.npz",
+          "role": "feature_archive",
+          "sha256": "42679c0ae55dcde074c2ab4837fdad85a51c88b0b185d1475215fbe474a7fa67",
+          "size_bytes": 3029738,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/15.jpg",
+          "role": "feature_overlay",
+          "sha256": "e53313c1e9bf1c0d43c0c7de3f2e50476e40c75ffc0865e9535efc463668b88d",
+          "size_bytes": 505613,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/16.npz",
+          "role": "feature_archive",
+          "sha256": "4690f7756837b4ed9a18a86c960a6ecb27f28a469dbc3b9b01f8a02cc03a05d1",
+          "size_bytes": 3134945,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/16.jpg",
+          "role": "feature_overlay",
+          "sha256": "a7e19555487a2de5b4cf36c2eaea2e439c2ea2da2ba7e7638686c9be2e963382",
+          "size_bytes": 503578,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/17.npz",
+          "role": "feature_archive",
+          "sha256": "68213ac4457402214c3021244a061bfb8edebb731e91fd9c97dcbcaadf363a69",
+          "size_bytes": 3116996,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/17.jpg",
+          "role": "feature_overlay",
+          "sha256": "60da68904a6af44220531b2d4f342d723aff7d9f719107f1da3d83b2a46ed366",
+          "size_bytes": 502604,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/18.npz",
+          "role": "feature_archive",
+          "sha256": "41c97a57402b2df6e82dbac8049cf596cf2347aafc35d544387fb5a6807bc762",
+          "size_bytes": 2995117,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/18.jpg",
+          "role": "feature_overlay",
+          "sha256": "b0efd2dd637c16c1191a495c72548e3ef8d83fe9550fe24eb4da6e9c7b3dc119",
+          "size_bytes": 491745,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/19.npz",
+          "role": "feature_archive",
+          "sha256": "e559c47180863e69a02312cf56d98c86bcd0bf94663941f2144bdc5988010a80",
+          "size_bytes": 2844388,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/19.jpg",
+          "role": "feature_overlay",
+          "sha256": "41ac5c4281f4e53faef0d8aa5ba02110067aa0de5127116cdcdfa1beeff11848",
+          "size_bytes": 460017,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/20.npz",
+          "role": "feature_archive",
+          "sha256": "dc9bf81680d848e1e8b0344e2f9e5d85667fa6ff6a5f3b457f610ab299aa6f72",
+          "size_bytes": 2463301,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/20.jpg",
+          "role": "feature_overlay",
+          "sha256": "496803c34ca8bae87629d97dbd91c3359cfd6af5bc0eb2bff9541e4aa8fdc630",
+          "size_bytes": 368469,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/21.npz",
+          "role": "feature_archive",
+          "sha256": "099a8ac09a3e8f2c4d84d0405d744bf067b36362bcd2cda90fffb6670ea3e5f6",
+          "size_bytes": 2629614,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/21.jpg",
+          "role": "feature_overlay",
+          "sha256": "be9390bb798cac8f2f594854803a153dea7cf914b324d23e154ec62c2e1528c8",
+          "size_bytes": 405026,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/22.npz",
+          "role": "feature_archive",
+          "sha256": "91b83c2a14465973d01e07fb88e06eef45b5f9c6b8e77701398b20a404957e59",
+          "size_bytes": 2430064,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/22.jpg",
+          "role": "feature_overlay",
+          "sha256": "f078c8b33a75e898e6b759a570fa8d691566a8d08580f513a74b9b70e8ab6be4",
+          "size_bytes": 401306,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/23.npz",
+          "role": "feature_archive",
+          "sha256": "279a343549d8c11927e4704dbd943c9d1542d6ce653decff7e2d7976ae5d2097",
+          "size_bytes": 2279284,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/23.jpg",
+          "role": "feature_overlay",
+          "sha256": "b35aed7d0b03ef1601290824bea84efb0ae3c56cfbd94210c93e42f44ccce221",
+          "size_bytes": 375524,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/24.npz",
+          "role": "feature_archive",
+          "sha256": "8cd3be7ceb48a88f4cc00c3729b672c6efdeee64e3d042ae32c5585ab17655fd",
+          "size_bytes": 2587310,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/24.jpg",
+          "role": "feature_overlay",
+          "sha256": "95b739b70645de07e46cca19e0d70bf2d8a3bb9f80799dc2479c0c3bbb93c9a1",
+          "size_bytes": 399315,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/25.npz",
+          "role": "feature_archive",
+          "sha256": "95ad5e5d8057af662be0fc442c3073d006d8ceb66f499a22dd8a81a5ba20b771",
+          "size_bytes": 2635502,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/25.jpg",
+          "role": "feature_overlay",
+          "sha256": "10bfd0412597d383430f446ca48de951e3ef1038b959dca78007e9ddd97b2b8b",
+          "size_bytes": 409675,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/26.npz",
+          "role": "feature_archive",
+          "sha256": "b15dc3812e0cc34b6fb1189cbd3920c3f3b8b448bebba1785617a26aa06e30f5",
+          "size_bytes": 2350686,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/26.jpg",
+          "role": "feature_overlay",
+          "sha256": "47834acfbad6fd439136b9c52f3eab456ca21d54dd534690adb2825f4392054a",
+          "size_bytes": 369614,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/features/27.npz",
+          "role": "feature_archive",
+          "sha256": "d34c89fe235591ce1f481ed06108873e6c93b88a0f3c9a51bd37912b72965a96",
+          "size_bytes": 2223765,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/overlays/27.jpg",
+          "role": "feature_overlay",
+          "sha256": "038e6d2185382a2579555aa65b48c44811cc7d1d7bdd8295267d14db524187db",
+          "size_bytes": 365101,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/feature_manifest.csv",
+          "role": "feature_manifest",
+          "sha256": "09b5ec87e8d8007351f4a1e0ba8838418e6366ac27272e619f157f26dc5f4abc",
+          "size_bytes": 43860,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint-20261220-131855-572733/research_record.json",
+          "role": "research_record",
+          "sha256": "f43b5da6705a06b3cdd8b816fe1cdfa68ff67d0e8af0e7093550afbf5904fbb0",
+          "size_bytes": 75612,
+          "stage": "l05_superpoint"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/0.npz",
+          "role": "feature_archive",
+          "sha256": "0798af8ecfcc3e6c7eb220a40c43a0ecbc205a079981d99245846c8415ea13b3",
+          "size_bytes": 2974707,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/0.jpg",
+          "role": "feature_overlay",
+          "sha256": "f5a8ce0519001fbfac0fa5a822d0b180381848ac434dfd36a4e682ae1c18e5fa",
+          "size_bytes": 370267,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/1.npz",
+          "role": "feature_archive",
+          "sha256": "bc706a6e7cab55d698b824dd89d8a0140e0a0dc4df77c7e4da4809f955f3209b",
+          "size_bytes": 2040591,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/1.jpg",
+          "role": "feature_overlay",
+          "sha256": "070be43695972fbb17f353e3316eb843ce07a334bab2bdeda028803edf8cf016",
+          "size_bytes": 333383,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/2.npz",
+          "role": "feature_archive",
+          "sha256": "f3e533b709686726f6b3ca86499452abf6290fa3598a3effe40b0c6ee5b5c15d",
+          "size_bytes": 2865285,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/2.jpg",
+          "role": "feature_overlay",
+          "sha256": "b80218883083ea24d5f2e90829d87fa464934806fb5b238b2ba621e5f5200677",
+          "size_bytes": 593185,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/features/3.npz",
+          "role": "feature_archive",
+          "sha256": "8cd3be7ceb48a88f4cc00c3729b672c6efdeee64e3d042ae32c5585ab17655fd",
+          "size_bytes": 2587310,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/overlays/3.jpg",
+          "role": "feature_overlay",
+          "sha256": "95b739b70645de07e46cca19e0d70bf2d8a3bb9f80799dc2479c0c3bbb93c9a1",
+          "size_bytes": 399315,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/feature_manifest.csv",
+          "role": "feature_manifest",
+          "sha256": "3a1568b0a331395bf00d99fbc75fee5260197e1f97d33a9084137ef756bef099",
+          "size_bytes": 7187,
+          "stage": "l05_superpoint_pilot"
+        },
+        {
+          "attempt": 1,
+          "from_stage": "l05_superpoint_pilot",
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l05_superpoint_pilot-20261220-131635-495932/research_record.json",
+          "role": "research_record",
+          "sha256": "b4099189e621917c024c12806bedf2bf3232e45499e235fcf09749a8d7bfab60",
+          "size_bytes": 63158,
+          "stage": "l05_superpoint_pilot"
+        }
+      ],
+      "reused_modules": {
+        "aakriti/candidate_pairs.py": "d71c5970503f5f297b563db58de6c6cfc236425ee4e4f2a238b6e5a123b3a78d",
+        "aakriti/catalog.py": "dd31e50aa923624af55b3fcd5b4695f073a81a79bca7d89d5bcf88fcb95daee5",
+        "aakriti/foreground_similarity.py": "f51c51ec7ee6ba3727845386651fa375585c89efff9526ef9d4333309a044e73",
+        "aakriti/image_integrity.py": "ab52493b70e924ce4a0ee5fdbefc6c71d26e528889c40e9acfe4be149a419c26",
+        "aakriti/image_metadata.py": "457326381ebe0f131da8c59320912855a9a567db6c15abdcf63b15740b7c8384",
+        "aakriti/image_quality.py": "65e25b85f6dcdaba2f1d5f8ae4b80075bdb96f65895ba734ad0b7a3612274f88",
+        "aakriti/ingestion.py": "84e61a0735f4cf81fba9154f2b0ef45cc44fc4f7dd18f7107adf1036c92a1363",
+        "aakriti/mask_dataset.py": "3958c5d03cf6ce386d1c61564e0fc3280bb961f5c51643f546cfbae188f9f75c",
+        "aakriti/preprocessing.py": "2e1bc65e428f2052fa52e2d5fcc6dc3ab609a538aeb384a1fdfccd1001bdf5e2",
+        "aakriti/segmentation_grabcut.py": "7555b4ff06e682cc2207cb7f4eb0b61347df45d28b1c7512c60037e2b15dd036",
+        "aakriti/segmentation_rembg.py": "2d15288dc331561c471919e79b6e01fb262299b936a59d1a19b2b73e27b8fdb2",
+        "aakriti/segmentation_sam.py": "d5358fae1d76b6cfdbcbd7a7dd9f5544047b6b48e2ed16f22361719ee2c12ac7",
+        "aakriti/similarity.py": "cfeaf75b30f514ee7ff742ef933216529e13043be5c8c499c00fbd8bafa93973"
+      },
+      "script": {
+        "path": "pkg:aakriti_pipeline/stages/phase3_features.py",
+        "sha256": "dae23129666287a3780f355cf27d46f30f2950f21f56585d91aa514e574ba2d1"
+      }
+    },
+    "resources": {
+      "available_memory_bytes_at_end": 2759217152,
+      "disk_free_bytes_project_drive": 113568120832,
+      "gpu": {
+        "available": false,
+        "peak_allocated_mib": null,
+        "reason": "No device allocation measurement recorded"
+      },
+      "peak_working_set_bytes": 1528512512
+    },
+    "runtime": {
+      "ended_at": "2026-12-20T07:34:33+00:00",
+      "seconds": 6.668415199994342,
+      "started_at": "2026-12-20T07:34:26+00:00"
+    },
+    "schema": "aakriti.research_record/1",
+    "unavailable": {},
+    "validation": [],
+    "warnings": []
+  },
+  "research_record_ref": {
+    "path": "runs/karuwa/s01/l05_superpoint_verify-20261220-131927-867632/research_record.json",
+    "sha256": "46274256f1ca82c4db3f1b2d29b7b98596add63f80e86ec7e9752b0535824b79"
+  },
+  "schema": "aakriti.results_export/1",
+  "state_record_sha256": "e5ebe98a361d0d156ad6cf34f68a1edd7112028bbe93a61342fe341ef4267682"
+}

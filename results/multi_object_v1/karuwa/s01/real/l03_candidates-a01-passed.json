@@ -1,0 +1,397 @@
+{
+  "artifacts": [
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_pairs.csv",
+      "role": "candidate_pairs",
+      "sha256": "e7a473e3ada3510e31a120ce95ee87b72cf53360551e700b99162278775fcbca",
+      "size_bytes": 190824,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/recovery_pairs.csv",
+      "role": "recovery_pairs",
+      "sha256": "55b1cdc4a0f9572451fa36cbf6ac84916201ea41283f87fe6a657bb9c8e8bc17",
+      "size_bytes": 18374,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_summary.json",
+      "role": "candidate_summary",
+      "sha256": "e39e7a05cb33400b0e0eabe44ce06ea55b6218a5d94378a48875df56d15f15b3",
+      "size_bytes": 1122,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/research_record.json",
+      "role": "research_record",
+      "sha256": "c8a2df43ce4c9821254d946d98a710cb4d96167febe5b65f128a5f7b72886b2e",
+      "size_bytes": 8515,
+      "verified": true
+    }
+  ],
+  "attempt": {
+    "approval": null,
+    "config_sha256": "0173a0962246f6857e0349095449416e280fc44188a62bf304f64c9ca7214770",
+    "ended_at": "2026-12-20T06:09:40+00:00",
+    "failure": null,
+    "history": [
+      {
+        "at": "2026-12-20T06:09:40+00:00",
+        "status": "RUNNING"
+      },
+      {
+        "at": "2026-12-20T06:09:40+00:00",
+        "status": "PASSED"
+      }
+    ],
+    "script": {
+      "path": "pkg:aakriti_pipeline/stages/level3.py",
+      "sha256": "73f66f24167b8f38278028d546fa3bf0cc3967428b45e1453cc813e2104a8a4b"
+    },
+    "started_at": "2026-12-20T06:09:40+00:00",
+    "superseded": null
+  },
+  "currency_at_export": {
+    "classification": "current",
+    "reasons": []
+  },
+  "execution_class": "real",
+  "exported_at": "2026-12-20T06:09:40+00:00",
+  "failure_summary": null,
+  "identity": {
+    "attempt": 1,
+    "experiment_id": "multi_object_v1",
+    "object": "karuwa",
+    "session": "s01",
+    "stage": "l03_candidates",
+    "status": "PASSED"
+  },
+  "inference": "not_applicable",
+  "inputs": [
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/input_manifest.csv",
+      "role": "input_manifest",
+      "sha256": "ff95f2c5e20a418d870ffad492fbdbbe8b85608dba66c85e9a951a8b24908915",
+      "size_bytes": 31467,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/pairing_inputs_summary.json",
+      "role": "pairing_inputs_summary",
+      "sha256": "5638119bd58c7ec59785ee10e4aaaa109dbcb36309a1599032c0f6c2ca9bda7e",
+      "size_bytes": 1732,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/research_record.json",
+      "role": "research_record",
+      "sha256": "54012c1d76c3907d33eaf43b4e4043460e66ff07ae8c54cd84b0a9884d3e7282",
+      "size_bytes": 63966,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/descriptors.npz",
+      "role": "descriptors",
+      "sha256": "09dc10b24950c604c214c80a72a93898c4b6710dd24c12915f2c4ed735934c08",
+      "size_bytes": 571664,
+      "stage": "l03_similarity"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/foreground_similarity.csv",
+      "role": "foreground_similarity",
+      "sha256": "7df36505d55286b17231bff71f9a4cea2526bba6df0204d6ce066a24968cfad2",
+      "size_bytes": 101646,
+      "stage": "l03_similarity"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/foreground_similarity_summary.json",
+      "role": "foreground_similarity_summary",
+      "sha256": "553caaf2bd128722b3fc53267d5ce974229637d55dba1e73ccbdfc313a5d1d49",
+      "size_bytes": 845,
+      "stage": "l03_similarity"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/research_record.json",
+      "role": "research_record",
+      "sha256": "1b5ac47c40f2242439d0a67cd738129f6b28f415926bb9e3d88137c54be4c875",
+      "size_bytes": 5991,
+      "stage": "l03_similarity"
+    }
+  ],
+  "methodology_version": "aakriti-levels-1-3/v1",
+  "record_kind": "research_record",
+  "research_record": {
+    "artifacts": [
+      {
+        "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_pairs.csv",
+        "role": "candidate_pairs",
+        "sha256": "e7a473e3ada3510e31a120ce95ee87b72cf53360551e700b99162278775fcbca",
+        "size_bytes": 190824
+      },
+      {
+        "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/recovery_pairs.csv",
+        "role": "recovery_pairs",
+        "sha256": "55b1cdc4a0f9572451fa36cbf6ac84916201ea41283f87fe6a657bb9c8e8bc17",
+        "size_bytes": 18374
+      },
+      {
+        "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_summary.json",
+        "role": "candidate_summary",
+        "sha256": "e39e7a05cb33400b0e0eabe44ce06ea55b6218a5d94378a48875df56d15f15b3",
+        "size_bytes": 1122
+      }
+    ],
+    "environment": {
+      "available_memory_bytes_at_start": 1273413632,
+      "cpu_count": 16,
+      "machine": "AMD64",
+      "packages": {
+        "Pillow": "12.2.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": null,
+        "opencv-python": "4.11.0.86",
+        "rembg": null,
+        "scipy": "1.15.3"
+      },
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.7",
+      "python_executable": "C:\\FINAL_YEAR_PROJECT\\Aakriti\\.venv\\Scripts\\python.exe",
+      "total_memory_bytes": 16390533120
+    },
+    "execution_class": "real",
+    "human_review": {
+      "note": null,
+      "required": false,
+      "status": "NOT_REQUIRED"
+    },
+    "identity": {
+      "attempt": 1,
+      "experiment_id": "multi_object_v1",
+      "object": "karuwa",
+      "run_dir": "runs/karuwa/s01/l03_candidates-20261220-115440-432468",
+      "session": "s01",
+      "stage": "l03_candidates"
+    },
+    "inference": "not_applicable",
+    "limitations": [
+      "Candidate pairs are appearance-based proposals; geometry is not verified."
+    ],
+    "measurements": {
+      "candidate_pairs": {
+        "unit": "pairs",
+        "value": 318
+      },
+      "cross_ring_candidates": {
+        "unit": "pairs",
+        "value": 243
+      },
+      "exhaustive_pairs": {
+        "unit": "pairs",
+        "value": 378
+      },
+      "pair_count_reduction": {
+        "unit": "percent",
+        "value": 15.873015873015872
+      },
+      "recovery_pairs": {
+        "unit": "pairs",
+        "value": 60
+      },
+      "strategy_counts": {
+        "unit": "pairs",
+        "value": {
+          "adjacent_ring_retrieval": 163,
+          "nonadjacent_ring_retrieval": 80,
+          "proposed_loop_closure": 18,
+          "sequential_neighbor": 60
+        }
+      },
+      "within_ring_candidates": {
+        "unit": "pairs",
+        "value": 75
+      }
+    },
+    "methodology_version": "aakriti-levels-1-3/v1",
+    "observations": [],
+    "outcome": {
+      "failure": null,
+      "status": "PASSED"
+    },
+    "parameters": {
+      "loop_closure_by_ring": {
+        "bottom": true,
+        "extra": false,
+        "mid": true,
+        "top": true
+      },
+      "methodology_approval": "Karuwa-S01 owner approval, 2026-12-20; operator_inputs/source_manifest.json",
+      "minimum_similarity_threshold": null,
+      "order_field": "sequence_order",
+      "pairing": {
+        "adjacent_ring_top_k": 6,
+        "nonadjacent_ring_top_k": 3,
+        "sequence_window": 3
+      },
+      "ring_levels": {
+        "bottom": 0,
+        "extra": 3,
+        "mid": 1,
+        "top": 2
+      },
+      "supplementary_groups": [
+        "extra"
+      ]
+    },
+    "provenance": {
+      "config_sha256": "0173a0962246f6857e0349095449416e280fc44188a62bf304f64c9ca7214770",
+      "inputs": [
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/input_manifest.csv",
+          "role": "input_manifest",
+          "sha256": "ff95f2c5e20a418d870ffad492fbdbbe8b85608dba66c85e9a951a8b24908915",
+          "size_bytes": 31467,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/pairing_inputs_summary.json",
+          "role": "pairing_inputs_summary",
+          "sha256": "5638119bd58c7ec59785ee10e4aaaa109dbcb36309a1599032c0f6c2ca9bda7e",
+          "size_bytes": 1732,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/research_record.json",
+          "role": "research_record",
+          "sha256": "54012c1d76c3907d33eaf43b4e4043460e66ff07ae8c54cd84b0a9884d3e7282",
+          "size_bytes": 63966,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/descriptors.npz",
+          "role": "descriptors",
+          "sha256": "09dc10b24950c604c214c80a72a93898c4b6710dd24c12915f2c4ed735934c08",
+          "size_bytes": 571664,
+          "stage": "l03_similarity"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/foreground_similarity.csv",
+          "role": "foreground_similarity",
+          "sha256": "7df36505d55286b17231bff71f9a4cea2526bba6df0204d6ce066a24968cfad2",
+          "size_bytes": 101646,
+          "stage": "l03_similarity"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/foreground_similarity_summary.json",
+          "role": "foreground_similarity_summary",
+          "sha256": "553caaf2bd128722b3fc53267d5ce974229637d55dba1e73ccbdfc313a5d1d49",
+          "size_bytes": 845,
+          "stage": "l03_similarity"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_similarity-20261220-115435-726563/research_record.json",
+          "role": "research_record",
+          "sha256": "1b5ac47c40f2242439d0a67cd738129f6b28f415926bb9e3d88137c54be4c875",
+          "size_bytes": 5991,
+          "stage": "l03_similarity"
+        }
+      ],
+      "reused_modules": {
+        "aakriti/candidate_pairs.py": "d71c5970503f5f297b563db58de6c6cfc236425ee4e4f2a238b6e5a123b3a78d",
+        "aakriti/catalog.py": "dd31e50aa923624af55b3fcd5b4695f073a81a79bca7d89d5bcf88fcb95daee5",
+        "aakriti/foreground_similarity.py": "f51c51ec7ee6ba3727845386651fa375585c89efff9526ef9d4333309a044e73",
+        "aakriti/image_integrity.py": "ab52493b70e924ce4a0ee5fdbefc6c71d26e528889c40e9acfe4be149a419c26",
+        "aakriti/image_metadata.py": "457326381ebe0f131da8c59320912855a9a567db6c15abdcf63b15740b7c8384",
+        "aakriti/image_quality.py": "65e25b85f6dcdaba2f1d5f8ae4b80075bdb96f65895ba734ad0b7a3612274f88",
+        "aakriti/ingestion.py": "84e61a0735f4cf81fba9154f2b0ef45cc44fc4f7dd18f7107adf1036c92a1363",
+        "aakriti/mask_dataset.py": "3958c5d03cf6ce386d1c61564e0fc3280bb961f5c51643f546cfbae188f9f75c",
+        "aakriti/preprocessing.py": "2e1bc65e428f2052fa52e2d5fcc6dc3ab609a538aeb384a1fdfccd1001bdf5e2",
+        "aakriti/segmentation_grabcut.py": "7555b4ff06e682cc2207cb7f4eb0b61347df45d28b1c7512c60037e2b15dd036",
+        "aakriti/segmentation_rembg.py": "2d15288dc331561c471919e79b6e01fb262299b936a59d1a19b2b73e27b8fdb2",
+        "aakriti/segmentation_sam.py": "d5358fae1d76b6cfdbcbd7a7dd9f5544047b6b48e2ed16f22361719ee2c12ac7",
+        "aakriti/similarity.py": "cfeaf75b30f514ee7ff742ef933216529e13043be5c8c499c00fbd8bafa93973"
+      },
+      "script": {
+        "path": "pkg:aakriti_pipeline/stages/level3.py",
+        "sha256": "73f66f24167b8f38278028d546fa3bf0cc3967428b45e1453cc813e2104a8a4b"
+      }
+    },
+    "resources": {
+      "available_memory_bytes_at_end": 1263673344,
+      "disk_free_bytes_project_drive": 115051393024,
+      "gpu": {
+        "available": false,
+        "reason": "not measured; Levels 1-3 use CPU only"
+      },
+      "peak_working_set_bytes": 99184640
+    },
+    "runtime": {
+      "ended_at": "2026-12-20T06:09:40+00:00",
+      "seconds": 0.16115800000261515,
+      "started_at": "2026-12-20T06:09:40+00:00"
+    },
+    "schema": "aakriti.research_record/1",
+    "unavailable": {},
+    "validation": [
+      {
+        "check": "candidate/recovery disjoint",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "candidate + recovery == exhaustive set",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "no duplicate output pairs",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "every image has a candidate pair",
+        "detail": "[]",
+        "passed": true
+      }
+    ],
+    "warnings": []
+  },
+  "research_record_ref": {
+    "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/research_record.json",
+    "sha256": "c8a2df43ce4c9821254d946d98a710cb4d96167febe5b65f128a5f7b72886b2e"
+  },
+  "schema": "aakriti.results_export/1",
+  "state_record_sha256": "b09bcaced275157a9feb169b282a26b25bd9d9d8b807b3d92912fd14bfd739cf"
+}

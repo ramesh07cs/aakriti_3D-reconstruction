@@ -1,0 +1,653 @@
+{
+  "artifacts": [
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120717.jpg",
+      "role": "raw_original",
+      "sha256": "de012df6cb405409f202509dffd78901c2a0674926983fc893ff4390d4fefb0e",
+      "size_bytes": 10141873,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120745.jpg",
+      "role": "raw_original",
+      "sha256": "9860b847e14bc144905a83cf51b8b86262829ca621b87dba70284137367f2cb2",
+      "size_bytes": 10608174,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120751.jpg",
+      "role": "raw_original",
+      "sha256": "e4ef0f1443dbc442d90cf489396ab544deb8397eed7149bb9e0b86286d928fed",
+      "size_bytes": 10279552,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120758.jpg",
+      "role": "raw_original",
+      "sha256": "e30336c8a93e3763b94e35d8604732baa22ea39397031982c3e8ee1df8770371",
+      "size_bytes": 10419132,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120806.jpg",
+      "role": "raw_original",
+      "sha256": "d811f725a9302dec43d0671ba0c0d84cb6b9c5a836c063e77f7e0016457ade19",
+      "size_bytes": 10557052,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120815.jpg",
+      "role": "raw_original",
+      "sha256": "f9c5076b315591710b7f2701e070f7149710156b77281083b849f0444ba4a4fc",
+      "size_bytes": 10259233,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/extra/IMG_20260719_121807.jpg",
+      "role": "raw_original",
+      "sha256": "a1c56b3cc44e42999fc403235f14c1ff7402a1bb23f803189686bf868469568f",
+      "size_bytes": 10397464,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/extra/IMG_20260719_121813.jpg",
+      "role": "raw_original",
+      "sha256": "d4d76ccb912b29ad1e41de863960ad2dc7e94c95197da641c4203a65420d5925",
+      "size_bytes": 10025909,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/extra/IMG_20260719_121827.jpg",
+      "role": "raw_original",
+      "sha256": "8f676ebdf7bad4708a4b496fe0d4b9c0cca9e12a8734f69e11d18b2f2752d046",
+      "size_bytes": 11059354,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121015.jpg",
+      "role": "raw_original",
+      "sha256": "41fa5e6258cb270f161f04611c39d45e6a8466c6a360004ea2923bd49070f4b9",
+      "size_bytes": 6562803,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121028.jpg",
+      "role": "raw_original",
+      "sha256": "0b1a8c976ba2707539fc6293bd521eb439d8e5b2bbf0d81bfaea751d889185a4",
+      "size_bytes": 6144213,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121034.jpg",
+      "role": "raw_original",
+      "sha256": "519b5f9b299b562294b21146c6d02ab811c6b9dc35361104dcc99a2250b9bcc3",
+      "size_bytes": 6380694,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121039.jpg",
+      "role": "raw_original",
+      "sha256": "811f3ffa1fba3d0cca343f3aa8e1734603d557a15b857d0bba00a51563ea282f",
+      "size_bytes": 6255472,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121050.jpg",
+      "role": "raw_original",
+      "sha256": "a6d59455b89f85f6be28f8f9780c39d1c51ec52ca2fe2c5f58e3cdac274525cd",
+      "size_bytes": 6272221,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121055.jpg",
+      "role": "raw_original",
+      "sha256": "76eb6176443aeb9c02e7162c5c892af8c7daa75281665c631b7777c9cdc417ad",
+      "size_bytes": 6443177,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121114.jpg",
+      "role": "raw_original",
+      "sha256": "373e02f0ee3a81d978ef559428b8fcefcd4f42a9aee4070da67f05cac184d858",
+      "size_bytes": 13619121,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121120.jpg",
+      "role": "raw_original",
+      "sha256": "433288a70b198339f58764b39b024f08c15453287e6915321a4b6b4b5cef5f1a",
+      "size_bytes": 13487364,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121124.jpg",
+      "role": "raw_original",
+      "sha256": "1e1658acfadb39f5b24f1440f14dd31971b0ee8d10b09e4b097d01096ebc7e4c",
+      "size_bytes": 13596467,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121130.jpg",
+      "role": "raw_original",
+      "sha256": "9a32b3499b22424d2776073b9eb661a29b613271e2434b945c7b5b988f35d5ad",
+      "size_bytes": 13687643,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121135.jpg",
+      "role": "raw_original",
+      "sha256": "eaf723f3a1c1c5b51198f70b2d08652fe1ed4a70f873ce025a8d1111fc789aea",
+      "size_bytes": 13315238,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121541.jpg",
+      "role": "raw_original",
+      "sha256": "d2924d1c42f879504aaff78d3132bdb9f75530de893062a7cc7f24f17acbafe9",
+      "size_bytes": 9989698,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121554.jpg",
+      "role": "raw_original",
+      "sha256": "f986e5771ef132a562c2fd93a1b7210e298d7c63cc4759abf6ba5bb36e975fa6",
+      "size_bytes": 9845535,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121603.jpg",
+      "role": "raw_original",
+      "sha256": "9cd6db7e38a41ab3f5424b445a8293bdbc2c5a65b6ae844e09de60613e4108d6",
+      "size_bytes": 9706400,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121614.jpg",
+      "role": "raw_original",
+      "sha256": "ae53cb07edf7ef2c9fbae4a6d44dce2b75b8c066091cabbfe0b4cce6645e13cc",
+      "size_bytes": 9568384,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121625.jpg",
+      "role": "raw_original",
+      "sha256": "63eace2ebecd83e3d276bbb8789cbd61472fc913e7b1cf70da1f9f9b4c9b1935",
+      "size_bytes": 9757023,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121631.jpg",
+      "role": "raw_original",
+      "sha256": "2147d0161357e0ea5407d5229800a4556d1554ca786e78a368986cdc12426f4a",
+      "size_bytes": 10085225,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121635.jpg",
+      "role": "raw_original",
+      "sha256": "ff8b01916e20cc043164127600094293f52ca1cc5d731ea4d653e9329327c453",
+      "size_bytes": 9683615,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121640.jpg",
+      "role": "raw_original",
+      "sha256": "97914c913679972eab6de190cc9602356e9eef0ab3adbcc5a552e1d201583d47",
+      "size_bytes": 9663394,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l01_ingestion-20261220-052533-383405/ingestion_manifest.csv",
+      "role": "ingestion_manifest",
+      "sha256": "e3d7cd5ad2c00dab60f676bc85b61b269aa883b59ecb8738c82b7bd3fe79ba91",
+      "size_bytes": 10294,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l01_ingestion-20261220-052533-383405/ingestion_summary.json",
+      "role": "ingestion_summary",
+      "sha256": "c08d6d1ee702cc74e60adcb8226d496c5124d008cd267245e130977bedfd52a1",
+      "size_bytes": 235,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l01_ingestion-20261220-052533-383405/research_record.json",
+      "role": "research_record",
+      "sha256": "ca4eb5210f336b122384b7d9126ca71e4275ffacd0373ff0f03f146fbec3ac30",
+      "size_bytes": 13472,
+      "verified": true
+    }
+  ],
+  "attempt": {
+    "approval": null,
+    "config_sha256": "0173a0962246f6857e0349095449416e280fc44188a62bf304f64c9ca7214770",
+    "ended_at": "2026-12-19T23:40:37+00:00",
+    "failure": null,
+    "history": [
+      {
+        "at": "2026-12-19T23:40:33+00:00",
+        "status": "RUNNING"
+      },
+      {
+        "at": "2026-12-19T23:40:37+00:00",
+        "status": "PASSED"
+      }
+    ],
+    "script": {
+      "path": "pkg:aakriti_pipeline/stages/level1.py",
+      "sha256": "ffa6dc1962dfcaffc482d42e0cc799e350e5229bec1ccc50f8dacc591c219afc"
+    },
+    "started_at": "2026-12-19T23:40:33+00:00",
+    "superseded": null
+  },
+  "currency_at_export": {
+    "classification": "current",
+    "reasons": []
+  },
+  "execution_class": "real",
+  "exported_at": "2026-12-19T23:41:49+00:00",
+  "failure_summary": null,
+  "identity": {
+    "attempt": 1,
+    "experiment_id": "multi_object_v1",
+    "object": "karuwa",
+    "session": "s01",
+    "stage": "l01_ingestion",
+    "status": "PASSED"
+  },
+  "inference": "not_applicable",
+  "inputs": [],
+  "methodology_version": "aakriti-levels-1-3/v1",
+  "record_kind": "research_record",
+  "research_record": {
+    "artifacts": [
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120717.jpg",
+        "role": "raw_original",
+        "sha256": "de012df6cb405409f202509dffd78901c2a0674926983fc893ff4390d4fefb0e",
+        "size_bytes": 10141873
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120745.jpg",
+        "role": "raw_original",
+        "sha256": "9860b847e14bc144905a83cf51b8b86262829ca621b87dba70284137367f2cb2",
+        "size_bytes": 10608174
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120751.jpg",
+        "role": "raw_original",
+        "sha256": "e4ef0f1443dbc442d90cf489396ab544deb8397eed7149bb9e0b86286d928fed",
+        "size_bytes": 10279552
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120758.jpg",
+        "role": "raw_original",
+        "sha256": "e30336c8a93e3763b94e35d8604732baa22ea39397031982c3e8ee1df8770371",
+        "size_bytes": 10419132
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120806.jpg",
+        "role": "raw_original",
+        "sha256": "d811f725a9302dec43d0671ba0c0d84cb6b9c5a836c063e77f7e0016457ade19",
+        "size_bytes": 10557052
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/bottom/IMG_20260719_120815.jpg",
+        "role": "raw_original",
+        "sha256": "f9c5076b315591710b7f2701e070f7149710156b77281083b849f0444ba4a4fc",
+        "size_bytes": 10259233
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/extra/IMG_20260719_121807.jpg",
+        "role": "raw_original",
+        "sha256": "a1c56b3cc44e42999fc403235f14c1ff7402a1bb23f803189686bf868469568f",
+        "size_bytes": 10397464
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/extra/IMG_20260719_121813.jpg",
+        "role": "raw_original",
+        "sha256": "d4d76ccb912b29ad1e41de863960ad2dc7e94c95197da641c4203a65420d5925",
+        "size_bytes": 10025909
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/extra/IMG_20260719_121827.jpg",
+        "role": "raw_original",
+        "sha256": "8f676ebdf7bad4708a4b496fe0d4b9c0cca9e12a8734f69e11d18b2f2752d046",
+        "size_bytes": 11059354
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121015.jpg",
+        "role": "raw_original",
+        "sha256": "41fa5e6258cb270f161f04611c39d45e6a8466c6a360004ea2923bd49070f4b9",
+        "size_bytes": 6562803
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121028.jpg",
+        "role": "raw_original",
+        "sha256": "0b1a8c976ba2707539fc6293bd521eb439d8e5b2bbf0d81bfaea751d889185a4",
+        "size_bytes": 6144213
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121034.jpg",
+        "role": "raw_original",
+        "sha256": "519b5f9b299b562294b21146c6d02ab811c6b9dc35361104dcc99a2250b9bcc3",
+        "size_bytes": 6380694
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121039.jpg",
+        "role": "raw_original",
+        "sha256": "811f3ffa1fba3d0cca343f3aa8e1734603d557a15b857d0bba00a51563ea282f",
+        "size_bytes": 6255472
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121050.jpg",
+        "role": "raw_original",
+        "sha256": "a6d59455b89f85f6be28f8f9780c39d1c51ec52ca2fe2c5f58e3cdac274525cd",
+        "size_bytes": 6272221
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121055.jpg",
+        "role": "raw_original",
+        "sha256": "76eb6176443aeb9c02e7162c5c892af8c7daa75281665c631b7777c9cdc417ad",
+        "size_bytes": 6443177
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121114.jpg",
+        "role": "raw_original",
+        "sha256": "373e02f0ee3a81d978ef559428b8fcefcd4f42a9aee4070da67f05cac184d858",
+        "size_bytes": 13619121
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121120.jpg",
+        "role": "raw_original",
+        "sha256": "433288a70b198339f58764b39b024f08c15453287e6915321a4b6b4b5cef5f1a",
+        "size_bytes": 13487364
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121124.jpg",
+        "role": "raw_original",
+        "sha256": "1e1658acfadb39f5b24f1440f14dd31971b0ee8d10b09e4b097d01096ebc7e4c",
+        "size_bytes": 13596467
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121130.jpg",
+        "role": "raw_original",
+        "sha256": "9a32b3499b22424d2776073b9eb661a29b613271e2434b945c7b5b988f35d5ad",
+        "size_bytes": 13687643
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/mid/IMG_20260719_121135.jpg",
+        "role": "raw_original",
+        "sha256": "eaf723f3a1c1c5b51198f70b2d08652fe1ed4a70f873ce025a8d1111fc789aea",
+        "size_bytes": 13315238
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121541.jpg",
+        "role": "raw_original",
+        "sha256": "d2924d1c42f879504aaff78d3132bdb9f75530de893062a7cc7f24f17acbafe9",
+        "size_bytes": 9989698
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121554.jpg",
+        "role": "raw_original",
+        "sha256": "f986e5771ef132a562c2fd93a1b7210e298d7c63cc4759abf6ba5bb36e975fa6",
+        "size_bytes": 9845535
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121603.jpg",
+        "role": "raw_original",
+        "sha256": "9cd6db7e38a41ab3f5424b445a8293bdbc2c5a65b6ae844e09de60613e4108d6",
+        "size_bytes": 9706400
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121614.jpg",
+        "role": "raw_original",
+        "sha256": "ae53cb07edf7ef2c9fbae4a6d44dce2b75b8c066091cabbfe0b4cce6645e13cc",
+        "size_bytes": 9568384
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121625.jpg",
+        "role": "raw_original",
+        "sha256": "63eace2ebecd83e3d276bbb8789cbd61472fc913e7b1cf70da1f9f9b4c9b1935",
+        "size_bytes": 9757023
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121631.jpg",
+        "role": "raw_original",
+        "sha256": "2147d0161357e0ea5407d5229800a4556d1554ca786e78a368986cdc12426f4a",
+        "size_bytes": 10085225
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121635.jpg",
+        "role": "raw_original",
+        "sha256": "ff8b01916e20cc043164127600094293f52ca1cc5d731ea4d653e9329327c453",
+        "size_bytes": 9683615
+      },
+      {
+        "path": "data/objects/karuwa/s01/l01_ingestion-20261220-052533-383405/raw/top/IMG_20260719_121640.jpg",
+        "role": "raw_original",
+        "sha256": "97914c913679972eab6de190cc9602356e9eef0ab3adbcc5a552e1d201583d47",
+        "size_bytes": 9663394
+      },
+      {
+        "path": "runs/karuwa/s01/l01_ingestion-20261220-052533-383405/ingestion_manifest.csv",
+        "role": "ingestion_manifest",
+        "sha256": "e3d7cd5ad2c00dab60f676bc85b61b269aa883b59ecb8738c82b7bd3fe79ba91",
+        "size_bytes": 10294
+      },
+      {
+        "path": "runs/karuwa/s01/l01_ingestion-20261220-052533-383405/ingestion_summary.json",
+        "role": "ingestion_summary",
+        "sha256": "c08d6d1ee702cc74e60adcb8226d496c5124d008cd267245e130977bedfd52a1",
+        "size_bytes": 235
+      }
+    ],
+    "environment": {
+      "available_memory_bytes_at_start": 2684108800,
+      "cpu_count": 16,
+      "machine": "AMD64",
+      "packages": {
+        "Pillow": "12.2.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": null,
+        "opencv-python": "4.11.0.86",
+        "rembg": null,
+        "scipy": "1.15.3"
+      },
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.7",
+      "python_executable": "C:\\FINAL_YEAR_PROJECT\\Aakriti\\.venv\\Scripts\\python.exe",
+      "total_memory_bytes": 16390533120
+    },
+    "execution_class": "real",
+    "human_review": {
+      "note": null,
+      "required": false,
+      "status": "NOT_REQUIRED"
+    },
+    "identity": {
+      "attempt": 1,
+      "experiment_id": "multi_object_v1",
+      "object": "karuwa",
+      "run_dir": "runs/karuwa/s01/l01_ingestion-20261220-052533-383405",
+      "session": "s01",
+      "stage": "l01_ingestion"
+    },
+    "inference": "not_applicable",
+    "limitations": [
+      "Counts and hashes establish transfer integrity only, not image validity or coverage."
+    ],
+    "measurements": {
+      "copy_seconds": {
+        "unit": "s",
+        "value": 3.298498700001801
+      },
+      "images_by_ring": {
+        "unit": "images",
+        "value": {
+          "bottom": 6,
+          "extra": 3,
+          "mid": 11,
+          "top": 8
+        }
+      },
+      "images_discovered": {
+        "unit": "images",
+        "value": 28
+      },
+      "images_verified": {
+        "unit": "images",
+        "value": 28
+      },
+      "unsupported_entries": {
+        "unit": "files",
+        "value": 0
+      },
+      "verified_bytes": {
+        "unit": "bytes",
+        "value": 277811430
+      }
+    },
+    "methodology_version": "aakriti-levels-1-3/v1",
+    "observations": [],
+    "outcome": {
+      "failure": null,
+      "status": "PASSED"
+    },
+    "parameters": {
+      "copy": "aakriti.ingestion.copy_and_verify",
+      "hash_algorithm": "SHA-256",
+      "image_extensions": [
+        ".jpg"
+      ],
+      "raw_inputs": [
+        "data/objects/karuwa/s01/incoming"
+      ]
+    },
+    "provenance": {
+      "config_sha256": "0173a0962246f6857e0349095449416e280fc44188a62bf304f64c9ca7214770",
+      "inputs": [],
+      "reused_modules": {
+        "aakriti/candidate_pairs.py": "d71c5970503f5f297b563db58de6c6cfc236425ee4e4f2a238b6e5a123b3a78d",
+        "aakriti/catalog.py": "dd31e50aa923624af55b3fcd5b4695f073a81a79bca7d89d5bcf88fcb95daee5",
+        "aakriti/foreground_similarity.py": "f51c51ec7ee6ba3727845386651fa375585c89efff9526ef9d4333309a044e73",
+        "aakriti/image_integrity.py": "ab52493b70e924ce4a0ee5fdbefc6c71d26e528889c40e9acfe4be149a419c26",
+        "aakriti/image_metadata.py": "457326381ebe0f131da8c59320912855a9a567db6c15abdcf63b15740b7c8384",
+        "aakriti/image_quality.py": "65e25b85f6dcdaba2f1d5f8ae4b80075bdb96f65895ba734ad0b7a3612274f88",
+        "aakriti/ingestion.py": "84e61a0735f4cf81fba9154f2b0ef45cc44fc4f7dd18f7107adf1036c92a1363",
+        "aakriti/mask_dataset.py": "3958c5d03cf6ce386d1c61564e0fc3280bb961f5c51643f546cfbae188f9f75c",
+        "aakriti/preprocessing.py": "2e1bc65e428f2052fa52e2d5fcc6dc3ab609a538aeb384a1fdfccd1001bdf5e2",
+        "aakriti/segmentation_grabcut.py": "7555b4ff06e682cc2207cb7f4eb0b61347df45d28b1c7512c60037e2b15dd036",
+        "aakriti/segmentation_rembg.py": "2d15288dc331561c471919e79b6e01fb262299b936a59d1a19b2b73e27b8fdb2",
+        "aakriti/segmentation_sam.py": "d5358fae1d76b6cfdbcbd7a7dd9f5544047b6b48e2ed16f22361719ee2c12ac7",
+        "aakriti/similarity.py": "cfeaf75b30f514ee7ff742ef933216529e13043be5c8c499c00fbd8bafa93973"
+      },
+      "script": {
+        "path": "pkg:aakriti_pipeline/stages/level1.py",
+        "sha256": "ffa6dc1962dfcaffc482d42e0cc799e350e5229bec1ccc50f8dacc591c219afc"
+      }
+    },
+    "resources": {
+      "available_memory_bytes_at_end": 2720784384,
+      "disk_free_bytes_project_drive": 142831017984,
+      "gpu": {
+        "available": false,
+        "reason": "not measured; Levels 1-3 use CPU only"
+      },
+      "peak_working_set_bytes": 62607360
+    },
+    "runtime": {
+      "ended_at": "2026-12-19T23:40:36+00:00",
+      "seconds": 3.5702848000000813,
+      "started_at": "2026-12-19T23:40:33+00:00"
+    },
+    "schema": "aakriti.research_record/1",
+    "unavailable": {},
+    "validation": [
+      {
+        "check": "at least one image discovered",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "ring 'bottom' has images",
+        "detail": "6 images",
+        "passed": true
+      },
+      {
+        "check": "ring 'bottom' matches configured expected_images",
+        "detail": "6 vs 6",
+        "passed": true
+      },
+      {
+        "check": "ring 'mid' has images",
+        "detail": "11 images",
+        "passed": true
+      },
+      {
+        "check": "ring 'mid' matches configured expected_images",
+        "detail": "11 vs 11",
+        "passed": true
+      },
+      {
+        "check": "ring 'top' has images",
+        "detail": "8 images",
+        "passed": true
+      },
+      {
+        "check": "ring 'top' matches configured expected_images",
+        "detail": "8 vs 8",
+        "passed": true
+      },
+      {
+        "check": "ring 'extra' has images",
+        "detail": "3 images",
+        "passed": true
+      },
+      {
+        "check": "ring 'extra' matches configured expected_images",
+        "detail": "3 vs 3",
+        "passed": true
+      }
+    ],
+    "warnings": []
+  },
+  "research_record_ref": {
+    "path": "runs/karuwa/s01/l01_ingestion-20261220-052533-383405/research_record.json",
+    "sha256": "ca4eb5210f336b122384b7d9126ca71e4275ffacd0373ff0f03f146fbec3ac30"
+  },
+  "schema": "aakriti.results_export/1",
+  "state_record_sha256": "859c2ef19a00051356683f8c744961dbd48289c2c21eda62e7d5c312925e3799"
+}

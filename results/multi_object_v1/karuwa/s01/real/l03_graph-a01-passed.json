@@ -1,0 +1,434 @@
+{
+  "artifacts": [
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/node_diagnostics.csv",
+      "role": "node_diagnostics",
+      "sha256": "434197269753698f41060ed69bc834b0fd3b45574c2a93c530210a5db2cd204d",
+      "size_bytes": 3458,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/candidate_graph.graphml",
+      "role": "candidate_graph",
+      "sha256": "91fe9d71f28b1714ccb4cef907c9159c25dabafa18ae322a1fda142c24b3729c",
+      "size_bytes": 96540,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/graph_summary.json",
+      "role": "graph_summary",
+      "sha256": "ec39c1fcc37dd430e1fbfae9db651bedabfad616b33021591e7d75d0c33f1f01",
+      "size_bytes": 1959,
+      "verified": true
+    },
+    {
+      "incomplete": null,
+      "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/research_record.json",
+      "role": "research_record",
+      "sha256": "9a505c4c46aaa79a4aec6c613aa6b3ab55c1ae58c14e72b8f78c3f4a3d14404f",
+      "size_bytes": 9133,
+      "verified": true
+    }
+  ],
+  "attempt": {
+    "approval": null,
+    "config_sha256": "0173a0962246f6857e0349095449416e280fc44188a62bf304f64c9ca7214770",
+    "ended_at": "2026-12-20T06:09:41+00:00",
+    "failure": null,
+    "history": [
+      {
+        "at": "2026-12-20T06:09:41+00:00",
+        "status": "RUNNING"
+      },
+      {
+        "at": "2026-12-20T06:09:41+00:00",
+        "status": "PASSED"
+      }
+    ],
+    "script": {
+      "path": "pkg:aakriti_pipeline/stages/level3.py",
+      "sha256": "73f66f24167b8f38278028d546fa3bf0cc3967428b45e1453cc813e2104a8a4b"
+    },
+    "started_at": "2026-12-20T06:09:41+00:00",
+    "superseded": null
+  },
+  "currency_at_export": {
+    "classification": "current",
+    "reasons": []
+  },
+  "execution_class": "real",
+  "exported_at": "2026-12-20T06:09:41+00:00",
+  "failure_summary": null,
+  "identity": {
+    "attempt": 1,
+    "experiment_id": "multi_object_v1",
+    "object": "karuwa",
+    "session": "s01",
+    "stage": "l03_graph",
+    "status": "PASSED"
+  },
+  "inference": "not_applicable",
+  "inputs": [
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/input_manifest.csv",
+      "role": "input_manifest",
+      "sha256": "ff95f2c5e20a418d870ffad492fbdbbe8b85608dba66c85e9a951a8b24908915",
+      "size_bytes": 31467,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/pairing_inputs_summary.json",
+      "role": "pairing_inputs_summary",
+      "sha256": "5638119bd58c7ec59785ee10e4aaaa109dbcb36309a1599032c0f6c2ca9bda7e",
+      "size_bytes": 1732,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/research_record.json",
+      "role": "research_record",
+      "sha256": "54012c1d76c3907d33eaf43b4e4043460e66ff07ae8c54cd84b0a9884d3e7282",
+      "size_bytes": 63966,
+      "stage": "l03_inputs"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_pairs.csv",
+      "role": "candidate_pairs",
+      "sha256": "e7a473e3ada3510e31a120ce95ee87b72cf53360551e700b99162278775fcbca",
+      "size_bytes": 190824,
+      "stage": "l03_candidates"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/recovery_pairs.csv",
+      "role": "recovery_pairs",
+      "sha256": "55b1cdc4a0f9572451fa36cbf6ac84916201ea41283f87fe6a657bb9c8e8bc17",
+      "size_bytes": 18374,
+      "stage": "l03_candidates"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_summary.json",
+      "role": "candidate_summary",
+      "sha256": "e39e7a05cb33400b0e0eabe44ce06ea55b6218a5d94378a48875df56d15f15b3",
+      "size_bytes": 1122,
+      "stage": "l03_candidates"
+    },
+    {
+      "attempt": 1,
+      "kind": "artifact",
+      "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/research_record.json",
+      "role": "research_record",
+      "sha256": "c8a2df43ce4c9821254d946d98a710cb4d96167febe5b65f128a5f7b72886b2e",
+      "size_bytes": 8515,
+      "stage": "l03_candidates"
+    }
+  ],
+  "methodology_version": "aakriti-levels-1-3/v1",
+  "record_kind": "research_record",
+  "research_record": {
+    "artifacts": [
+      {
+        "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/node_diagnostics.csv",
+        "role": "node_diagnostics",
+        "sha256": "434197269753698f41060ed69bc834b0fd3b45574c2a93c530210a5db2cd204d",
+        "size_bytes": 3458
+      },
+      {
+        "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/candidate_graph.graphml",
+        "role": "candidate_graph",
+        "sha256": "91fe9d71f28b1714ccb4cef907c9159c25dabafa18ae322a1fda142c24b3729c",
+        "size_bytes": 96540
+      },
+      {
+        "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/graph_summary.json",
+        "role": "graph_summary",
+        "sha256": "ec39c1fcc37dd430e1fbfae9db651bedabfad616b33021591e7d75d0c33f1f01",
+        "size_bytes": 1959
+      }
+    ],
+    "environment": {
+      "available_memory_bytes_at_start": 1146654720,
+      "cpu_count": 16,
+      "machine": "AMD64",
+      "packages": {
+        "Pillow": "12.2.0",
+        "networkx": "3.6.1",
+        "numpy": "1.26.4",
+        "onnxruntime": null,
+        "opencv-python": "4.11.0.86",
+        "rembg": null,
+        "scipy": "1.15.3"
+      },
+      "platform": "Windows-10-10.0.26300-SP0",
+      "python": "3.11.7",
+      "python_executable": "C:\\FINAL_YEAR_PROJECT\\Aakriti\\.venv\\Scripts\\python.exe",
+      "total_memory_bytes": 16390533120
+    },
+    "execution_class": "real",
+    "human_review": {
+      "note": null,
+      "required": false,
+      "status": "NOT_REQUIRED"
+    },
+    "identity": {
+      "attempt": 1,
+      "experiment_id": "multi_object_v1",
+      "object": "karuwa",
+      "run_dir": "runs/karuwa/s01/l03_graph-20261220-115441-401915",
+      "session": "s01",
+      "stage": "l03_graph"
+    },
+    "inference": "not_applicable",
+    "limitations": [
+      "Candidate connectivity is not proof of geometric reconstruction connectivity."
+    ],
+    "measurements": {
+      "articulation_points": {
+        "unit": "images",
+        "value": 0
+      },
+      "bridges": {
+        "unit": "pairs",
+        "value": 0
+      },
+      "candidate_ring_counts": {
+        "unit": "pairs",
+        "value": {
+          "bottom-bottom": 15,
+          "bottom-extra": 18,
+          "bottom-mid": 66,
+          "bottom-top": 29,
+          "extra-extra": 3,
+          "extra-mid": 33,
+          "extra-top": 24,
+          "mid-mid": 33,
+          "mid-top": 73,
+          "top-top": 24
+        }
+      },
+      "connected_components": {
+        "unit": "components",
+        "value": 1
+      },
+      "degree_min_median_mean_max": {
+        "unit": "pairs per image",
+        "value": [
+          18,
+          22.5,
+          22.714285714285715,
+          27
+        ]
+      },
+      "edges": {
+        "unit": "pairs",
+        "value": 318
+      },
+      "isolated_images": {
+        "unit": "images",
+        "value": 0
+      },
+      "nodes": {
+        "unit": "images",
+        "value": 28
+      },
+      "pair_count_reduction": {
+        "unit": "percent",
+        "value": 15.873015873015872
+      },
+      "ring_diagnostics": {
+        "unit": null,
+        "value": {
+          "bottom": {
+            "connected": true,
+            "images": 6,
+            "mean_total_degree": 23.833333333333332,
+            "within_ring_edges": 15
+          },
+          "extra": {
+            "connected": true,
+            "images": 3,
+            "mean_total_degree": 27,
+            "within_ring_edges": 3
+          },
+          "mid": {
+            "connected": true,
+            "images": 11,
+            "mean_total_degree": 21.636363636363637,
+            "within_ring_edges": 33
+          },
+          "top": {
+            "connected": true,
+            "images": 8,
+            "mean_total_degree": 21.75,
+            "within_ring_edges": 24
+          }
+        }
+      }
+    },
+    "methodology_version": "aakriti-levels-1-3/v1",
+    "observations": [],
+    "outcome": {
+      "failure": null,
+      "status": "PASSED"
+    },
+    "parameters": {
+      "networkx": "3.6.1",
+      "rings": [
+        "bottom",
+        "mid",
+        "top",
+        "extra"
+      ]
+    },
+    "provenance": {
+      "config_sha256": "0173a0962246f6857e0349095449416e280fc44188a62bf304f64c9ca7214770",
+      "inputs": [
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/input_manifest.csv",
+          "role": "input_manifest",
+          "sha256": "ff95f2c5e20a418d870ffad492fbdbbe8b85608dba66c85e9a951a8b24908915",
+          "size_bytes": 31467,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/pairing_inputs_summary.json",
+          "role": "pairing_inputs_summary",
+          "sha256": "5638119bd58c7ec59785ee10e4aaaa109dbcb36309a1599032c0f6c2ca9bda7e",
+          "size_bytes": 1732,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_inputs-20261220-115434-336210/research_record.json",
+          "role": "research_record",
+          "sha256": "54012c1d76c3907d33eaf43b4e4043460e66ff07ae8c54cd84b0a9884d3e7282",
+          "size_bytes": 63966,
+          "stage": "l03_inputs"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_pairs.csv",
+          "role": "candidate_pairs",
+          "sha256": "e7a473e3ada3510e31a120ce95ee87b72cf53360551e700b99162278775fcbca",
+          "size_bytes": 190824,
+          "stage": "l03_candidates"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/recovery_pairs.csv",
+          "role": "recovery_pairs",
+          "sha256": "55b1cdc4a0f9572451fa36cbf6ac84916201ea41283f87fe6a657bb9c8e8bc17",
+          "size_bytes": 18374,
+          "stage": "l03_candidates"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/candidate_summary.json",
+          "role": "candidate_summary",
+          "sha256": "e39e7a05cb33400b0e0eabe44ce06ea55b6218a5d94378a48875df56d15f15b3",
+          "size_bytes": 1122,
+          "stage": "l03_candidates"
+        },
+        {
+          "attempt": 1,
+          "kind": "artifact",
+          "path": "runs/karuwa/s01/l03_candidates-20261220-115440-432468/research_record.json",
+          "role": "research_record",
+          "sha256": "c8a2df43ce4c9821254d946d98a710cb4d96167febe5b65f128a5f7b72886b2e",
+          "size_bytes": 8515,
+          "stage": "l03_candidates"
+        }
+      ],
+      "reused_modules": {
+        "aakriti/candidate_pairs.py": "d71c5970503f5f297b563db58de6c6cfc236425ee4e4f2a238b6e5a123b3a78d",
+        "aakriti/catalog.py": "dd31e50aa923624af55b3fcd5b4695f073a81a79bca7d89d5bcf88fcb95daee5",
+        "aakriti/foreground_similarity.py": "f51c51ec7ee6ba3727845386651fa375585c89efff9526ef9d4333309a044e73",
+        "aakriti/image_integrity.py": "ab52493b70e924ce4a0ee5fdbefc6c71d26e528889c40e9acfe4be149a419c26",
+        "aakriti/image_metadata.py": "457326381ebe0f131da8c59320912855a9a567db6c15abdcf63b15740b7c8384",
+        "aakriti/image_quality.py": "65e25b85f6dcdaba2f1d5f8ae4b80075bdb96f65895ba734ad0b7a3612274f88",
+        "aakriti/ingestion.py": "84e61a0735f4cf81fba9154f2b0ef45cc44fc4f7dd18f7107adf1036c92a1363",
+        "aakriti/mask_dataset.py": "3958c5d03cf6ce386d1c61564e0fc3280bb961f5c51643f546cfbae188f9f75c",
+        "aakriti/preprocessing.py": "2e1bc65e428f2052fa52e2d5fcc6dc3ab609a538aeb384a1fdfccd1001bdf5e2",
+        "aakriti/segmentation_grabcut.py": "7555b4ff06e682cc2207cb7f4eb0b61347df45d28b1c7512c60037e2b15dd036",
+        "aakriti/segmentation_rembg.py": "2d15288dc331561c471919e79b6e01fb262299b936a59d1a19b2b73e27b8fdb2",
+        "aakriti/segmentation_sam.py": "d5358fae1d76b6cfdbcbd7a7dd9f5544047b6b48e2ed16f22361719ee2c12ac7",
+        "aakriti/similarity.py": "cfeaf75b30f514ee7ff742ef933216529e13043be5c8c499c00fbd8bafa93973"
+      },
+      "script": {
+        "path": "pkg:aakriti_pipeline/stages/level3.py",
+        "sha256": "73f66f24167b8f38278028d546fa3bf0cc3967428b45e1453cc813e2104a8a4b"
+      }
+    },
+    "resources": {
+      "available_memory_bytes_at_end": 1147658240,
+      "disk_free_bytes_project_drive": 115051233280,
+      "gpu": {
+        "available": false,
+        "reason": "not measured; Levels 1-3 use CPU only"
+      },
+      "peak_working_set_bytes": 99184640
+    },
+    "runtime": {
+      "ended_at": "2026-12-20T06:09:41+00:00",
+      "seconds": 0.24215850001201034,
+      "started_at": "2026-12-20T06:09:41+00:00"
+    },
+    "schema": "aakriti.research_record/1",
+    "unavailable": {},
+    "validation": [
+      {
+        "check": "connected",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "no isolated images",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "every image links across rings",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "every image reaches every other ring",
+        "detail": "",
+        "passed": true
+      },
+      {
+        "check": "each ring internally connected",
+        "detail": "",
+        "passed": true
+      }
+    ],
+    "warnings": []
+  },
+  "research_record_ref": {
+    "path": "runs/karuwa/s01/l03_graph-20261220-115441-401915/research_record.json",
+    "sha256": "9a505c4c46aaa79a4aec6c613aa6b3ab55c1ae58c14e72b8f78c3f4a3d14404f"
+  },
+  "schema": "aakriti.results_export/1",
+  "state_record_sha256": "c9d3e7b961e093fdddbb9e37f141ed8cdc1bb4be3f01da79150105b7c2f42992"
+}
