@@ -1,0 +1,26 @@
+{
+  "identity": ["multi_object_v1", "karuwa", "s01", "real"],
+  "selector_pilot_attempt": 1,
+  "selector_pilot_approval_sha256": "1718000fad3e4a101674adfcffe0d8aeab9480f0a0da51c423e8f295622bcb33",
+  "pins": {
+    "selector_basis": "06adc72470f99ff427f06210fe2a968f05f94b39842272ab33d20cfc2c17c25d",
+    "selector_summary": "3e4ea66ee5f32e68afcda5555c12fc1dc4de08c414d92cdde39dd9b167f24e88",
+    "selector_decisions": "bbf6c99f0312533757cb834405e251a587ed8f9d00c194ea330514bd049cee1a",
+    "selector_policy": "05591a007ce1f53329a040e586535c2dab4b5585ad25c81265f461bb3431940a",
+    "selector_layout_manifest": "1f6cca1593f55a8b12f2a99183950f2427d08c46c2a98b1a01e968c19b01f3f4",
+    "selector_correspondence_manifest": "a1ddb8564670071919b2889f1abd0062a9e8bd7fccaafa68b7a82c49090da246",
+    "selector_audit": "dceb29d67b06ac92252d8117e62124ea020f28cb94d78cf1ea7a098a5c6c8b15",
+    "selector_recovery": "55b1cdc4a0f9572451fa36cbf6ac84916201ea41283f87fe6a657bb9c8e8bc17"
+  },
+  "diagnostics": [
+    {"previews": ["TOP-007", "MID-010"], "strategy": "LEARNED", "lightglue_warning": "HIGH_BOUNDARY_RISK",
+     "counts": {"sift_baseline": 0, "learned_baseline": 18, "hybrid": 18}, "reason": "critical_bridge"},
+    {"previews": ["MID-008", "TOP-008"], "strategy": "REJECT", "lightglue_status": "F_ESTIMATION_ERROR",
+     "counts": {"sift_baseline": 0, "learned_baseline": 0, "hybrid": 0}, "reason": "rejected_estimation_error"}
+  ],
+  "full_counts": {
+    "sift_baseline": {"images": 28, "pairs": 44, "inliers": 1226, "component_sizes": [11,5,5,2,1,1,1,1,1], "isolated": 5, "bridges": 5, "articulation_points": 2},
+    "learned_baseline": {"images": 28, "pairs": 146, "inliers": 43393, "component_sizes": [28], "isolated": 0, "bridges": 1, "articulation_points": 2},
+    "hybrid": {"images": 28, "pairs": 146, "inliers": 43393, "component_sizes": [28], "isolated": 0, "bridges": 1, "articulation_points": 2}
+  }
+}
